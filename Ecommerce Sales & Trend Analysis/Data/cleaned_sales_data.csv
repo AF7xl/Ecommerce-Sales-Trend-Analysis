@@ -1,0 +1,1748 @@
+Order_ID,Order_Date,Product_Name,Category,Quantity,Unit_Price,Total_Revenue,Customer_City,Customer_State,Payment_Method
+1894,2026-10-02,Wall Clock,Decor,3.0,40.0,120.0,Mumbai,Maharashtra,Debit Card
+1121,2026-12-03,Led Strip Light,Lighting,4.0,35.0,140.0,Mumbai,Maharashtra,Cod
+2175,2026-04-06,Table Lamp,Lighting,5.0,60.0,300.0,Pune,Maharashtra,Cod
+2290,2026-06-24,Wall Clock,Decor,4.0,40.0,160.0,Bangalore,Karnataka,Net Banking
+1423,2026-05-14,Photo Frame,Decor,1.0,10.0,10.0,Pune,Maharashtra,Cod
+1716,2026-06-16,Photo Frame,Decor,4.0,10.0,40.0,Pune,Maharashtra,Cod
+1770,2026-04-27,Photo Frame,Decor,1.0,10.0,10.0,Lucknow,Uttar Pradesh,Upi
+1410,2026-07-06,Floor Rug,Textile,4.0,45.0,180.0,Chennai,Tamil Nadu,Cod
+2467,2026-05-17,Ceramic Vase,Decor,3.0,25.0,75.0,Chennai,Tamil Nadu,Upi
+1827,2026-04-03,Ceramic Vase,Decor,1.0,25.0,25.0,Bangalore,Karnataka,Credit Card
+2773,2026-05-05,Table Lamp,Lighting,1.0,60.0,60.0,Pune,Maharashtra,Upi
+1654,2026-12-03,Wall Clock,Decor,4.0,40.0,160.0,Ahmedabad,Gujarat,Upi
+1665,2026-03-05,Floor Rug,Textile,4.0,45.0,180.0,Unknown,Telangana,Credit Card
+2143,2026-02-25,Table Lamp,Lighting,2.0,60.0,120.0,Mumbai,Maharashtra,Debit Card
+1460,2026-06-16,Led Strip Light,Lighting,1.0,35.0,35.0,Lucknow,Uttar Pradesh,Net Banking
+1106,2026-05-24,Wooden Coaster Set,Decor,3.0,12.0,36.0,Chennai,Tamil Nadu,Net Banking
+2666,2026-05-20,Floor Rug,Textile,5.0,45.0,225.0,Mumbai,Maharashtra,Debit Card
+1955,2026-03-22,Photo Frame,Decor,4.0,10.0,40.0,Delhi,Delhi,Net Banking
+1577,2026-12-03,Led Strip Light,Lighting,4.0,35.0,140.0,Ahmedabad,Gujarat,Cod
+1190,2026-04-25,Floor Rug,Textile,2.0,45.0,90.0,Ahmedabad,Gujarat,Upi
+2499,2026-04-13,Wall Mirror,Decor,4.0,55.0,220.0,Pune,Maharashtra,Cod
+1267,2026-04-14,Wall Clock,Decor,4.0,40.0,160.0,Ahmedabad,Gujarat,Cod
+2595,2026-10-06,Floor Rug,Textile,5.0,45.0,225.0,Mumbai,Maharashtra,Debit Card
+1943,2026-04-18,Wooden Coaster Set,Decor,5.0,12.0,60.0,Ahmedabad,Gujarat,Cod
+2225,2026-04-13,Wall Mirror,Decor,3.0,55.0,165.0,Chennai,Tamil Nadu,Net Banking
+2021,2026-04-06,Led Strip Light,Lighting,3.0,35.0,105.0,Bangalore,Karnataka,Upi
+2784,2026-05-21,Cushion Cover,Textile,5.0,15.0,75.0,Chennai,Tamil Nadu,Credit Card
+1167,2026-06-15,Cushion Cover,Textile,3.0,15.0,45.0,Chennai,Tamil Nadu,Credit Card
+2299,2026-01-20,Table Lamp,Lighting,4.0,60.0,240.0,Delhi,Delhi,Credit Card
+2205,2026-04-27,Wooden Coaster Set,Decor,1.0,12.0,12.0,Mumbai,Maharashtra,Credit Card
+2308,2026-03-03,Ceramic Vase,Decor,3.0,25.0,75.0,Pune,Maharashtra,Upi
+1466,2026-11-02,Table Lamp,Lighting,2.0,60.0,120.0,Chennai,Tamil Nadu,Cod
+1272,2026-02-24,Cushion Cover,Textile,2.0,15.0,30.0,Lucknow,Uttar Pradesh,Cod
+2397,2026-04-03,Wooden Coaster Set,Decor,4.0,12.0,48.0,Jaipur,Rajasthan,Net Banking
+2408,2026-04-26,Photo Frame,Decor,5.0,10.0,50.0,Pune,Maharashtra,Cod
+1158,2026-02-25,Ceramic Vase,Decor,1.0,25.0,25.0,Mumbai,Maharashtra,Upi
+2015,2026-04-21,Cushion Cover,Textile,4.0,15.0,60.0,Delhi,Delhi,Cod
+1231,2026-04-03,Ceramic Vase,Decor,5.0,25.0,125.0,Ahmedabad,Gujarat,Upi
+1703,2026-02-22,Wall Clock,Decor,1.0,40.0,40.0,Mumbai,Maharashtra,Credit Card
+2263,2026-01-26,Photo Frame,Decor,4.0,10.0,40.0,Chennai,Tamil Nadu,Upi
+1301,2026-02-23,Wall Mirror,Decor,1.0,55.0,55.0,Bangalore,Karnataka,Upi
+1040,2026-06-03,Wooden Coaster Set,Decor,4.0,12.0,48.0,Unknown,Gujarat,Cod
+1666,2026-06-23,Led Strip Light,Lighting,2.0,35.0,70.0,Ahmedabad,Gujarat,Net Banking
+2249,2026-05-14,Table Lamp,Lighting,3.0,60.0,180.0,Delhi,Delhi,Net Banking
+1839,2026-08-05,Wall Mirror,Decor,1.0,55.0,55.0,Chennai,Tamil Nadu,Debit Card
+2177,2026-11-01,Table Lamp,Lighting,1.0,60.0,60.0,Mumbai,Maharashtra,Debit Card
+1543,2026-02-04,Ceramic Vase,Decor,3.0,25.0,75.0,Delhi,Delhi,Upi
+1188,2026-06-27,Floor Rug,Textile,5.0,45.0,225.0,Mumbai,Maharashtra,Net Banking
+1612,2026-08-04,Wall Clock,Decor,4.0,40.0,160.0,Kolkata,West Bengal,Upi
+1462,2026-01-23,Wall Clock,Decor,4.0,40.0,160.0,Hyderabad,Telangana,Upi
+2130,2026-03-30,Cushion Cover,Textile,3.0,15.0,45.0,Lucknow,Uttar Pradesh,Net Banking
+2046,2026-01-28,Cushion Cover,Textile,5.0,15.0,75.0,Pune,Maharashtra,Net Banking
+1515,2026-01-22,Led Strip Light,Lighting,2.0,35.0,70.0,Delhi,Delhi,Net Banking
+2781,2026-06-23,Floor Rug,Textile,4.0,45.0,180.0,Delhi,Delhi,Debit Card
+2295,2026-03-01,Led Strip Light,Lighting,1.0,35.0,35.0,Kolkata,West Bengal,Credit Card
+1916,2026-06-26,Ceramic Vase,Decor,4.0,25.0,100.0,Ahmedabad,Gujarat,Upi
+1104,2026-05-15,Cushion Cover,Textile,4.0,15.0,60.0,Delhi,Delhi,Debit Card
+2038,2026-06-23,Table Lamp,Lighting,4.0,60.0,240.0,Mumbai,Maharashtra,Debit Card
+2551,2026-06-19,Curtain Panel,Textile,1.0,28.0,28.0,Bangalore,Karnataka,Upi
+1044,2026-06-25,Wall Clock,Decor,3.0,40.0,120.0,Pune,Maharashtra,Upi
+2687,2026-05-01,Wall Clock,Decor,3.0,40.0,120.0,Jaipur,Rajasthan,Upi
+2421,2026-10-05,Curtain Panel,Textile,4.0,28.0,112.0,Kolkata,West Bengal,Upi
+1982,2026-12-02,Curtain Panel,Textile,3.0,28.0,84.0,Hyderabad,Telangana,Cod
+1918,2026-06-26,Photo Frame,Decor,3.0,10.0,30.0,Chennai,Tamil Nadu,Net Banking
+2728,2026-03-18,Wooden Coaster Set,Decor,4.0,12.0,48.0,Mumbai,Maharashtra,Cod
+2137,2026-02-26,Wooden Coaster Set,Decor,4.0,12.0,48.0,Unknown,Delhi,Debit Card
+1290,2026-04-16,Curtain Panel,Textile,2.0,28.0,56.0,Jaipur,Rajasthan,Net Banking
+1153,2026-05-02,Wooden Coaster Set,Decor,2.0,12.0,24.0,Unknown,Karnataka,Debit Card
+2399,2026-06-18,Wooden Coaster Set,Decor,4.0,12.0,48.0,Pune,Maharashtra,Debit Card
+2620,2026-02-22,Table Lamp,Lighting,1.0,60.0,60.0,Bangalore,Karnataka,Cod
+2321,2026-05-16,Wooden Coaster Set,Decor,1.0,12.0,12.0,Jaipur,Rajasthan,Upi
+2642,2026-04-23,Table Lamp,Lighting,5.0,60.0,300.0,Hyderabad,Telangana,Cod
+1449,2026-05-18,Curtain Panel,Textile,1.0,28.0,28.0,Ahmedabad,Gujarat,Debit Card
+2196,2026-11-02,Curtain Panel,Textile,1.0,28.0,28.0,Lucknow,Uttar Pradesh,Upi
+1116,2026-06-03,Ceramic Vase,Decor,3.0,25.0,75.0,Chennai,Tamil Nadu,Cod
+2062,2026-01-22,Floor Rug,Textile,5.0,45.0,225.0,Delhi,Delhi,Cod
+1169,2026-12-04,Cushion Cover,Textile,2.0,15.0,30.0,Jaipur,Rajasthan,Debit Card
+1228,2026-05-21,Wooden Coaster Set,Decor,5.0,12.0,60.0,Pune,Maharashtra,Upi
+1224,2026-04-16,Ceramic Vase,Decor,5.0,25.0,125.0,Chennai,Tamil Nadu,Upi
+1737,2026-01-22,Photo Frame,Decor,3.0,10.0,30.0,Mumbai,Maharashtra,Upi
+1279,2026-04-18,Photo Frame,Decor,4.0,10.0,40.0,Delhi,Delhi,Upi
+2359,2026-12-02,Curtain Panel,Textile,4.0,28.0,112.0,Pune,Maharashtra,Cod
+1984,2026-05-04,Wall Clock,Decor,5.0,40.0,200.0,Delhi,Delhi,Cod
+1935,2026-03-14,Wall Clock,Decor,4.0,40.0,160.0,Pune,Maharashtra,Cod
+2019,2026-06-05,Floor Rug,Textile,2.0,45.0,90.0,Mumbai,Maharashtra,Debit Card
+2104,2026-03-03,Photo Frame,Decor,2.0,10.0,20.0,Unknown,Delhi,Credit Card
+1244,2026-02-10,Table Lamp,Lighting,4.0,60.0,240.0,Bangalore,Karnataka,Upi
+2193,2026-05-16,Ceramic Vase,Decor,4.0,25.0,100.0,Pune,Maharashtra,Net Banking
+1541,2026-03-02,Floor Rug,Textile,4.0,45.0,180.0,Kolkata,West Bengal,Cod
+1937,2026-03-02,Table Lamp,Lighting,1.0,60.0,60.0,Mumbai,Maharashtra,Cod
+1580,2026-01-06,Ceramic Vase,Decor,1.0,25.0,25.0,Chennai,Tamil Nadu,Debit Card
+1349,2026-05-21,Photo Frame,Decor,1.0,10.0,10.0,Kolkata,West Bengal,Credit Card
+1351,2026-06-29,Curtain Panel,Textile,3.0,28.0,84.0,Bangalore,Karnataka,Upi
+2667,2026-04-15,Ceramic Vase,Decor,4.0,25.0,100.0,Lucknow,Uttar Pradesh,Net Banking
+1663,2026-07-04,Cushion Cover,Textile,1.0,15.0,15.0,Bangalore,Karnataka,Upi
+2573,2026-01-24,Cushion Cover,Textile,1.0,15.0,15.0,Pune,Maharashtra,Debit Card
+2583,2026-03-25,Cushion Cover,Textile,1.0,15.0,15.0,Ahmedabad,Gujarat,Upi
+2724,2026-09-02,Photo Frame,Decor,3.0,10.0,30.0,Jaipur,Rajasthan,Cod
+2045,2026-05-14,Led Strip Light,Lighting,4.0,35.0,140.0,Kolkata,West Bengal,Debit Card
+2581,2026-05-16,Led Strip Light,Lighting,2.0,35.0,70.0,Jaipur,Rajasthan,Debit Card
+1274,2026-06-19,Ceramic Vase,Decor,1.0,25.0,25.0,Lucknow,Uttar Pradesh,Net Banking
+2721,2026-02-01,Curtain Panel,Textile,1.0,28.0,28.0,Chennai,Tamil Nadu,Net Banking
+2693,2026-08-02,Floor Rug,Textile,3.0,45.0,135.0,Mumbai,Maharashtra,Upi
+1485,2026-03-22,Wall Mirror,Decor,1.0,55.0,55.0,Jaipur,Rajasthan,Cod
+2517,2026-05-27,Wooden Coaster Set,Decor,1.0,12.0,12.0,Kolkata,West Bengal,Upi
+2764,2026-10-03,Table Lamp,Lighting,2.0,60.0,120.0,Unknown,Rajasthan,Credit Card
+1297,2026-01-14,Table Lamp,Lighting,5.0,60.0,300.0,Lucknow,Uttar Pradesh,Net Banking
+1999,2026-06-01,Floor Rug,Textile,4.0,45.0,180.0,Lucknow,Uttar Pradesh,Upi
+1650,2026-01-19,Led Strip Light,Lighting,4.0,35.0,140.0,Hyderabad,Telangana,Cod
+1110,2026-08-04,Curtain Panel,Textile,3.0,28.0,84.0,Kolkata,West Bengal,Net Banking
+2710,2026-06-19,Wooden Coaster Set,Decor,5.0,12.0,60.0,Kolkata,West Bengal,Debit Card
+1949,2026-03-26,Photo Frame,Decor,5.0,10.0,50.0,Hyderabad,Telangana,Upi
+1718,2026-07-04,Wall Mirror,Decor,3.0,55.0,165.0,Pune,Maharashtra,Cod
+2502,2026-08-01,Curtain Panel,Textile,4.0,28.0,112.0,Jaipur,Rajasthan,Cod
+1840,2026-06-02,Floor Rug,Textile,3.0,45.0,135.0,Pune,Maharashtra,Net Banking
+1105,2026-06-23,Wall Clock,Decor,5.0,40.0,200.0,Hyderabad,Telangana,Upi
+2219,2026-03-29,Floor Rug,Textile,2.0,45.0,90.0,Chennai,Tamil Nadu,Upi
+1587,2026-02-18,Cushion Cover,Textile,3.0,15.0,45.0,Ahmedabad,Gujarat,Upi
+1783,2026-03-28,Led Strip Light,Lighting,5.0,35.0,175.0,Delhi,Delhi,Cod
+2069,2026-03-22,Wall Clock,Decor,4.0,40.0,160.0,Pune,Maharashtra,Upi
+2814,2026-11-01,Wooden Coaster Set,Decor,3.0,12.0,36.0,Jaipur,Rajasthan,Upi
+1084,2026-04-01,Table Lamp,Lighting,2.0,60.0,120.0,Bangalore,Karnataka,Credit Card
+1653,2026-04-22,Ceramic Vase,Decor,5.0,25.0,125.0,Kolkata,West Bengal,Debit Card
+2035,2026-08-01,Wall Clock,Decor,1.0,40.0,40.0,Mumbai,Maharashtra,Cod
+2159,2026-12-03,Led Strip Light,Lighting,5.0,35.0,175.0,Kolkata,West Bengal,Debit Card
+1555,2026-04-27,Floor Rug,Textile,3.0,45.0,135.0,Kolkata,West Bengal,Debit Card
+2188,2026-05-20,Table Lamp,Lighting,3.0,60.0,180.0,Kolkata,West Bengal,Upi
+1568,2026-05-23,Cushion Cover,Textile,4.0,15.0,60.0,Mumbai,Maharashtra,Upi
+1626,2026-11-03,Floor Rug,Textile,2.0,45.0,90.0,Ahmedabad,Gujarat,Debit Card
+1841,2026-01-03,Wall Mirror,Decor,5.0,55.0,275.0,Hyderabad,Telangana,Net Banking
+2310,2026-06-03,Curtain Panel,Textile,2.0,28.0,56.0,Mumbai,Maharashtra,Upi
+2594,2026-04-20,Ceramic Vase,Decor,5.0,25.0,125.0,Kolkata,West Bengal,Net Banking
+2477,2026-05-01,Table Lamp,Lighting,1.0,60.0,60.0,Ahmedabad,Gujarat,Cod
+1788,2026-02-22,Ceramic Vase,Decor,1.0,25.0,25.0,Mumbai,Maharashtra,Upi
+2016,2026-02-25,Cushion Cover,Textile,4.0,15.0,60.0,Mumbai,Maharashtra,Cod
+2713,2026-01-06,Cushion Cover,Textile,2.0,15.0,30.0,Kolkata,West Bengal,Cod
+1546,2026-04-24,Led Strip Light,Lighting,3.0,35.0,105.0,Ahmedabad,Gujarat,Cod
+2769,2026-05-21,Photo Frame,Decor,3.0,10.0,30.0,Delhi,Delhi,Credit Card
+1037,2026-06-28,Wooden Coaster Set,Decor,5.0,12.0,60.0,Unknown,Gujarat,Net Banking
+2422,2026-08-04,Table Lamp,Lighting,3.0,60.0,180.0,Mumbai,Maharashtra,Upi
+2081,2026-03-25,Table Lamp,Lighting,1.0,60.0,60.0,Hyderabad,Telangana,Upi
+2403,2026-03-01,Wooden Coaster Set,Decor,4.0,12.0,48.0,Delhi,Delhi,Net Banking
+1262,2026-05-27,Wooden Coaster Set,Decor,5.0,12.0,60.0,Chennai,Tamil Nadu,Upi
+1080,2026-05-07,Table Lamp,Lighting,3.0,60.0,180.0,Jaipur,Rajasthan,Cod
+1968,2026-05-15,Wall Clock,Decor,1.0,40.0,40.0,Lucknow,Uttar Pradesh,Cod
+1355,2026-04-05,Wall Mirror,Decor,3.0,55.0,165.0,Bangalore,Karnataka,Upi
+1373,2026-06-28,Wall Clock,Decor,4.0,40.0,160.0,Ahmedabad,Gujarat,Cod
+2133,2026-04-02,Ceramic Vase,Decor,4.0,25.0,100.0,Hyderabad,Telangana,Cod
+2269,2026-05-26,Floor Rug,Textile,5.0,45.0,225.0,Lucknow,Uttar Pradesh,Cod
+1476,2026-05-29,Floor Rug,Textile,2.0,45.0,90.0,Ahmedabad,Gujarat,Credit Card
+2560,2026-01-26,Wall Clock,Decor,4.0,40.0,160.0,Ahmedabad,Gujarat,Upi
+1062,2026-06-28,Table Lamp,Lighting,4.0,60.0,240.0,Mumbai,Maharashtra,Credit Card
+2183,2026-06-23,Wall Mirror,Decor,5.0,55.0,275.0,Ahmedabad,Gujarat,Credit Card
+2816,2026-02-14,Table Lamp,Lighting,2.0,60.0,120.0,Unknown,Telangana,Cod
+2034,2026-03-25,Cushion Cover,Textile,4.0,15.0,60.0,Kolkata,West Bengal,Debit Card
+2012,2026-02-28,Led Strip Light,Lighting,2.0,35.0,70.0,Mumbai,Maharashtra,Debit Card
+2216,2026-03-29,Photo Frame,Decor,2.0,10.0,20.0,Hyderabad,Telangana,Debit Card
+1821,2026-03-29,Wall Clock,Decor,4.0,40.0,160.0,Hyderabad,Telangana,Credit Card
+1592,2026-06-27,Cushion Cover,Textile,4.0,15.0,60.0,Lucknow,Uttar Pradesh,Upi
+2336,2026-03-03,Led Strip Light,Lighting,5.0,35.0,175.0,Delhi,Delhi,Upi
+1151,2026-04-01,Curtain Panel,Textile,2.0,28.0,56.0,Hyderabad,Telangana,Credit Card
+2093,2026-01-01,Wall Mirror,Decor,2.0,55.0,110.0,Delhi,Delhi,Debit Card
+1270,2026-04-22,Wall Mirror,Decor,3.0,55.0,165.0,Delhi,Delhi,Cod
+1315,2026-09-03,Led Strip Light,Lighting,3.0,35.0,105.0,Lucknow,Uttar Pradesh,Cod
+2659,2026-07-05,Wooden Coaster Set,Decor,4.0,12.0,48.0,Delhi,Delhi,Upi
+2446,2026-03-17,Table Lamp,Lighting,3.0,60.0,180.0,Pune,Maharashtra,Net Banking
+2014,2026-02-25,Table Lamp,Lighting,2.0,60.0,120.0,Ahmedabad,Gujarat,Upi
+2417,2026-01-14,Wall Clock,Decor,5.0,40.0,200.0,Delhi,Delhi,Upi
+1657,2026-02-01,Table Lamp,Lighting,2.0,60.0,120.0,Chennai,Tamil Nadu,Credit Card
+2616,2026-05-29,Led Strip Light,Lighting,1.0,35.0,35.0,Bangalore,Karnataka,Cod
+1008,2026-08-04,Wooden Coaster Set,Decor,4.0,12.0,48.0,Ahmedabad,Gujarat,Net Banking
+1983,2026-01-23,Wall Clock,Decor,2.0,40.0,80.0,Ahmedabad,Gujarat,Upi
+2343,2026-06-17,Table Lamp,Lighting,3.0,60.0,180.0,Lucknow,Uttar Pradesh,Upi
+1627,2026-06-01,Table Lamp,Lighting,4.0,60.0,240.0,Kolkata,West Bengal,Cod
+2731,2026-06-06,Wall Mirror,Decor,3.0,55.0,165.0,Pune,Maharashtra,Cod
+2386,2026-04-26,Cushion Cover,Textile,4.0,15.0,60.0,Kolkata,West Bengal,Credit Card
+1043,2026-03-21,Wall Clock,Decor,2.0,40.0,80.0,Hyderabad,Telangana,Debit Card
+2345,2026-06-23,Ceramic Vase,Decor,3.0,25.0,75.0,Hyderabad,Telangana,Upi
+2253,2026-04-19,Ceramic Vase,Decor,1.0,25.0,25.0,Ahmedabad,Gujarat,Upi
+2556,2026-02-15,Wall Mirror,Decor,5.0,55.0,275.0,Jaipur,Rajasthan,Debit Card
+1352,2026-04-01,Ceramic Vase,Decor,2.0,25.0,50.0,Chennai,Tamil Nadu,Debit Card
+2719,2026-01-31,Curtain Panel,Textile,4.0,28.0,112.0,Lucknow,Uttar Pradesh,Debit Card
+1023,2026-10-01,Ceramic Vase,Decor,5.0,25.0,125.0,Lucknow,Uttar Pradesh,Upi
+1850,2026-04-06,Floor Rug,Textile,5.0,45.0,225.0,Lucknow,Uttar Pradesh,Credit Card
+2344,2026-04-29,Curtain Panel,Textile,2.0,28.0,56.0,Mumbai,Maharashtra,Upi
+1971,2026-02-15,Table Lamp,Lighting,5.0,60.0,300.0,Delhi,Delhi,Debit Card
+1065,2026-11-05,Wooden Coaster Set,Decor,5.0,12.0,60.0,Delhi,Delhi,Net Banking
+1114,2026-01-13,Photo Frame,Decor,1.0,10.0,10.0,Pune,Maharashtra,Upi
+1926,2026-01-13,Wooden Coaster Set,Decor,4.0,12.0,48.0,Kolkata,West Bengal,Upi
+2765,2026-02-05,Floor Rug,Textile,1.0,45.0,45.0,Lucknow,Uttar Pradesh,Cod
+2532,2026-06-25,Table Lamp,Lighting,2.0,60.0,120.0,Ahmedabad,Gujarat,Upi
+1028,2026-05-29,Ceramic Vase,Decor,2.0,25.0,50.0,Unknown,Telangana,Cod
+2170,2026-04-14,Cushion Cover,Textile,2.0,15.0,30.0,Unknown,Karnataka,Upi
+1122,2026-06-15,Curtain Panel,Textile,2.0,28.0,56.0,Kolkata,West Bengal,Debit Card
+1035,2026-02-05,Wall Mirror,Decor,2.0,55.0,110.0,Bangalore,Karnataka,Net Banking
+1635,2026-02-16,Cushion Cover,Textile,1.0,15.0,15.0,Bangalore,Karnataka,Debit Card
+2608,2026-06-04,Curtain Panel,Textile,2.0,28.0,56.0,Hyderabad,Telangana,Upi
+2622,2026-04-19,Wooden Coaster Set,Decor,1.0,12.0,12.0,Bangalore,Karnataka,Credit Card
+2648,2026-04-28,Ceramic Vase,Decor,1.0,25.0,25.0,Lucknow,Uttar Pradesh,Cod
+2548,2026-03-21,Ceramic Vase,Decor,2.0,25.0,50.0,Delhi,Delhi,Debit Card
+1559,2026-01-01,Photo Frame,Decor,4.0,10.0,40.0,Pune,Maharashtra,Upi
+2639,2026-10-02,Floor Rug,Textile,5.0,45.0,225.0,Jaipur,Rajasthan,Net Banking
+2748,2026-04-01,Cushion Cover,Textile,4.0,15.0,60.0,Ahmedabad,Gujarat,Credit Card
+2318,2026-03-26,Wooden Coaster Set,Decor,1.0,12.0,12.0,Kolkata,West Bengal,Debit Card
+1081,2026-07-06,Wooden Coaster Set,Decor,4.0,12.0,48.0,Unknown,Telangana,Debit Card
+2348,2026-03-05,Wall Mirror,Decor,4.0,55.0,220.0,Bangalore,Karnataka,Cod
+2673,2026-06-27,Wall Clock,Decor,1.0,40.0,40.0,Kolkata,West Bengal,Upi
+1878,2026-01-02,Ceramic Vase,Decor,1.0,25.0,25.0,Ahmedabad,Gujarat,Cod
+2341,2026-04-14,Table Lamp,Lighting,1.0,60.0,60.0,Chennai,Tamil Nadu,Cod
+2316,2026-05-31,Cushion Cover,Textile,1.0,15.0,15.0,Mumbai,Maharashtra,Net Banking
+2234,2026-05-24,Curtain Panel,Textile,3.0,28.0,84.0,Ahmedabad,Gujarat,Upi
+1745,2026-03-17,Wall Mirror,Decor,4.0,55.0,220.0,Jaipur,Rajasthan,Cod
+1806,2026-06-17,Photo Frame,Decor,3.0,10.0,30.0,Unknown,Uttar Pradesh,Cod
+1720,2026-12-04,Wall Clock,Decor,1.0,40.0,40.0,Bangalore,Karnataka,Upi
+2801,2026-10-01,Photo Frame,Decor,2.0,10.0,20.0,Kolkata,West Bengal,Upi
+2749,2026-04-23,Ceramic Vase,Decor,3.0,25.0,75.0,Mumbai,Maharashtra,Upi
+1605,2026-02-13,Curtain Panel,Textile,1.0,28.0,28.0,Kolkata,West Bengal,Credit Card
+2117,2026-02-04,Floor Rug,Textile,1.0,45.0,45.0,Chennai,Tamil Nadu,Upi
+2538,2026-01-25,Wooden Coaster Set,Decor,1.0,12.0,12.0,Hyderabad,Telangana,Net Banking
+1205,2026-12-06,Wall Clock,Decor,4.0,40.0,160.0,Chennai,Tamil Nadu,Debit Card
+2596,2026-03-01,Ceramic Vase,Decor,5.0,25.0,125.0,Pune,Maharashtra,Credit Card
+2682,2026-05-19,Floor Rug,Textile,1.0,45.0,45.0,Hyderabad,Telangana,Net Banking
+2067,2026-06-04,Led Strip Light,Lighting,4.0,35.0,140.0,Hyderabad,Telangana,Cod
+1888,2026-12-04,Wall Mirror,Decor,1.0,55.0,55.0,Lucknow,Uttar Pradesh,Net Banking
+1794,2026-02-27,Ceramic Vase,Decor,5.0,25.0,125.0,Kolkata,West Bengal,Credit Card
+1021,2026-04-02,Wall Mirror,Decor,1.0,55.0,55.0,Pune,Maharashtra,Cod
+2381,2026-04-02,Curtain Panel,Textile,3.0,28.0,84.0,Hyderabad,Telangana,Net Banking
+2134,2026-05-04,Curtain Panel,Textile,1.0,28.0,28.0,Kolkata,West Bengal,Cod
+2606,2026-10-03,Ceramic Vase,Decor,5.0,25.0,125.0,Delhi,Delhi,Cod
+2554,2026-05-20,Floor Rug,Textile,2.0,45.0,90.0,Jaipur,Rajasthan,Net Banking
+1581,2026-04-23,Wall Clock,Decor,5.0,40.0,200.0,Ahmedabad,Gujarat,Upi
+2484,2026-03-25,Led Strip Light,Lighting,2.0,35.0,70.0,Ahmedabad,Gujarat,Upi
+1255,2026-01-17,Ceramic Vase,Decor,2.0,25.0,50.0,Jaipur,Rajasthan,Upi
+1972,2026-03-31,Photo Frame,Decor,1.0,10.0,10.0,Lucknow,Uttar Pradesh,Debit Card
+2024,2026-03-05,Ceramic Vase,Decor,5.0,25.0,125.0,Chennai,Tamil Nadu,Upi
+1829,2026-03-18,Led Strip Light,Lighting,2.0,35.0,70.0,Hyderabad,Telangana,Cod
+1512,2026-06-05,Ceramic Vase,Decor,1.0,25.0,25.0,Kolkata,West Bengal,Debit Card
+1922,2026-06-16,Curtain Panel,Textile,2.0,28.0,56.0,Delhi,Delhi,Upi
+2096,2026-01-28,Wooden Coaster Set,Decor,3.0,12.0,36.0,Jaipur,Rajasthan,Credit Card
+2145,2026-02-25,Ceramic Vase,Decor,4.0,25.0,100.0,Chennai,Tamil Nadu,Credit Card
+2395,2026-06-02,Table Lamp,Lighting,2.0,60.0,120.0,Unknown,Rajasthan,Upi
+1029,2026-04-22,Floor Rug,Textile,1.0,45.0,45.0,Chennai,Tamil Nadu,Cod
+2124,2026-01-20,Wall Clock,Decor,3.0,40.0,120.0,Hyderabad,Telangana,Credit Card
+2535,2026-12-05,Floor Rug,Textile,5.0,45.0,225.0,Bangalore,Karnataka,Upi
+1207,2026-02-21,Curtain Panel,Textile,4.0,28.0,112.0,Delhi,Delhi,Net Banking
+2221,2026-01-29,Wall Mirror,Decor,1.0,55.0,55.0,Lucknow,Uttar Pradesh,Cod
+1448,2026-06-25,Photo Frame,Decor,2.0,10.0,20.0,Ahmedabad,Gujarat,Upi
+1098,2026-02-26,Wooden Coaster Set,Decor,3.0,12.0,36.0,Delhi,Delhi,Upi
+1381,2026-02-27,Ceramic Vase,Decor,3.0,25.0,75.0,Delhi,Delhi,Cod
+2233,2026-04-29,Table Lamp,Lighting,5.0,60.0,300.0,Jaipur,Rajasthan,Upi
+1743,2026-03-23,Curtain Panel,Textile,3.0,28.0,84.0,Lucknow,Uttar Pradesh,Cod
+1429,2026-02-23,Curtain Panel,Textile,2.0,28.0,56.0,Chennai,Tamil Nadu,Net Banking
+1934,2026-06-21,Wall Mirror,Decor,5.0,55.0,275.0,Ahmedabad,Gujarat,Upi
+1276,2026-05-27,Ceramic Vase,Decor,1.0,25.0,25.0,Delhi,Delhi,Upi
+1362,2026-09-06,Wooden Coaster Set,Decor,5.0,12.0,60.0,Unknown,Telangana,Cod
+2652,2026-01-03,Cushion Cover,Textile,2.0,15.0,30.0,Lucknow,Uttar Pradesh,Cod
+1184,2026-04-28,Curtain Panel,Textile,2.0,28.0,56.0,Mumbai,Maharashtra,Upi
+2638,2026-04-13,Table Lamp,Lighting,1.0,60.0,60.0,Lucknow,Uttar Pradesh,Upi
+2445,2026-12-01,Cushion Cover,Textile,1.0,15.0,15.0,Jaipur,Rajasthan,Net Banking
+1953,2026-01-04,Led Strip Light,Lighting,3.0,35.0,105.0,Bangalore,Karnataka,Cod
+2112,2026-03-03,Ceramic Vase,Decor,4.0,25.0,100.0,Unknown,West Bengal,Upi
+2116,2026-03-03,Wall Clock,Decor,1.0,40.0,40.0,Delhi,Delhi,Upi
+1593,2026-11-05,Cushion Cover,Textile,2.0,15.0,30.0,Ahmedabad,Gujarat,Debit Card
+1488,2026-02-21,Table Lamp,Lighting,3.0,60.0,180.0,Kolkata,West Bengal,Cod
+1530,2026-02-21,Wall Clock,Decor,5.0,40.0,200.0,Kolkata,West Bengal,Debit Card
+2427,2026-02-23,Ceramic Vase,Decor,3.0,25.0,75.0,Bangalore,Karnataka,Cod
+1780,2026-02-21,Cushion Cover,Textile,5.0,15.0,75.0,Hyderabad,Telangana,Upi
+2351,2026-03-20,Table Lamp,Lighting,2.0,60.0,120.0,Pune,Maharashtra,Upi
+1509,2026-03-23,Curtain Panel,Textile,1.0,28.0,28.0,Ahmedabad,Gujarat,Net Banking
+1252,2026-03-30,Wall Clock,Decor,5.0,40.0,200.0,Hyderabad,Telangana,Upi
+2261,2026-06-03,Wooden Coaster Set,Decor,5.0,12.0,60.0,Bangalore,Karnataka,Cod
+2508,2026-04-27,Curtain Panel,Textile,1.0,28.0,28.0,Unknown,Karnataka,Net Banking
+1136,2026-06-04,Floor Rug,Textile,4.0,45.0,180.0,Chennai,Tamil Nadu,Credit Card
+2658,2026-03-06,Led Strip Light,Lighting,5.0,35.0,175.0,Delhi,Delhi,Net Banking
+1453,2026-01-06,Wall Mirror,Decor,2.0,55.0,110.0,Ahmedabad,Gujarat,Cod
+2294,2026-04-14,Wooden Coaster Set,Decor,3.0,12.0,36.0,Delhi,Delhi,Debit Card
+2798,2026-06-25,Curtain Panel,Textile,2.0,28.0,56.0,Pune,Maharashtra,Upi
+2023,2026-05-23,Table Lamp,Lighting,4.0,60.0,240.0,Chennai,Tamil Nadu,Cod
+1478,2026-02-06,Led Strip Light,Lighting,3.0,35.0,105.0,Chennai,Tamil Nadu,Credit Card
+2469,2026-01-13,Curtain Panel,Textile,1.0,28.0,28.0,Chennai,Tamil Nadu,Debit Card
+1049,2026-06-15,Wall Mirror,Decor,4.0,55.0,220.0,Ahmedabad,Gujarat,Credit Card
+2671,2026-02-06,Floor Rug,Textile,5.0,45.0,225.0,Lucknow,Uttar Pradesh,Credit Card
+1566,2026-10-03,Wall Mirror,Decor,1.0,55.0,55.0,Jaipur,Rajasthan,Debit Card
+2215,2026-08-01,Cushion Cover,Textile,3.0,15.0,45.0,Chennai,Tamil Nadu,Cod
+2203,2026-05-12,Wall Mirror,Decor,1.0,55.0,55.0,Unknown,West Bengal,Net Banking
+1307,2026-01-19,Wall Mirror,Decor,5.0,55.0,275.0,Pune,Maharashtra,Upi
+1711,2026-12-04,Photo Frame,Decor,3.0,10.0,30.0,Chennai,Tamil Nadu,Credit Card
+1020,2026-05-18,Wall Clock,Decor,1.0,40.0,40.0,Delhi,Delhi,Credit Card
+1393,2026-01-01,Table Lamp,Lighting,2.0,60.0,120.0,Unknown,Telangana,Debit Card
+1057,2026-02-06,Cushion Cover,Textile,3.0,15.0,45.0,Hyderabad,Telangana,Cod
+1180,2026-07-04,Curtain Panel,Textile,5.0,28.0,140.0,Lucknow,Uttar Pradesh,Upi
+1742,2026-06-25,Cushion Cover,Textile,2.0,15.0,30.0,Hyderabad,Telangana,Net Banking
+2439,2026-11-05,Wall Mirror,Decor,4.0,55.0,220.0,Unknown,Tamil Nadu,Net Banking
+2396,2026-02-15,Floor Rug,Textile,2.0,45.0,90.0,Chennai,Tamil Nadu,Net Banking
+1216,2026-03-03,Wall Clock,Decor,4.0,40.0,160.0,Kolkata,West Bengal,Upi
+1521,2026-02-13,Wall Mirror,Decor,3.0,55.0,165.0,Chennai,Tamil Nadu,Cod
+1015,2026-05-18,Wall Clock,Decor,2.0,40.0,80.0,Kolkata,West Bengal,Net Banking
+1422,2026-05-26,Floor Rug,Textile,1.0,45.0,45.0,Chennai,Tamil Nadu,Cod
+1366,2026-03-25,Led Strip Light,Lighting,5.0,35.0,175.0,Kolkata,West Bengal,Cod
+2707,2026-03-18,Ceramic Vase,Decor,4.0,25.0,100.0,Mumbai,Maharashtra,Credit Card
+1933,2026-04-17,Wall Clock,Decor,4.0,40.0,160.0,Jaipur,Rajasthan,Net Banking
+1824,2026-02-22,Cushion Cover,Textile,3.0,15.0,45.0,Lucknow,Uttar Pradesh,Credit Card
+1162,2026-05-03,Wooden Coaster Set,Decor,2.0,12.0,24.0,Delhi,Delhi,Cod
+1964,2026-12-04,Wooden Coaster Set,Decor,2.0,12.0,24.0,Hyderabad,Telangana,Cod
+1073,2026-02-10,Curtain Panel,Textile,5.0,28.0,140.0,Lucknow,Uttar Pradesh,Cod
+2325,2026-01-25,Floor Rug,Textile,1.0,45.0,45.0,Jaipur,Rajasthan,Cod
+1483,2026-04-01,Photo Frame,Decor,3.0,10.0,30.0,Jaipur,Rajasthan,Upi
+1229,2026-01-20,Wall Clock,Decor,3.0,40.0,120.0,Bangalore,Karnataka,Credit Card
+1240,2026-06-06,Floor Rug,Textile,3.0,45.0,135.0,Ahmedabad,Gujarat,Credit Card
+2277,2026-03-10,Curtain Panel,Textile,1.0,28.0,28.0,Bangalore,Karnataka,Net Banking
+2705,2026-04-22,Wooden Coaster Set,Decor,3.0,12.0,36.0,Lucknow,Uttar Pradesh,Credit Card
+2584,2026-08-05,Curtain Panel,Textile,4.0,28.0,112.0,Chennai,Tamil Nadu,Upi
+1309,2026-05-05,Floor Rug,Textile,3.0,45.0,135.0,Lucknow,Uttar Pradesh,Credit Card
+2723,2026-04-20,Cushion Cover,Textile,5.0,15.0,75.0,Chennai,Tamil Nadu,Cod
+2564,2026-12-06,Floor Rug,Textile,5.0,45.0,225.0,Hyderabad,Telangana,Upi
+2672,2026-03-15,Photo Frame,Decor,4.0,10.0,40.0,Mumbai,Maharashtra,Upi
+1235,2026-02-18,Floor Rug,Textile,5.0,45.0,225.0,Ahmedabad,Gujarat,Upi
+2528,2026-02-20,Floor Rug,Textile,2.0,45.0,90.0,Bangalore,Karnataka,Debit Card
+1527,2026-06-17,Ceramic Vase,Decor,1.0,25.0,25.0,Ahmedabad,Gujarat,Cod
+2082,2026-03-13,Floor Rug,Textile,5.0,45.0,225.0,Ahmedabad,Gujarat,Credit Card
+1238,2026-05-31,Led Strip Light,Lighting,4.0,35.0,140.0,Chennai,Tamil Nadu,Debit Card
+1616,2026-02-01,Photo Frame,Decor,5.0,10.0,50.0,Bangalore,Karnataka,Credit Card
+1388,2026-04-27,Ceramic Vase,Decor,4.0,25.0,100.0,Mumbai,Maharashtra,Upi
+1906,2026-05-14,Wall Clock,Decor,2.0,40.0,80.0,Bangalore,Karnataka,Upi
+1732,2026-10-05,Wooden Coaster Set,Decor,2.0,12.0,24.0,Hyderabad,Telangana,Debit Card
+2506,2026-12-01,Ceramic Vase,Decor,5.0,25.0,125.0,Kolkata,West Bengal,Cod
+1346,2026-09-01,Table Lamp,Lighting,1.0,60.0,60.0,Chennai,Tamil Nadu,Net Banking
+2298,2026-05-28,Wall Mirror,Decor,2.0,55.0,110.0,Chennai,Tamil Nadu,Upi
+1945,2026-05-03,Wooden Coaster Set,Decor,2.0,12.0,24.0,Pune,Maharashtra,Credit Card
+2729,2026-02-13,Wall Mirror,Decor,1.0,55.0,55.0,Hyderabad,Telangana,Net Banking
+1500,2026-05-16,Led Strip Light,Lighting,5.0,35.0,175.0,Bangalore,Karnataka,Upi
+1667,2026-03-20,Cushion Cover,Textile,1.0,15.0,15.0,Chennai,Tamil Nadu,Upi
+1183,2026-05-02,Table Lamp,Lighting,2.0,60.0,120.0,Hyderabad,Telangana,Debit Card
+2572,2026-02-05,Table Lamp,Lighting,4.0,60.0,240.0,Jaipur,Rajasthan,Debit Card
+2264,2026-05-30,Ceramic Vase,Decor,3.0,25.0,75.0,Lucknow,Uttar Pradesh,Cod
+1173,2026-05-02,Ceramic Vase,Decor,4.0,25.0,100.0,Bangalore,Karnataka,Credit Card
+2090,2026-07-01,Cushion Cover,Textile,3.0,15.0,45.0,Chennai,Tamil Nadu,Upi
+1221,2026-01-18,Wall Mirror,Decor,4.0,55.0,220.0,Hyderabad,Telangana,Upi
+1353,2026-05-20,Table Lamp,Lighting,1.0,60.0,60.0,Bangalore,Karnataka,Debit Card
+1920,2026-04-22,Wall Mirror,Decor,5.0,55.0,275.0,Jaipur,Rajasthan,Upi
+1614,2026-04-23,Curtain Panel,Textile,2.0,28.0,56.0,Delhi,Delhi,Cod
+1582,2026-01-15,Ceramic Vase,Decor,4.0,25.0,100.0,Kolkata,West Bengal,Upi
+1852,2026-03-21,Wooden Coaster Set,Decor,3.0,12.0,36.0,Chennai,Tamil Nadu,Net Banking
+2626,2026-01-17,Cushion Cover,Textile,3.0,15.0,45.0,Mumbai,Maharashtra,Net Banking
+1384,2026-04-24,Wooden Coaster Set,Decor,3.0,12.0,36.0,Hyderabad,Telangana,Credit Card
+1313,2026-07-06,Led Strip Light,Lighting,2.0,35.0,70.0,Jaipur,Rajasthan,Upi
+1210,2026-01-18,Table Lamp,Lighting,2.0,60.0,120.0,Mumbai,Maharashtra,Cod
+2681,2026-04-21,Wall Mirror,Decor,1.0,55.0,55.0,Jaipur,Rajasthan,Debit Card
+2335,2026-09-02,Wall Clock,Decor,1.0,40.0,40.0,Jaipur,Rajasthan,Cod
+1125,2026-10-02,Wall Mirror,Decor,3.0,55.0,165.0,Delhi,Delhi,Upi
+1149,2026-10-01,Wooden Coaster Set,Decor,2.0,12.0,24.0,Kolkata,West Bengal,Cod
+1752,2026-02-05,Wall Clock,Decor,1.0,40.0,40.0,Kolkata,West Bengal,Cod
+1261,2026-03-03,Photo Frame,Decor,5.0,10.0,50.0,Lucknow,Uttar Pradesh,Credit Card
+2282,2026-01-18,Wall Mirror,Decor,5.0,55.0,275.0,Lucknow,Uttar Pradesh,Upi
+1609,2026-11-04,Curtain Panel,Textile,3.0,28.0,84.0,Delhi,Delhi,Upi
+2428,2026-04-28,Table Lamp,Lighting,3.0,60.0,180.0,Pune,Maharashtra,Credit Card
+1447,2026-05-23,Photo Frame,Decor,1.0,10.0,10.0,Jaipur,Rajasthan,Net Banking
+2526,2026-04-27,Wall Mirror,Decor,3.0,55.0,165.0,Jaipur,Rajasthan,Cod
+2292,2026-06-24,Table Lamp,Lighting,4.0,60.0,240.0,Jaipur,Rajasthan,Debit Card
+2519,2026-01-05,Wooden Coaster Set,Decor,5.0,12.0,60.0,Kolkata,West Bengal,Upi
+2026,2026-03-28,Cushion Cover,Textile,3.0,15.0,45.0,Pune,Maharashtra,Upi
+1079,2026-07-01,Wall Clock,Decor,4.0,40.0,160.0,Jaipur,Rajasthan,Cod
+1938,2026-04-23,Curtain Panel,Textile,5.0,28.0,140.0,Jaipur,Rajasthan,Credit Card
+1161,2026-02-15,Wall Mirror,Decor,1.0,55.0,55.0,Kolkata,West Bengal,Credit Card
+2331,2026-03-22,Wall Clock,Decor,1.0,40.0,40.0,Mumbai,Maharashtra,Net Banking
+1154,2026-06-20,Led Strip Light,Lighting,1.0,35.0,35.0,Delhi,Delhi,Cod
+2056,2026-02-17,Wall Clock,Decor,5.0,40.0,200.0,Ahmedabad,Gujarat,Upi
+1898,2026-04-26,Photo Frame,Decor,3.0,10.0,30.0,Lucknow,Uttar Pradesh,Upi
+2251,2026-02-24,Wall Clock,Decor,1.0,40.0,40.0,Lucknow,Uttar Pradesh,Cod
+2227,2026-07-06,Wooden Coaster Set,Decor,3.0,12.0,36.0,Jaipur,Rajasthan,Upi
+1915,2026-02-25,Led Strip Light,Lighting,2.0,35.0,70.0,Ahmedabad,Gujarat,Credit Card
+1082,2026-01-02,Led Strip Light,Lighting,2.0,35.0,70.0,Ahmedabad,Gujarat,Cod
+2770,2026-06-04,Led Strip Light,Lighting,1.0,35.0,35.0,Hyderabad,Telangana,Cod
+1565,2026-03-23,Ceramic Vase,Decor,1.0,25.0,25.0,Hyderabad,Telangana,Upi
+2412,2026-03-16,Photo Frame,Decor,3.0,10.0,30.0,Hyderabad,Telangana,Net Banking
+2768,2026-06-05,Photo Frame,Decor,3.0,10.0,30.0,Jaipur,Rajasthan,Cod
+1181,2026-03-04,Table Lamp,Lighting,3.0,60.0,180.0,Hyderabad,Telangana,Upi
+2178,2026-01-26,Curtain Panel,Textile,2.0,28.0,56.0,Bangalore,Karnataka,Upi
+1771,2026-06-20,Photo Frame,Decor,5.0,10.0,50.0,Jaipur,Rajasthan,Cod
+1380,2026-02-10,Photo Frame,Decor,4.0,10.0,40.0,Chennai,Tamil Nadu,Upi
+2314,2026-01-01,Ceramic Vase,Decor,2.0,25.0,50.0,Ahmedabad,Gujarat,Upi
+2486,2026-11-06,Wooden Coaster Set,Decor,4.0,12.0,48.0,Hyderabad,Telangana,Upi
+2646,2026-04-25,Wall Mirror,Decor,2.0,55.0,110.0,Pune,Maharashtra,Credit Card
+2429,2026-06-19,Wooden Coaster Set,Decor,3.0,12.0,36.0,Ahmedabad,Gujarat,Net Banking
+1837,2026-04-06,Ceramic Vase,Decor,5.0,25.0,125.0,Pune,Maharashtra,Credit Card
+1775,2026-03-19,Wall Clock,Decor,5.0,40.0,200.0,Lucknow,Uttar Pradesh,Upi
+1102,2026-06-15,Led Strip Light,Lighting,1.0,35.0,35.0,Pune,Maharashtra,Debit Card
+1264,2026-04-18,Cushion Cover,Textile,3.0,15.0,45.0,Chennai,Tamil Nadu,Debit Card
+1182,2026-03-06,Ceramic Vase,Decor,5.0,25.0,125.0,Unknown,West Bengal,Net Banking
+1215,2026-01-22,Wooden Coaster Set,Decor,3.0,12.0,36.0,Jaipur,Rajasthan,Credit Card
+1426,2026-08-03,Floor Rug,Textile,5.0,45.0,225.0,Lucknow,Uttar Pradesh,Net Banking
+2689,2026-04-04,Cushion Cover,Textile,2.0,15.0,30.0,Chennai,Tamil Nadu,Debit Card
+1282,2026-04-05,Floor Rug,Textile,2.0,45.0,90.0,Kolkata,West Bengal,Upi
+1220,2026-02-27,Ceramic Vase,Decor,4.0,25.0,100.0,Kolkata,West Bengal,Net Banking
+2380,2026-04-13,Wall Clock,Decor,2.0,40.0,80.0,Chennai,Tamil Nadu,Debit Card
+1461,2026-04-26,Photo Frame,Decor,3.0,10.0,30.0,Jaipur,Rajasthan,Upi
+1632,2026-05-13,Wooden Coaster Set,Decor,1.0,12.0,12.0,Kolkata,West Bengal,Cod
+1838,2026-01-26,Photo Frame,Decor,2.0,10.0,20.0,Lucknow,Uttar Pradesh,Upi
+2545,2026-01-23,Cushion Cover,Textile,4.0,15.0,60.0,Bangalore,Karnataka,Cod
+2525,2026-04-16,Photo Frame,Decor,5.0,10.0,50.0,Jaipur,Rajasthan,Upi
+2550,2026-12-03,Wooden Coaster Set,Decor,2.0,12.0,24.0,Lucknow,Uttar Pradesh,Debit Card
+2785,2026-05-25,Wooden Coaster Set,Decor,3.0,12.0,36.0,Hyderabad,Telangana,Credit Card
+1130,2026-12-01,Floor Rug,Textile,1.0,45.0,45.0,Lucknow,Uttar Pradesh,Upi
+2072,2026-01-25,Photo Frame,Decor,1.0,10.0,10.0,Bangalore,Karnataka,Credit Card
+2811,2026-03-14,Led Strip Light,Lighting,5.0,35.0,175.0,Lucknow,Uttar Pradesh,Upi
+2042,2026-01-23,Wooden Coaster Set,Decor,4.0,12.0,48.0,Delhi,Delhi,Debit Card
+1624,2026-05-06,Cushion Cover,Textile,2.0,15.0,30.0,Jaipur,Rajasthan,Upi
+2236,2026-05-25,Cushion Cover,Textile,2.0,15.0,30.0,Delhi,Delhi,Cod
+1497,2026-06-18,Wall Mirror,Decor,4.0,55.0,220.0,Lucknow,Uttar Pradesh,Upi
+2461,2026-05-28,Table Lamp,Lighting,3.0,60.0,180.0,Delhi,Delhi,Upi
+1195,2026-07-06,Curtain Panel,Textile,3.0,28.0,84.0,Delhi,Delhi,Upi
+1369,2026-03-18,Floor Rug,Textile,3.0,45.0,135.0,Lucknow,Uttar Pradesh,Cod
+1554,2026-06-02,Floor Rug,Textile,5.0,45.0,225.0,Hyderabad,Telangana,Upi
+2580,2026-06-24,Curtain Panel,Textile,4.0,28.0,112.0,Pune,Maharashtra,Cod
+1482,2026-01-17,Curtain Panel,Textile,1.0,28.0,28.0,Mumbai,Maharashtra,Upi
+1398,2026-04-20,Floor Rug,Textile,3.0,45.0,135.0,Chennai,Tamil Nadu,Upi
+1348,2026-03-19,Led Strip Light,Lighting,2.0,35.0,70.0,Chennai,Tamil Nadu,Cod
+1828,2026-01-01,Wall Clock,Decor,2.0,40.0,80.0,Ahmedabad,Gujarat,Credit Card
+1526,2026-11-04,Photo Frame,Decor,1.0,10.0,10.0,Pune,Maharashtra,Upi
+1306,2026-02-24,Photo Frame,Decor,3.0,10.0,30.0,Jaipur,Rajasthan,Upi
+1340,2026-05-26,Curtain Panel,Textile,5.0,28.0,140.0,Delhi,Delhi,Debit Card
+1961,2026-05-18,Table Lamp,Lighting,2.0,60.0,120.0,Pune,Maharashtra,Upi
+1157,2026-01-24,Cushion Cover,Textile,4.0,15.0,60.0,Ahmedabad,Gujarat,Upi
+1895,2026-01-31,Photo Frame,Decor,5.0,10.0,50.0,Lucknow,Uttar Pradesh,Upi
+2694,2026-03-01,Wall Mirror,Decor,4.0,55.0,220.0,Delhi,Delhi,Debit Card
+1329,2026-01-04,Table Lamp,Lighting,4.0,60.0,240.0,Kolkata,West Bengal,Cod
+2100,2026-05-01,Table Lamp,Lighting,1.0,60.0,60.0,Hyderabad,Telangana,Cod
+1048,2026-01-04,Led Strip Light,Lighting,2.0,35.0,70.0,Chennai,Tamil Nadu,Cod
+1354,2026-02-20,Curtain Panel,Textile,1.0,28.0,28.0,Pune,Maharashtra,Debit Card
+1825,2026-03-09,Curtain Panel,Textile,4.0,28.0,112.0,Hyderabad,Telangana,Cod
+1254,2026-03-24,Cushion Cover,Textile,4.0,15.0,60.0,Kolkata,West Bengal,Debit Card
+1168,2026-02-25,Floor Rug,Textile,5.0,45.0,225.0,Chennai,Tamil Nadu,Credit Card
+2054,2026-04-06,Wall Clock,Decor,2.0,40.0,80.0,Ahmedabad,Gujarat,Debit Card
+1819,2026-01-19,Floor Rug,Textile,1.0,45.0,45.0,Chennai,Tamil Nadu,Cod
+2468,2026-05-22,Led Strip Light,Lighting,5.0,35.0,175.0,Hyderabad,Telangana,Upi
+1148,2026-03-15,Curtain Panel,Textile,2.0,28.0,56.0,Mumbai,Maharashtra,Upi
+2607,2026-01-26,Wall Clock,Decor,2.0,40.0,80.0,Pune,Maharashtra,Upi
+2740,2026-03-24,Curtain Panel,Textile,5.0,28.0,140.0,Pune,Maharashtra,Debit Card
+1884,2026-10-03,Wooden Coaster Set,Decor,3.0,12.0,36.0,Chennai,Tamil Nadu,Cod
+2302,2026-01-29,Cushion Cover,Textile,1.0,15.0,15.0,Delhi,Delhi,Cod
+2375,2026-08-03,Wall Mirror,Decor,2.0,55.0,110.0,Mumbai,Maharashtra,Upi
+2218,2026-03-08,Wall Clock,Decor,2.0,40.0,80.0,Delhi,Delhi,Debit Card
+2418,2026-04-11,Led Strip Light,Lighting,5.0,35.0,175.0,Ahmedabad,Gujarat,Debit Card
+1807,2026-06-13,Curtain Panel,Textile,4.0,28.0,112.0,Bangalore,Karnataka,Upi
+2128,2026-01-21,Wall Mirror,Decor,2.0,55.0,110.0,Delhi,Delhi,Net Banking
+1133,2026-03-25,Wooden Coaster Set,Decor,2.0,12.0,24.0,Chennai,Tamil Nadu,Upi
+1542,2026-06-20,Cushion Cover,Textile,1.0,15.0,15.0,Delhi,Delhi,Upi
+1217,2026-05-14,Ceramic Vase,Decor,3.0,25.0,75.0,Hyderabad,Telangana,Net Banking
+1364,2026-01-26,Cushion Cover,Textile,1.0,15.0,15.0,Jaipur,Rajasthan,Cod
+1334,2026-02-03,Cushion Cover,Textile,2.0,15.0,30.0,Hyderabad,Telangana,Credit Card
+1198,2026-03-15,Ceramic Vase,Decor,5.0,25.0,125.0,Lucknow,Uttar Pradesh,Upi
+2077,2026-02-26,Photo Frame,Decor,2.0,10.0,20.0,Jaipur,Rajasthan,Net Banking
+1777,2026-05-13,Ceramic Vase,Decor,2.0,25.0,50.0,Delhi,Delhi,Net Banking
+1134,2026-05-30,Curtain Panel,Textile,2.0,28.0,56.0,Mumbai,Maharashtra,Net Banking
+1623,2026-05-14,Led Strip Light,Lighting,1.0,35.0,35.0,Kolkata,West Bengal,Upi
+1070,2026-04-22,Photo Frame,Decor,1.0,10.0,10.0,Pune,Maharashtra,Upi
+2631,2026-06-28,Wall Mirror,Decor,1.0,55.0,55.0,Jaipur,Rajasthan,Credit Card
+2617,2026-05-04,Wall Clock,Decor,2.0,40.0,80.0,Jaipur,Rajasthan,Cod
+1941,2026-01-04,Cushion Cover,Textile,2.0,15.0,30.0,Delhi,Delhi,Upi
+1256,2026-06-30,Cushion Cover,Textile,3.0,15.0,45.0,Ahmedabad,Gujarat,Upi
+2372,2026-06-20,Photo Frame,Decor,4.0,10.0,40.0,Jaipur,Rajasthan,Credit Card
+2174,2026-03-15,Wall Mirror,Decor,5.0,55.0,275.0,Bangalore,Karnataka,Cod
+1758,2026-04-29,Floor Rug,Textile,2.0,45.0,90.0,Pune,Maharashtra,Credit Card
+2805,2026-05-30,Curtain Panel,Textile,1.0,28.0,28.0,Mumbai,Maharashtra,Debit Card
+2141,2026-01-25,Floor Rug,Textile,3.0,45.0,135.0,Lucknow,Uttar Pradesh,Upi
+1197,2026-10-05,Curtain Panel,Textile,5.0,28.0,140.0,Kolkata,West Bengal,Net Banking
+2366,2026-03-06,Wall Clock,Decor,2.0,40.0,80.0,Ahmedabad,Gujarat,Upi
+2247,2026-01-14,Curtain Panel,Textile,2.0,28.0,56.0,Pune,Maharashtra,Credit Card
+2078,2026-01-13,Table Lamp,Lighting,5.0,60.0,300.0,Jaipur,Rajasthan,Cod
+1061,2026-06-18,Wooden Coaster Set,Decor,1.0,12.0,12.0,Ahmedabad,Gujarat,Cod
+1421,2026-04-26,Curtain Panel,Textile,5.0,28.0,140.0,Bangalore,Karnataka,Upi
+1108,2026-10-01,Wall Mirror,Decor,5.0,55.0,275.0,Lucknow,Uttar Pradesh,Credit Card
+2460,2026-06-19,Wall Mirror,Decor,3.0,55.0,165.0,Mumbai,Maharashtra,Credit Card
+1823,2026-06-20,Floor Rug,Textile,2.0,45.0,90.0,Pune,Maharashtra,Net Banking
+1689,2026-03-25,Led Strip Light,Lighting,3.0,35.0,105.0,Delhi,Delhi,Cod
+1595,2026-04-26,Cushion Cover,Textile,2.0,15.0,30.0,Kolkata,West Bengal,Debit Card
+2365,2026-03-30,Wooden Coaster Set,Decor,1.0,12.0,12.0,Lucknow,Uttar Pradesh,Debit Card
+1535,2026-02-01,Wall Clock,Decor,1.0,40.0,40.0,Mumbai,Maharashtra,Cod
+2610,2026-05-31,Cushion Cover,Textile,5.0,15.0,75.0,Kolkata,West Bengal,Upi
+2730,2026-06-06,Table Lamp,Lighting,3.0,60.0,180.0,Mumbai,Maharashtra,Credit Card
+2332,2026-03-22,Curtain Panel,Textile,5.0,28.0,140.0,Mumbai,Maharashtra,Cod
+2120,2026-01-11,Led Strip Light,Lighting,2.0,35.0,70.0,Mumbai,Maharashtra,Cod
+1503,2026-10-03,Wall Clock,Decor,4.0,40.0,160.0,Delhi,Delhi,Debit Card
+1339,2026-02-20,Cushion Cover,Textile,4.0,15.0,60.0,Ahmedabad,Gujarat,Debit Card
+2523,2026-04-15,Led Strip Light,Lighting,4.0,35.0,140.0,Lucknow,Uttar Pradesh,Upi
+1589,2026-02-04,Ceramic Vase,Decor,1.0,25.0,25.0,Delhi,Delhi,Upi
+2562,2026-02-27,Wall Clock,Decor,3.0,40.0,120.0,Delhi,Delhi,Upi
+2323,2026-05-28,Led Strip Light,Lighting,5.0,35.0,175.0,Delhi,Delhi,Upi
+2288,2026-12-04,Cushion Cover,Textile,5.0,15.0,75.0,Jaipur,Rajasthan,Debit Card
+1987,2026-08-06,Wooden Coaster Set,Decor,1.0,12.0,12.0,Chennai,Tamil Nadu,Upi
+2456,2026-01-27,Wooden Coaster Set,Decor,4.0,12.0,48.0,Unknown,Maharashtra,Upi
+2790,2026-07-02,Wall Clock,Decor,5.0,40.0,200.0,Ahmedabad,Gujarat,Upi
+1321,2026-03-06,Floor Rug,Textile,5.0,45.0,225.0,Pune,Maharashtra,Upi
+2722,2026-02-09,Led Strip Light,Lighting,1.0,35.0,35.0,Hyderabad,Telangana,Upi
+2656,2026-06-04,Photo Frame,Decor,2.0,10.0,20.0,Lucknow,Uttar Pradesh,Net Banking
+2232,2026-02-02,Table Lamp,Lighting,1.0,60.0,60.0,Mumbai,Maharashtra,Upi
+2762,2026-04-17,Curtain Panel,Textile,4.0,28.0,112.0,Unknown,Maharashtra,Cod
+1033,2026-07-02,Wooden Coaster Set,Decor,2.0,12.0,24.0,Mumbai,Maharashtra,Upi
+1007,2026-04-20,Photo Frame,Decor,5.0,10.0,50.0,Kolkata,West Bengal,Credit Card
+2520,2026-01-29,Wooden Coaster Set,Decor,4.0,12.0,48.0,Jaipur,Rajasthan,Debit Card
+1676,2026-03-25,Curtain Panel,Textile,2.0,28.0,56.0,Kolkata,West Bengal,Net Banking
+2129,2026-02-01,Wall Mirror,Decor,4.0,55.0,220.0,Hyderabad,Telangana,Net Banking
+2248,2026-04-23,Led Strip Light,Lighting,5.0,35.0,175.0,Bangalore,Karnataka,Credit Card
+2368,2026-04-17,Wooden Coaster Set,Decor,3.0,12.0,36.0,Kolkata,West Bengal,Upi
+1053,2026-01-30,Ceramic Vase,Decor,4.0,25.0,100.0,Kolkata,West Bengal,Cod
+2590,2026-07-04,Table Lamp,Lighting,3.0,60.0,180.0,Pune,Maharashtra,Upi
+2746,2026-04-05,Curtain Panel,Textile,2.0,28.0,56.0,Lucknow,Uttar Pradesh,Upi
+1889,2026-03-23,Wooden Coaster Set,Decor,3.0,12.0,36.0,Pune,Maharashtra,Cod
+2778,2026-01-25,Floor Rug,Textile,1.0,45.0,45.0,Kolkata,West Bengal,Net Banking
+2361,2026-05-02,Ceramic Vase,Decor,5.0,25.0,125.0,Unknown,Delhi,Credit Card
+2339,2026-03-27,Ceramic Vase,Decor,5.0,25.0,125.0,Chennai,Tamil Nadu,Cod
+2064,2026-06-11,Led Strip Light,Lighting,5.0,35.0,175.0,Hyderabad,Telangana,Credit Card
+2570,2026-06-16,Cushion Cover,Textile,1.0,15.0,15.0,Hyderabad,Telangana,Net Banking
+2789,2026-02-27,Cushion Cover,Textile,5.0,15.0,75.0,Bangalore,Karnataka,Upi
+1814,2026-04-03,Cushion Cover,Textile,3.0,15.0,45.0,Chennai,Tamil Nadu,Upi
+2123,2026-04-19,Led Strip Light,Lighting,5.0,35.0,175.0,Pune,Maharashtra,Credit Card
+2676,2026-01-25,Led Strip Light,Lighting,1.0,35.0,35.0,Ahmedabad,Gujarat,Upi
+1277,2026-01-26,Photo Frame,Decor,1.0,10.0,10.0,Mumbai,Maharashtra,Cod
+1769,2026-03-15,Curtain Panel,Textile,3.0,28.0,84.0,Ahmedabad,Gujarat,Cod
+1596,2026-01-04,Wall Clock,Decor,5.0,40.0,200.0,Ahmedabad,Gujarat,Debit Card
+2589,2026-04-13,Ceramic Vase,Decor,1.0,25.0,25.0,Ahmedabad,Gujarat,Upi
+2333,2026-06-15,Led Strip Light,Lighting,2.0,35.0,70.0,Kolkata,West Bengal,Net Banking
+2750,2026-05-04,Photo Frame,Decor,3.0,10.0,30.0,Jaipur,Rajasthan,Cod
+2092,2026-07-06,Photo Frame,Decor,1.0,10.0,10.0,Kolkata,West Bengal,Credit Card
+2362,2026-03-13,Table Lamp,Lighting,3.0,60.0,180.0,Hyderabad,Telangana,Cod
+1439,2026-01-21,Led Strip Light,Lighting,3.0,35.0,105.0,Hyderabad,Telangana,Upi
+1633,2026-01-28,Wooden Coaster Set,Decor,1.0,12.0,12.0,Chennai,Tamil Nadu,Credit Card
+2223,2026-03-23,Wall Mirror,Decor,4.0,55.0,220.0,Delhi,Delhi,Upi
+2431,2026-02-16,Led Strip Light,Lighting,1.0,35.0,35.0,Lucknow,Uttar Pradesh,Debit Card
+1548,2026-04-15,Cushion Cover,Textile,4.0,15.0,60.0,Jaipur,Rajasthan,Upi
+1096,2026-01-19,Cushion Cover,Textile,3.0,15.0,45.0,Mumbai,Maharashtra,Upi
+1360,2026-03-03,Floor Rug,Textile,5.0,45.0,225.0,Pune,Maharashtra,Debit Card
+1406,2026-02-22,Wall Mirror,Decor,2.0,55.0,110.0,Ahmedabad,Gujarat,Upi
+2637,2026-09-03,Wall Clock,Decor,1.0,40.0,40.0,Jaipur,Rajasthan,Upi
+1638,2026-07-04,Cushion Cover,Textile,4.0,15.0,60.0,Chennai,Tamil Nadu,Upi
+1072,2026-02-13,Wall Mirror,Decor,2.0,55.0,110.0,Lucknow,Uttar Pradesh,Upi
+1694,2026-05-19,Ceramic Vase,Decor,1.0,25.0,25.0,Chennai,Tamil Nadu,Credit Card
+1495,2026-03-14,Wooden Coaster Set,Decor,3.0,12.0,36.0,Mumbai,Maharashtra,Cod
+2037,2026-02-14,Ceramic Vase,Decor,4.0,25.0,100.0,Bangalore,Karnataka,Cod
+2803,2026-09-05,Photo Frame,Decor,3.0,10.0,30.0,Chennai,Tamil Nadu,Credit Card
+2322,2026-01-06,Wall Clock,Decor,3.0,40.0,120.0,Chennai,Tamil Nadu,Debit Card
+2364,2026-06-28,Curtain Panel,Textile,2.0,28.0,56.0,Bangalore,Karnataka,Net Banking
+1641,2026-06-05,Wall Clock,Decor,3.0,40.0,120.0,Jaipur,Rajasthan,Cod
+2032,2026-04-14,Floor Rug,Textile,5.0,45.0,225.0,Mumbai,Maharashtra,Net Banking
+2001,2026-07-01,Cushion Cover,Textile,5.0,15.0,75.0,Delhi,Delhi,Cod
+2702,2026-06-17,Wooden Coaster Set,Decor,5.0,12.0,60.0,Ahmedabad,Gujarat,Cod
+1325,2026-04-05,Cushion Cover,Textile,5.0,15.0,75.0,Hyderabad,Telangana,Net Banking
+2807,2026-05-04,Wooden Coaster Set,Decor,5.0,12.0,60.0,Hyderabad,Telangana,Upi
+1704,2026-05-22,Table Lamp,Lighting,2.0,60.0,120.0,Kolkata,West Bengal,Upi
+2612,2026-11-05,Curtain Panel,Textile,1.0,28.0,28.0,Ahmedabad,Gujarat,Credit Card
+1193,2026-02-20,Wooden Coaster Set,Decor,5.0,12.0,60.0,Kolkata,West Bengal,Credit Card
+1717,2026-03-22,Led Strip Light,Lighting,5.0,35.0,175.0,Kolkata,West Bengal,Cod
+1919,2026-07-03,Led Strip Light,Lighting,3.0,35.0,105.0,Mumbai,Maharashtra,Debit Card
+1390,2026-02-16,Wall Clock,Decor,1.0,40.0,40.0,Jaipur,Rajasthan,Debit Card
+2300,2026-01-13,Wooden Coaster Set,Decor,5.0,12.0,60.0,Chennai,Tamil Nadu,Cod
+1331,2026-05-18,Wall Clock,Decor,3.0,40.0,120.0,Lucknow,Uttar Pradesh,Debit Card
+2697,2026-05-30,Led Strip Light,Lighting,4.0,35.0,140.0,Pune,Maharashtra,Net Banking
+1843,2026-05-20,Cushion Cover,Textile,4.0,15.0,60.0,Bangalore,Karnataka,Upi
+1477,2026-05-12,Photo Frame,Decor,1.0,10.0,10.0,Pune,Maharashtra,Cod
+1492,2026-06-05,Curtain Panel,Textile,4.0,28.0,112.0,Jaipur,Rajasthan,Upi
+2030,2026-11-05,Photo Frame,Decor,3.0,10.0,30.0,Bangalore,Karnataka,Credit Card
+1350,2026-06-06,Wooden Coaster Set,Decor,5.0,12.0,60.0,Hyderabad,Telangana,Net Banking
+1332,2026-04-05,Curtain Panel,Textile,1.0,28.0,28.0,Kolkata,West Bengal,Cod
+1139,2026-03-18,Wall Mirror,Decor,5.0,55.0,275.0,Mumbai,Maharashtra,Debit Card
+1109,2026-04-24,Ceramic Vase,Decor,2.0,25.0,50.0,Ahmedabad,Gujarat,Net Banking
+2109,2026-12-03,Table Lamp,Lighting,5.0,60.0,300.0,Jaipur,Rajasthan,Upi
+1326,2026-01-26,Curtain Panel,Textile,2.0,28.0,56.0,Chennai,Tamil Nadu,Cod
+1248,2026-05-14,Cushion Cover,Textile,4.0,15.0,60.0,Jaipur,Rajasthan,Upi
+2309,2026-05-16,Floor Rug,Textile,5.0,45.0,225.0,Delhi,Delhi,Upi
+1475,2026-01-18,Cushion Cover,Textile,4.0,15.0,60.0,Chennai,Tamil Nadu,Net Banking
+2553,2026-04-02,Wooden Coaster Set,Decor,5.0,12.0,60.0,Lucknow,Uttar Pradesh,Cod
+1551,2026-02-20,Led Strip Light,Lighting,4.0,35.0,140.0,Unknown,Maharashtra,Cod
+1564,2026-02-13,Wall Clock,Decor,5.0,40.0,200.0,Delhi,Delhi,Cod
+1811,2026-01-05,Led Strip Light,Lighting,3.0,35.0,105.0,Hyderabad,Telangana,Upi
+2592,2026-12-04,Cushion Cover,Textile,1.0,15.0,15.0,Chennai,Tamil Nadu,Cod
+2701,2026-03-16,Table Lamp,Lighting,4.0,60.0,240.0,Delhi,Delhi,Cod
+1405,2026-04-05,Wall Clock,Decor,1.0,40.0,40.0,Delhi,Delhi,Cod
+1088,2026-06-04,Led Strip Light,Lighting,3.0,35.0,105.0,Ahmedabad,Gujarat,Upi
+2400,2026-03-10,Wall Clock,Decor,4.0,40.0,160.0,Chennai,Tamil Nadu,Upi
+1642,2026-02-13,Wall Mirror,Decor,4.0,55.0,220.0,Pune,Maharashtra,Credit Card
+1909,2026-09-03,Wall Mirror,Decor,3.0,55.0,165.0,Bangalore,Karnataka,Upi
+2378,2026-03-03,Led Strip Light,Lighting,3.0,35.0,105.0,Lucknow,Uttar Pradesh,Debit Card
+2543,2026-06-20,Led Strip Light,Lighting,3.0,35.0,105.0,Kolkata,West Bengal,Credit Card
+1591,2026-05-04,Cushion Cover,Textile,2.0,15.0,30.0,Delhi,Delhi,Upi
+2307,2026-01-14,Led Strip Light,Lighting,4.0,35.0,140.0,Bangalore,Karnataka,Cod
+1989,2026-12-06,Curtain Panel,Textile,3.0,28.0,84.0,Delhi,Delhi,Credit Card
+1446,2026-06-02,Curtain Panel,Textile,2.0,28.0,56.0,Jaipur,Rajasthan,Credit Card
+1608,2026-04-06,Table Lamp,Lighting,4.0,60.0,240.0,Jaipur,Rajasthan,Debit Card
+2226,2026-03-18,Curtain Panel,Textile,3.0,28.0,84.0,Delhi,Delhi,Cod
+1189,2026-12-01,Led Strip Light,Lighting,5.0,35.0,175.0,Kolkata,West Bengal,Net Banking
+1163,2026-01-26,Ceramic Vase,Decor,1.0,25.0,25.0,Ahmedabad,Gujarat,Upi
+1177,2026-02-28,Wall Clock,Decor,1.0,40.0,40.0,Unknown,Telangana,Upi
+1412,2026-04-27,Led Strip Light,Lighting,3.0,35.0,105.0,Pune,Maharashtra,Debit Card
+1471,2026-03-20,Led Strip Light,Lighting,3.0,35.0,105.0,Jaipur,Rajasthan,Debit Card
+2103,2026-06-20,Ceramic Vase,Decor,3.0,25.0,75.0,Ahmedabad,Gujarat,Cod
+1845,2026-03-17,Wall Mirror,Decor,1.0,55.0,55.0,Hyderabad,Telangana,Cod
+1090,2026-05-23,Cushion Cover,Textile,3.0,15.0,45.0,Hyderabad,Telangana,Net Banking
+1673,2026-04-04,Curtain Panel,Textile,3.0,28.0,84.0,Delhi,Delhi,Debit Card
+2758,2026-01-30,Photo Frame,Decor,5.0,10.0,50.0,Unknown,Gujarat,Credit Card
+1715,2026-03-22,Wall Clock,Decor,4.0,40.0,160.0,Delhi,Delhi,Cod
+1558,2026-02-09,Floor Rug,Textile,5.0,45.0,225.0,Chennai,Tamil Nadu,Net Banking
+1242,2026-01-26,Wooden Coaster Set,Decor,4.0,12.0,48.0,Lucknow,Uttar Pradesh,Credit Card
+2444,2026-11-01,Photo Frame,Decor,2.0,10.0,20.0,Pune,Maharashtra,Upi
+2541,2026-02-28,Led Strip Light,Lighting,4.0,35.0,140.0,Chennai,Tamil Nadu,Cod
+1556,2026-08-05,Wooden Coaster Set,Decor,5.0,12.0,60.0,Ahmedabad,Gujarat,Cod
+1544,2026-01-04,Curtain Panel,Textile,3.0,28.0,84.0,Jaipur,Rajasthan,Cod
+1129,2026-07-06,Wall Mirror,Decor,3.0,55.0,165.0,Jaipur,Rajasthan,Upi
+2099,2026-03-28,Cushion Cover,Textile,2.0,15.0,30.0,Lucknow,Uttar Pradesh,Upi
+1643,2026-09-04,Ceramic Vase,Decor,3.0,25.0,75.0,Bangalore,Karnataka,Cod
+1739,2026-03-18,Curtain Panel,Textile,2.0,28.0,56.0,Lucknow,Uttar Pradesh,Upi
+1522,2026-03-04,Curtain Panel,Textile,3.0,28.0,84.0,Hyderabad,Telangana,Net Banking
+2674,2026-06-18,Led Strip Light,Lighting,2.0,35.0,70.0,Pune,Maharashtra,Cod
+2147,2026-06-19,Cushion Cover,Textile,1.0,15.0,15.0,Lucknow,Uttar Pradesh,Cod
+2662,2026-06-17,Wall Clock,Decor,1.0,40.0,40.0,Ahmedabad,Gujarat,Upi
+1416,2026-12-06,Ceramic Vase,Decor,5.0,25.0,125.0,Delhi,Delhi,Cod
+2727,2026-09-02,Curtain Panel,Textile,3.0,28.0,84.0,Pune,Maharashtra,Cod
+1030,2026-05-22,Wooden Coaster Set,Decor,3.0,12.0,36.0,Kolkata,West Bengal,Upi
+1365,2026-02-04,Wall Clock,Decor,5.0,40.0,200.0,Kolkata,West Bengal,Credit Card
+2017,2026-06-26,Photo Frame,Decor,3.0,10.0,30.0,Chennai,Tamil Nadu,Upi
+1486,2026-06-25,Curtain Panel,Textile,3.0,28.0,84.0,Ahmedabad,Gujarat,Net Banking
+2337,2026-05-09,Photo Frame,Decor,5.0,10.0,50.0,Delhi,Delhi,Net Banking
+1621,2026-06-13,Floor Rug,Textile,5.0,45.0,225.0,Jaipur,Rajasthan,Credit Card
+1433,2026-07-01,Photo Frame,Decor,1.0,10.0,10.0,Mumbai,Maharashtra,Net Banking
+2493,2026-01-30,Led Strip Light,Lighting,5.0,35.0,175.0,Lucknow,Uttar Pradesh,Debit Card
+1316,2026-03-30,Cushion Cover,Textile,3.0,15.0,45.0,Ahmedabad,Gujarat,Debit Card
+1128,2026-09-02,Ceramic Vase,Decor,5.0,25.0,125.0,Delhi,Delhi,Cod
+2822,2026-06-22,Ceramic Vase,Decor,5.0,25.0,125.0,Lucknow,Uttar Pradesh,Net Banking
+1572,2026-05-18,Wall Clock,Decor,1.0,40.0,40.0,Pune,Maharashtra,Net Banking
+2291,2026-03-25,Table Lamp,Lighting,3.0,60.0,180.0,Mumbai,Maharashtra,Cod
+1786,2026-01-17,Wooden Coaster Set,Decor,4.0,12.0,48.0,Unknown,Maharashtra,Debit Card
+2191,2026-03-03,Photo Frame,Decor,2.0,10.0,20.0,Hyderabad,Telangana,Upi
+1516,2026-02-20,Cushion Cover,Textile,4.0,15.0,60.0,Unknown,Delhi,Upi
+1985,2026-06-03,Floor Rug,Textile,3.0,45.0,135.0,Chennai,Tamil Nadu,Upi
+1459,2026-01-14,Ceramic Vase,Decor,3.0,25.0,75.0,Ahmedabad,Gujarat,Credit Card
+1620,2026-06-23,Led Strip Light,Lighting,4.0,35.0,140.0,Delhi,Delhi,Cod
+2636,2026-04-05,Floor Rug,Textile,5.0,45.0,225.0,Mumbai,Maharashtra,Cod
+2363,2026-06-29,Floor Rug,Textile,2.0,45.0,90.0,Mumbai,Maharashtra,Upi
+2176,2026-04-04,Photo Frame,Decor,1.0,10.0,10.0,Chennai,Tamil Nadu,Debit Card
+1628,2026-05-06,Curtain Panel,Textile,5.0,28.0,140.0,Chennai,Tamil Nadu,Credit Card
+2149,2026-10-03,Wooden Coaster Set,Decor,2.0,12.0,24.0,Jaipur,Rajasthan,Upi
+1251,2026-05-31,Ceramic Vase,Decor,5.0,25.0,125.0,Kolkata,West Bengal,Upi
+2604,2026-11-06,Curtain Panel,Textile,5.0,28.0,140.0,Hyderabad,Telangana,Credit Card
+1562,2026-05-14,Wall Mirror,Decor,5.0,55.0,275.0,Jaipur,Rajasthan,Upi
+1664,2026-03-14,Wall Mirror,Decor,5.0,55.0,275.0,Lucknow,Uttar Pradesh,Net Banking
+1038,2026-02-26,Floor Rug,Textile,4.0,45.0,180.0,Unknown,Gujarat,Cod
+2186,2026-02-25,Ceramic Vase,Decor,2.0,25.0,50.0,Bangalore,Karnataka,Cod
+1076,2026-09-01,Ceramic Vase,Decor,4.0,25.0,100.0,Delhi,Delhi,Cod
+1685,2026-04-25,Wall Mirror,Decor,3.0,55.0,165.0,Pune,Maharashtra,Upi
+1356,2026-11-01,Wooden Coaster Set,Decor,1.0,12.0,12.0,Ahmedabad,Gujarat,Net Banking
+1763,2026-03-27,Ceramic Vase,Decor,4.0,25.0,100.0,Pune,Maharashtra,Upi
+1469,2026-03-20,Table Lamp,Lighting,1.0,60.0,60.0,Ahmedabad,Gujarat,Upi
+1263,2026-02-16,Table Lamp,Lighting,5.0,60.0,300.0,Ahmedabad,Gujarat,Net Banking
+1871,2026-04-10,Curtain Panel,Textile,1.0,28.0,28.0,Kolkata,West Bengal,Net Banking
+2052,2026-06-03,Wall Mirror,Decor,1.0,55.0,55.0,Jaipur,Rajasthan,Cod
+1833,2026-06-06,Wall Clock,Decor,5.0,40.0,200.0,Lucknow,Uttar Pradesh,Upi
+2647,2026-10-02,Wall Mirror,Decor,4.0,55.0,220.0,Jaipur,Rajasthan,Upi
+1069,2026-06-22,Wooden Coaster Set,Decor,3.0,12.0,36.0,Kolkata,West Bengal,Net Banking
+2354,2026-01-12,Wooden Coaster Set,Decor,4.0,12.0,48.0,Kolkata,West Bengal,Net Banking
+1440,2026-02-18,Led Strip Light,Lighting,4.0,35.0,140.0,Mumbai,Maharashtra,Debit Card
+2136,2026-04-01,Photo Frame,Decor,4.0,10.0,40.0,Jaipur,Rajasthan,Cod
+1141,2026-05-28,Curtain Panel,Textile,5.0,28.0,140.0,Lucknow,Uttar Pradesh,Cod
+1993,2026-04-16,Photo Frame,Decor,5.0,10.0,50.0,Chennai,Tamil Nadu,Debit Card
+1853,2026-06-27,Wooden Coaster Set,Decor,4.0,12.0,48.0,Pune,Maharashtra,Cod
+1525,2026-02-24,Photo Frame,Decor,5.0,10.0,50.0,Mumbai,Maharashtra,Debit Card
+1026,2026-06-21,Led Strip Light,Lighting,4.0,35.0,140.0,Bangalore,Karnataka,Upi
+1659,2026-05-06,Led Strip Light,Lighting,3.0,35.0,105.0,Bangalore,Karnataka,Upi
+1547,2026-03-29,Ceramic Vase,Decor,4.0,25.0,100.0,Delhi,Delhi,Net Banking
+2106,2026-02-17,Wall Clock,Decor,4.0,40.0,160.0,Ahmedabad,Gujarat,Cod
+2142,2026-06-26,Wooden Coaster Set,Decor,1.0,12.0,12.0,Bangalore,Karnataka,Upi
+2091,2026-10-01,Curtain Panel,Textile,5.0,28.0,140.0,Jaipur,Rajasthan,Upi
+2476,2026-03-15,Curtain Panel,Textile,2.0,28.0,56.0,Chennai,Tamil Nadu,Net Banking
+1880,2026-04-21,Table Lamp,Lighting,4.0,60.0,240.0,Chennai,Tamil Nadu,Credit Card
+1435,2026-12-03,Led Strip Light,Lighting,1.0,35.0,35.0,Kolkata,West Bengal,Cod
+2284,2026-01-25,Photo Frame,Decor,5.0,10.0,50.0,Mumbai,Maharashtra,Cod
+1797,2026-01-15,Ceramic Vase,Decor,2.0,25.0,50.0,Ahmedabad,Gujarat,Cod
+1822,2026-07-06,Wooden Coaster Set,Decor,5.0,12.0,60.0,Chennai,Tamil Nadu,Cod
+2448,2026-04-24,Floor Rug,Textile,4.0,45.0,180.0,Ahmedabad,Gujarat,Cod
+1754,2026-05-30,Table Lamp,Lighting,2.0,60.0,120.0,Kolkata,West Bengal,Upi
+1637,2026-04-06,Ceramic Vase,Decor,4.0,25.0,100.0,Hyderabad,Telangana,Cod
+2512,2026-09-01,Cushion Cover,Textile,5.0,15.0,75.0,Chennai,Tamil Nadu,Cod
+2013,2026-09-04,Curtain Panel,Textile,2.0,28.0,56.0,Mumbai,Maharashtra,Debit Card
+1185,2026-06-27,Floor Rug,Textile,5.0,45.0,225.0,Delhi,Delhi,Cod
+2630,2026-05-13,Led Strip Light,Lighting,1.0,35.0,35.0,Jaipur,Rajasthan,Upi
+2166,2026-07-04,Ceramic Vase,Decor,4.0,25.0,100.0,Hyderabad,Telangana,Net Banking
+1914,2026-04-27,Wooden Coaster Set,Decor,2.0,12.0,24.0,Mumbai,Maharashtra,Cod
+1067,2026-04-16,Cushion Cover,Textile,2.0,15.0,30.0,Kolkata,West Bengal,Net Banking
+2619,2026-05-15,Table Lamp,Lighting,2.0,60.0,120.0,Unknown,Tamil Nadu,Credit Card
+1344,2026-04-16,Floor Rug,Textile,4.0,45.0,180.0,Delhi,Delhi,Cod
+1237,2026-03-29,Floor Rug,Textile,2.0,45.0,90.0,Chennai,Tamil Nadu,Cod
+2679,2026-10-06,Wall Mirror,Decor,3.0,55.0,165.0,Mumbai,Maharashtra,Upi
+1540,2026-04-25,Curtain Panel,Textile,3.0,28.0,84.0,Mumbai,Maharashtra,Debit Card
+2495,2026-06-18,Ceramic Vase,Decor,5.0,25.0,125.0,Lucknow,Uttar Pradesh,Upi
+1046,2026-10-03,Curtain Panel,Textile,5.0,28.0,140.0,Bangalore,Karnataka,Debit Card
+1545,2026-01-28,Curtain Panel,Textile,1.0,28.0,28.0,Lucknow,Uttar Pradesh,Net Banking
+1778,2026-01-18,Floor Rug,Textile,1.0,45.0,45.0,Jaipur,Rajasthan,Debit Card
+1004,2026-06-19,Cushion Cover,Textile,1.0,15.0,15.0,Pune,Maharashtra,Debit Card
+1897,2026-04-03,Wooden Coaster Set,Decor,2.0,12.0,24.0,Bangalore,Karnataka,Cod
+1534,2026-06-21,Led Strip Light,Lighting,4.0,35.0,140.0,Hyderabad,Telangana,Net Banking
+2074,2026-04-22,Cushion Cover,Textile,4.0,15.0,60.0,Jaipur,Rajasthan,Debit Card
+1567,2026-06-16,Wall Clock,Decor,5.0,40.0,200.0,Hyderabad,Telangana,Net Banking
+2625,2026-01-03,Floor Rug,Textile,5.0,45.0,225.0,Jaipur,Rajasthan,Net Banking
+2208,2026-11-01,Wooden Coaster Set,Decor,5.0,12.0,60.0,Jaipur,Rajasthan,Debit Card
+1603,2026-11-04,Floor Rug,Textile,5.0,45.0,225.0,Bangalore,Karnataka,Debit Card
+1610,2026-03-03,Wooden Coaster Set,Decor,1.0,12.0,12.0,Delhi,Delhi,Cod
+1539,2026-01-06,Curtain Panel,Textile,5.0,28.0,140.0,Ahmedabad,Gujarat,Upi
+2028,2026-10-04,Table Lamp,Lighting,3.0,60.0,180.0,Unknown,West Bengal,Debit Card
+1746,2026-03-01,Table Lamp,Lighting,1.0,60.0,60.0,Mumbai,Maharashtra,Upi
+1851,2026-03-24,Table Lamp,Lighting,1.0,60.0,60.0,Delhi,Delhi,Cod
+2430,2026-02-16,Wall Clock,Decor,5.0,40.0,200.0,Mumbai,Maharashtra,Credit Card
+2007,2026-01-13,Wall Clock,Decor,2.0,40.0,80.0,Kolkata,West Bengal,Debit Card
+2447,2026-05-16,Wall Clock,Decor,1.0,40.0,40.0,Jaipur,Rajasthan,Cod
+1885,2026-03-26,Floor Rug,Textile,5.0,45.0,225.0,Ahmedabad,Gujarat,Cod
+2267,2026-01-13,Table Lamp,Lighting,3.0,60.0,180.0,Lucknow,Uttar Pradesh,Credit Card
+2027,2026-08-03,Cushion Cover,Textile,1.0,15.0,15.0,Unknown,Rajasthan,Cod
+1223,2026-06-18,Ceramic Vase,Decor,1.0,25.0,25.0,Hyderabad,Telangana,Credit Card
+1672,2026-01-04,Wall Clock,Decor,4.0,40.0,160.0,Ahmedabad,Gujarat,Credit Card
+2391,2026-02-18,Curtain Panel,Textile,5.0,28.0,140.0,Lucknow,Uttar Pradesh,Debit Card
+2246,2026-01-22,Ceramic Vase,Decor,4.0,25.0,100.0,Pune,Maharashtra,Debit Card
+1203,2026-12-06,Wooden Coaster Set,Decor,1.0,12.0,12.0,Pune,Maharashtra,Cod
+2353,2026-04-27,Photo Frame,Decor,3.0,10.0,30.0,Lucknow,Uttar Pradesh,Debit Card
+1661,2026-05-18,Wooden Coaster Set,Decor,2.0,12.0,24.0,Bangalore,Karnataka,Cod
+2824,2026-03-23,Wooden Coaster Set,Decor,1.0,12.0,12.0,Jaipur,Rajasthan,Debit Card
+1208,2026-06-29,Table Lamp,Lighting,3.0,60.0,180.0,Kolkata,West Bengal,Upi
+1668,2026-04-19,Wall Mirror,Decor,1.0,55.0,55.0,Delhi,Delhi,Cod
+1836,2026-07-04,Ceramic Vase,Decor,1.0,25.0,25.0,Delhi,Delhi,Net Banking
+1854,2026-02-18,Wooden Coaster Set,Decor,5.0,12.0,60.0,Delhi,Delhi,Credit Card
+2472,2026-03-19,Ceramic Vase,Decor,3.0,25.0,75.0,Hyderabad,Telangana,Upi
+2285,2026-12-03,Ceramic Vase,Decor,3.0,25.0,75.0,Kolkata,West Bengal,Cod
+2668,2026-06-05,Ceramic Vase,Decor,3.0,25.0,75.0,Delhi,Delhi,Cod
+1347,2026-11-06,Table Lamp,Lighting,4.0,60.0,240.0,Lucknow,Uttar Pradesh,Upi
+2686,2026-03-02,Curtain Panel,Textile,4.0,28.0,112.0,Delhi,Delhi,Upi
+2140,2026-01-01,Wall Mirror,Decor,3.0,55.0,165.0,Delhi,Delhi,Net Banking
+1604,2026-09-01,Wall Clock,Decor,2.0,40.0,80.0,Lucknow,Uttar Pradesh,Upi
+1762,2026-01-01,Photo Frame,Decor,3.0,10.0,30.0,Hyderabad,Telangana,Credit Card
+2098,2026-03-27,Wooden Coaster Set,Decor,1.0,12.0,12.0,Pune,Maharashtra,Debit Card
+2352,2026-04-16,Cushion Cover,Textile,5.0,15.0,75.0,Unknown,Karnataka,Upi
+1913,2026-04-05,Curtain Panel,Textile,3.0,28.0,84.0,Chennai,Tamil Nadu,Cod
+1683,2026-01-23,Photo Frame,Decor,4.0,10.0,40.0,Delhi,Delhi,Upi
+2436,2026-07-03,Table Lamp,Lighting,4.0,60.0,240.0,Delhi,Delhi,Cod
+2063,2026-11-05,Led Strip Light,Lighting,4.0,35.0,140.0,Lucknow,Uttar Pradesh,Upi
+1051,2026-12-03,Cushion Cover,Textile,4.0,15.0,60.0,Jaipur,Rajasthan,Net Banking
+1681,2026-03-23,Led Strip Light,Lighting,2.0,35.0,70.0,Unknown,Delhi,Credit Card
+1401,2026-02-19,Floor Rug,Textile,2.0,45.0,90.0,Chennai,Tamil Nadu,Debit Card
+2795,2026-09-03,Photo Frame,Decor,5.0,10.0,50.0,Pune,Maharashtra,Cod
+1952,2026-06-21,Ceramic Vase,Decor,4.0,25.0,100.0,Bangalore,Karnataka,Upi
+1966,2026-06-16,Table Lamp,Lighting,1.0,60.0,60.0,Pune,Maharashtra,Debit Card
+2327,2026-02-02,Ceramic Vase,Decor,5.0,25.0,125.0,Delhi,Delhi,Net Banking
+2455,2026-06-06,Cushion Cover,Textile,5.0,15.0,75.0,Bangalore,Karnataka,Cod
+2342,2026-05-25,Table Lamp,Lighting,3.0,60.0,180.0,Unknown,Maharashtra,Net Banking
+2415,2026-03-01,Photo Frame,Decor,1.0,10.0,10.0,Lucknow,Uttar Pradesh,Net Banking
+1036,2026-01-21,Photo Frame,Decor,5.0,10.0,50.0,Kolkata,West Bengal,Upi
+1003,2026-04-06,Wall Clock,Decor,3.0,40.0,120.0,Mumbai,Maharashtra,Debit Card
+2356,2026-07-01,Photo Frame,Decor,4.0,10.0,40.0,Unknown,Delhi,Upi
+2118,2026-07-02,Wall Clock,Decor,2.0,40.0,80.0,Jaipur,Rajasthan,Debit Card
+2473,2026-12-02,Wooden Coaster Set,Decor,3.0,12.0,36.0,Mumbai,Maharashtra,Credit Card
+1511,2026-07-03,Curtain Panel,Textile,4.0,28.0,112.0,Bangalore,Karnataka,Credit Card
+1738,2026-02-23,Table Lamp,Lighting,3.0,60.0,180.0,Ahmedabad,Gujarat,Debit Card
+2542,2026-05-24,Wall Clock,Decor,1.0,40.0,40.0,Jaipur,Rajasthan,Upi
+1607,2026-04-21,Table Lamp,Lighting,3.0,60.0,180.0,Ahmedabad,Gujarat,Cod
+2766,2026-01-17,Cushion Cover,Textile,3.0,15.0,45.0,Kolkata,West Bengal,Cod
+1342,2026-04-25,Led Strip Light,Lighting,4.0,35.0,140.0,Kolkata,West Bengal,Credit Card
+2819,2026-03-03,Floor Rug,Textile,5.0,45.0,225.0,Unknown,Maharashtra,Upi
+1403,2026-08-01,Led Strip Light,Lighting,3.0,35.0,105.0,Kolkata,West Bengal,Upi
+1318,2026-11-01,Floor Rug,Textile,5.0,45.0,225.0,Delhi,Delhi,Credit Card
+1146,2026-02-21,Photo Frame,Decor,2.0,10.0,20.0,Hyderabad,Telangana,Credit Card
+1531,2026-06-23,Wall Clock,Decor,4.0,40.0,160.0,Ahmedabad,Gujarat,Upi
+2182,2026-12-02,Curtain Panel,Textile,5.0,28.0,140.0,Lucknow,Uttar Pradesh,Cod
+1890,2026-04-26,Curtain Panel,Textile,3.0,28.0,84.0,Kolkata,West Bengal,Cod
+2599,2026-10-05,Cushion Cover,Textile,5.0,15.0,75.0,Jaipur,Rajasthan,Upi
+1418,2026-06-30,Wall Mirror,Decor,1.0,55.0,55.0,Chennai,Tamil Nadu,Upi
+2040,2026-01-03,Wooden Coaster Set,Decor,4.0,12.0,48.0,Mumbai,Maharashtra,Cod
+1868,2026-11-02,Floor Rug,Textile,1.0,45.0,45.0,Hyderabad,Telangana,Upi
+2075,2026-02-23,Wooden Coaster Set,Decor,4.0,12.0,48.0,Kolkata,West Bengal,Credit Card
+1213,2026-01-19,Wooden Coaster Set,Decor,5.0,12.0,60.0,Mumbai,Maharashtra,Credit Card
+1024,2026-01-04,Cushion Cover,Textile,1.0,15.0,15.0,Kolkata,West Bengal,Credit Card
+1160,2026-06-14,Wooden Coaster Set,Decor,2.0,12.0,24.0,Kolkata,West Bengal,Debit Card
+1246,2026-03-20,Wall Clock,Decor,1.0,40.0,40.0,Ahmedabad,Gujarat,Upi
+1696,2026-06-27,Table Lamp,Lighting,5.0,60.0,300.0,Jaipur,Rajasthan,Upi
+2760,2026-07-01,Curtain Panel,Textile,3.0,28.0,84.0,Delhi,Delhi,Credit Card
+1397,2026-03-26,Curtain Panel,Textile,3.0,28.0,84.0,Jaipur,Rajasthan,Upi
+2041,2026-06-13,Wall Mirror,Decor,3.0,55.0,165.0,Delhi,Delhi,Cod
+2214,2026-03-02,Wooden Coaster Set,Decor,2.0,12.0,24.0,Lucknow,Uttar Pradesh,Upi
+1518,2026-06-23,Cushion Cover,Textile,3.0,15.0,45.0,Kolkata,West Bengal,Credit Card
+1728,2026-01-30,Wooden Coaster Set,Decor,3.0,12.0,36.0,Ahmedabad,Gujarat,Upi
+2623,2026-11-05,Led Strip Light,Lighting,1.0,35.0,35.0,Mumbai,Maharashtra,Debit Card
+1394,2026-01-21,Curtain Panel,Textile,4.0,28.0,112.0,Mumbai,Maharashtra,Upi
+2320,2026-05-04,Curtain Panel,Textile,1.0,28.0,28.0,Bangalore,Karnataka,Cod
+1094,2026-05-05,Wall Clock,Decor,4.0,40.0,160.0,Kolkata,West Bengal,Upi
+2537,2026-03-03,Ceramic Vase,Decor,3.0,25.0,75.0,Unknown,West Bengal,Upi
+1484,2026-10-05,Wall Mirror,Decor,2.0,55.0,110.0,Ahmedabad,Gujarat,Debit Card
+1923,2026-03-01,Photo Frame,Decor,1.0,10.0,10.0,Delhi,Delhi,Cod
+1585,2026-01-16,Table Lamp,Lighting,1.0,60.0,60.0,Jaipur,Rajasthan,Cod
+2101,2026-05-30,Photo Frame,Decor,1.0,10.0,10.0,Unknown,Uttar Pradesh,Net Banking
+1932,2026-06-02,Led Strip Light,Lighting,1.0,35.0,35.0,Mumbai,Maharashtra,Cod
+2115,2026-02-22,Photo Frame,Decor,4.0,10.0,40.0,Chennai,Tamil Nadu,Cod
+2033,2026-03-04,Cushion Cover,Textile,3.0,15.0,45.0,Bangalore,Karnataka,Cod
+1092,2026-01-08,Floor Rug,Textile,3.0,45.0,135.0,Chennai,Tamil Nadu,Credit Card
+2426,2026-04-27,Wall Clock,Decor,4.0,40.0,160.0,Mumbai,Maharashtra,Net Banking
+2047,2026-02-23,Ceramic Vase,Decor,1.0,25.0,25.0,Pune,Maharashtra,Debit Card
+2139,2026-06-21,Photo Frame,Decor,2.0,10.0,20.0,Lucknow,Uttar Pradesh,Credit Card
+1902,2026-07-04,Wall Mirror,Decor,3.0,55.0,165.0,Ahmedabad,Gujarat,Debit Card
+1513,2026-03-25,Led Strip Light,Lighting,5.0,35.0,175.0,Mumbai,Maharashtra,Credit Card
+1520,2026-06-21,Curtain Panel,Textile,5.0,28.0,140.0,Lucknow,Uttar Pradesh,Upi
+2370,2026-06-15,Wooden Coaster Set,Decor,3.0,12.0,36.0,Delhi,Delhi,Credit Card
+1992,2026-04-04,Cushion Cover,Textile,5.0,15.0,75.0,Jaipur,Rajasthan,Cod
+2132,2026-06-03,Wall Clock,Decor,2.0,40.0,80.0,Lucknow,Uttar Pradesh,Upi
+1209,2026-04-19,Ceramic Vase,Decor,1.0,25.0,25.0,Ahmedabad,Gujarat,Cod
+2558,2026-04-19,Photo Frame,Decor,5.0,10.0,50.0,Ahmedabad,Gujarat,Cod
+2779,2026-02-03,Led Strip Light,Lighting,5.0,35.0,175.0,Mumbai,Maharashtra,Upi
+1345,2026-12-04,Curtain Panel,Textile,1.0,28.0,28.0,Pune,Maharashtra,Upi
+2546,2026-03-01,Photo Frame,Decor,3.0,10.0,30.0,Kolkata,West Bengal,Net Banking
+1686,2026-12-04,Floor Rug,Textile,2.0,45.0,90.0,Jaipur,Rajasthan,Credit Card
+2518,2026-04-01,Table Lamp,Lighting,5.0,60.0,300.0,Bangalore,Karnataka,Net Banking
+2683,2026-03-29,Wall Mirror,Decor,1.0,55.0,55.0,Bangalore,Karnataka,Upi
+2172,2026-04-17,Ceramic Vase,Decor,3.0,25.0,75.0,Lucknow,Uttar Pradesh,Cod
+2202,2026-02-13,Cushion Cover,Textile,4.0,15.0,60.0,Chennai,Tamil Nadu,Cod
+1956,2026-02-18,Table Lamp,Lighting,1.0,60.0,60.0,Jaipur,Rajasthan,Net Banking
+2244,2026-05-27,Wooden Coaster Set,Decor,5.0,12.0,60.0,Ahmedabad,Gujarat,Credit Card
+2272,2026-09-05,Ceramic Vase,Decor,5.0,25.0,125.0,Hyderabad,Telangana,Net Banking
+1034,2026-04-27,Wall Mirror,Decor,1.0,55.0,55.0,Jaipur,Rajasthan,Net Banking
+1986,2026-07-01,Cushion Cover,Textile,4.0,15.0,60.0,Pune,Maharashtra,Cod
+1032,2026-06-22,Wall Clock,Decor,2.0,40.0,80.0,Bangalore,Karnataka,Upi
+2411,2026-03-16,Wall Clock,Decor,5.0,40.0,200.0,Lucknow,Uttar Pradesh,Net Banking
+2633,2026-01-06,Cushion Cover,Textile,4.0,15.0,60.0,Unknown,Karnataka,Debit Card
+1997,2026-11-02,Wall Mirror,Decor,2.0,55.0,110.0,Jaipur,Rajasthan,Upi
+1726,2026-01-25,Curtain Panel,Textile,5.0,28.0,140.0,Kolkata,West Bengal,Upi
+2459,2026-09-06,Photo Frame,Decor,1.0,10.0,10.0,Kolkata,West Bengal,Cod
+2761,2026-12-06,Ceramic Vase,Decor,4.0,25.0,100.0,Mumbai,Maharashtra,Debit Card
+1099,2026-03-07,Table Lamp,Lighting,2.0,60.0,120.0,Pune,Maharashtra,Debit Card
+1764,2026-06-24,Wall Clock,Decor,5.0,40.0,200.0,Bangalore,Karnataka,Credit Card
+1039,2026-05-25,Wall Mirror,Decor,5.0,55.0,275.0,Pune,Maharashtra,Debit Card
+2699,2026-06-04,Wooden Coaster Set,Decor,1.0,12.0,12.0,Mumbai,Maharashtra,Cod
+1975,2026-02-20,Photo Frame,Decor,4.0,10.0,40.0,Kolkata,West Bengal,Debit Card
+1118,2026-12-05,Ceramic Vase,Decor,3.0,25.0,75.0,Jaipur,Rajasthan,Cod
+1601,2026-02-23,Cushion Cover,Textile,4.0,15.0,60.0,Unknown,Rajasthan,Net Banking
+2144,2026-01-31,Led Strip Light,Lighting,5.0,35.0,175.0,Lucknow,Uttar Pradesh,Net Banking
+1808,2026-02-02,Photo Frame,Decor,4.0,10.0,40.0,Delhi,Delhi,Credit Card
+1505,2026-01-22,Curtain Panel,Textile,1.0,28.0,28.0,Hyderabad,Telangana,Debit Card
+1343,2026-01-21,Wooden Coaster Set,Decor,1.0,12.0,12.0,Chennai,Tamil Nadu,Cod
+1117,2026-06-25,Led Strip Light,Lighting,2.0,35.0,70.0,Ahmedabad,Gujarat,Upi
+2213,2026-01-20,Floor Rug,Textile,4.0,45.0,180.0,Pune,Maharashtra,Debit Card
+1052,2026-03-16,Photo Frame,Decor,5.0,10.0,50.0,Delhi,Delhi,Upi
+1432,2026-03-28,Floor Rug,Textile,5.0,45.0,225.0,Delhi,Delhi,Upi
+1875,2026-04-19,Wooden Coaster Set,Decor,3.0,12.0,36.0,Pune,Maharashtra,Debit Card
+2211,2026-01-24,Ceramic Vase,Decor,4.0,25.0,100.0,Delhi,Delhi,Debit Card
+2695,2026-01-18,Ceramic Vase,Decor,1.0,25.0,25.0,Pune,Maharashtra,Cod
+1292,2026-03-15,Wooden Coaster Set,Decor,5.0,12.0,60.0,Kolkata,West Bengal,Upi
+1990,2026-04-21,Table Lamp,Lighting,1.0,60.0,60.0,Unknown,Delhi,Upi
+1371,2026-03-01,Cushion Cover,Textile,5.0,15.0,75.0,Kolkata,West Bengal,Cod
+1022,2026-01-24,Curtain Panel,Textile,1.0,28.0,28.0,Unknown,Telangana,Credit Card
+1887,2026-12-02,Curtain Panel,Textile,5.0,28.0,140.0,Lucknow,Uttar Pradesh,Upi
+2566,2026-02-16,Wall Clock,Decor,1.0,40.0,40.0,Unknown,Rajasthan,Upi
+1721,2026-06-13,Table Lamp,Lighting,2.0,60.0,120.0,Lucknow,Uttar Pradesh,Net Banking
+2569,2026-06-28,Wall Clock,Decor,3.0,40.0,120.0,Delhi,Delhi,Debit Card
+1250,2026-06-10,Wooden Coaster Set,Decor,2.0,12.0,24.0,Chennai,Tamil Nadu,Upi
+1265,2026-09-05,Wall Clock,Decor,2.0,40.0,80.0,Jaipur,Rajasthan,Credit Card
+2457,2026-03-31,Wall Mirror,Decor,2.0,55.0,110.0,Ahmedabad,Gujarat,Upi
+1078,2026-04-04,Wooden Coaster Set,Decor,5.0,12.0,60.0,Mumbai,Maharashtra,Cod
+1936,2026-03-02,Floor Rug,Textile,3.0,45.0,135.0,Chennai,Tamil Nadu,Net Banking
+2329,2026-02-01,Floor Rug,Textile,3.0,45.0,135.0,Jaipur,Rajasthan,Upi
+2621,2026-10-04,Table Lamp,Lighting,1.0,60.0,60.0,Hyderabad,Telangana,Debit Card
+2126,2026-05-28,Wall Clock,Decor,5.0,40.0,200.0,Jaipur,Rajasthan,Cod
+1712,2026-05-31,Table Lamp,Lighting,4.0,60.0,240.0,Mumbai,Maharashtra,Debit Card
+1206,2026-05-25,Led Strip Light,Lighting,2.0,35.0,70.0,Chennai,Tamil Nadu,Upi
+1640,2026-03-25,Led Strip Light,Lighting,1.0,35.0,35.0,Bangalore,Karnataka,Upi
+1470,2026-12-05,Ceramic Vase,Decor,1.0,25.0,25.0,Ahmedabad,Gujarat,Upi
+1800,2026-02-23,Wall Mirror,Decor,5.0,55.0,275.0,Mumbai,Maharashtra,Cod
+1201,2026-06-30,Floor Rug,Textile,3.0,45.0,135.0,Lucknow,Uttar Pradesh,Cod
+2539,2026-04-25,Table Lamp,Lighting,5.0,60.0,300.0,Hyderabad,Telangana,Debit Card
+2424,2026-02-16,Photo Frame,Decor,3.0,10.0,30.0,Chennai,Tamil Nadu,Net Banking
+2051,2026-03-01,Cushion Cover,Textile,1.0,15.0,15.0,Lucknow,Uttar Pradesh,Upi
+2088,2026-01-18,Ceramic Vase,Decor,4.0,25.0,100.0,Bangalore,Karnataka,Upi
+1691,2026-02-22,Curtain Panel,Textile,3.0,28.0,84.0,Kolkata,West Bengal,Cod
+2479,2026-01-18,Led Strip Light,Lighting,4.0,35.0,140.0,Jaipur,Rajasthan,Upi
+2759,2026-02-28,Photo Frame,Decor,1.0,10.0,10.0,Hyderabad,Telangana,Debit Card
+1860,2026-06-28,Led Strip Light,Lighting,5.0,35.0,175.0,Pune,Maharashtra,Cod
+1844,2026-11-02,Wall Clock,Decor,1.0,40.0,40.0,Pune,Maharashtra,Upi
+1166,2026-05-02,Wooden Coaster Set,Decor,5.0,12.0,60.0,Hyderabad,Telangana,Debit Card
+2158,2026-03-22,Wall Mirror,Decor,1.0,55.0,55.0,Mumbai,Maharashtra,Upi
+1376,2026-04-01,Table Lamp,Lighting,3.0,60.0,180.0,Pune,Maharashtra,Cod
+2086,2026-02-28,Wooden Coaster Set,Decor,1.0,12.0,12.0,Hyderabad,Telangana,Debit Card
+1630,2026-11-05,Wooden Coaster Set,Decor,3.0,12.0,36.0,Chennai,Tamil Nadu,Debit Card
+1017,2026-06-19,Photo Frame,Decor,5.0,10.0,50.0,Delhi,Delhi,Upi
+2207,2026-01-27,Led Strip Light,Lighting,4.0,35.0,140.0,Kolkata,West Bengal,Upi
+2111,2026-06-01,Floor Rug,Textile,3.0,45.0,135.0,Hyderabad,Telangana,Net Banking
+2266,2026-02-20,Curtain Panel,Textile,1.0,28.0,28.0,Ahmedabad,Gujarat,Debit Card
+1200,2026-03-02,Wall Clock,Decor,1.0,40.0,40.0,Lucknow,Uttar Pradesh,Credit Card
+1241,2026-02-23,Led Strip Light,Lighting,3.0,35.0,105.0,Chennai,Tamil Nadu,Upi
+2465,2026-05-18,Led Strip Light,Lighting,5.0,35.0,175.0,Pune,Maharashtra,Upi
+1387,2026-05-03,Curtain Panel,Textile,4.0,28.0,112.0,Mumbai,Maharashtra,Cod
+2575,2026-08-05,Wall Clock,Decor,5.0,40.0,200.0,Chennai,Tamil Nadu,Net Banking
+1741,2026-10-03,Wall Clock,Decor,2.0,40.0,80.0,Bangalore,Karnataka,Upi
+2597,2026-06-08,Photo Frame,Decor,2.0,10.0,20.0,Jaipur,Rajasthan,Credit Card
+1622,2026-05-02,Cushion Cover,Textile,1.0,15.0,15.0,Hyderabad,Telangana,Cod
+1304,2026-05-06,Wall Clock,Decor,3.0,40.0,120.0,Kolkata,West Bengal,Debit Card
+2747,2026-04-27,Wooden Coaster Set,Decor,5.0,12.0,60.0,Bangalore,Karnataka,Debit Card
+2004,2026-06-01,Led Strip Light,Lighting,1.0,35.0,35.0,Pune,Maharashtra,Upi
+2820,2026-11-05,Led Strip Light,Lighting,2.0,35.0,70.0,Pune,Maharashtra,Debit Card
+1413,2026-03-25,Wooden Coaster Set,Decor,1.0,12.0,12.0,Pune,Maharashtra,Debit Card
+1409,2026-01-19,Photo Frame,Decor,2.0,10.0,20.0,Chennai,Tamil Nadu,Cod
+2358,2026-01-25,Ceramic Vase,Decor,5.0,25.0,125.0,Pune,Maharashtra,Cod
+1359,2026-02-11,Floor Rug,Textile,5.0,45.0,225.0,Ahmedabad,Gujarat,Cod
+2150,2026-02-25,Floor Rug,Textile,5.0,45.0,225.0,Kolkata,West Bengal,Debit Card
+1625,2026-05-21,Cushion Cover,Textile,5.0,15.0,75.0,Bangalore,Karnataka,Cod
+2627,2026-03-24,Wooden Coaster Set,Decor,2.0,12.0,24.0,Unknown,Uttar Pradesh,Upi
+1374,2026-06-25,Photo Frame,Decor,3.0,10.0,30.0,Pune,Maharashtra,Cod
+1386,2026-04-01,Cushion Cover,Textile,4.0,15.0,60.0,Kolkata,West Bengal,Credit Card
+1111,2026-01-02,Wall Clock,Decor,5.0,40.0,200.0,Delhi,Delhi,Credit Card
+2511,2026-01-06,Led Strip Light,Lighting,4.0,35.0,140.0,Kolkata,West Bengal,Credit Card
+1647,2026-02-26,Curtain Panel,Textile,3.0,28.0,84.0,Ahmedabad,Gujarat,Cod
+2279,2026-04-06,Wooden Coaster Set,Decor,1.0,12.0,12.0,Hyderabad,Telangana,Upi
+2534,2026-03-18,Ceramic Vase,Decor,3.0,25.0,75.0,Pune,Maharashtra,Upi
+1958,2026-02-27,Floor Rug,Textile,3.0,45.0,135.0,Mumbai,Maharashtra,Cod
+2423,2026-02-23,Cushion Cover,Textile,3.0,15.0,45.0,Mumbai,Maharashtra,Net Banking
+2315,2026-03-01,Curtain Panel,Textile,1.0,28.0,28.0,Hyderabad,Telangana,Upi
+2454,2026-06-06,Floor Rug,Textile,5.0,45.0,225.0,Kolkata,West Bengal,Net Banking
+1803,2026-01-28,Wooden Coaster Set,Decor,1.0,12.0,12.0,Hyderabad,Telangana,Debit Card
+1855,2026-04-01,Led Strip Light,Lighting,5.0,35.0,175.0,Mumbai,Maharashtra,Debit Card
+2561,2026-01-14,Led Strip Light,Lighting,5.0,35.0,175.0,Hyderabad,Telangana,Net Banking
+2449,2026-02-06,Photo Frame,Decor,1.0,10.0,10.0,Delhi,Delhi,Upi
+1097,2026-02-13,Wall Clock,Decor,3.0,40.0,120.0,Lucknow,Uttar Pradesh,Cod
+1458,2026-05-16,Wall Clock,Decor,3.0,40.0,120.0,Hyderabad,Telangana,Upi
+2536,2026-05-23,Wall Clock,Decor,5.0,40.0,200.0,Hyderabad,Telangana,Upi
+1709,2026-04-08,Curtain Panel,Textile,4.0,28.0,112.0,Kolkata,West Bengal,Upi
+1870,2026-09-02,Cushion Cover,Textile,2.0,15.0,30.0,Unknown,Tamil Nadu,Upi
+2008,2026-04-24,Floor Rug,Textile,1.0,45.0,45.0,Pune,Maharashtra,Credit Card
+1675,2026-04-02,Cushion Cover,Textile,1.0,15.0,15.0,Chennai,Tamil Nadu,Credit Card
+2079,2026-01-24,Table Lamp,Lighting,2.0,60.0,120.0,Lucknow,Uttar Pradesh,Net Banking
+1358,2026-05-05,Table Lamp,Lighting,1.0,60.0,60.0,Jaipur,Rajasthan,Credit Card
+1054,2026-05-06,Wall Clock,Decor,4.0,40.0,160.0,Lucknow,Uttar Pradesh,Debit Card
+2529,2026-04-21,Wall Mirror,Decor,3.0,55.0,165.0,Delhi,Delhi,Cod
+2557,2026-02-16,Wall Clock,Decor,1.0,40.0,40.0,Hyderabad,Telangana,Upi
+1501,2026-02-16,Floor Rug,Textile,5.0,45.0,225.0,Jaipur,Rajasthan,Credit Card
+1298,2026-10-02,Table Lamp,Lighting,5.0,60.0,300.0,Jaipur,Rajasthan,Credit Card
+1692,2026-02-16,Table Lamp,Lighting,4.0,60.0,240.0,Mumbai,Maharashtra,Net Banking
+1303,2026-10-04,Wooden Coaster Set,Decor,1.0,12.0,12.0,Unknown,Rajasthan,Upi
+1199,2026-04-23,Wall Mirror,Decor,1.0,55.0,55.0,Kolkata,West Bengal,Net Banking
+1970,2026-05-25,Wooden Coaster Set,Decor,5.0,12.0,60.0,Pune,Maharashtra,Upi
+2389,2026-01-09,Wall Clock,Decor,2.0,40.0,80.0,Kolkata,West Bengal,Credit Card
+2809,2026-02-06,Cushion Cover,Textile,4.0,15.0,60.0,Delhi,Delhi,Cod
+2614,2026-04-25,Table Lamp,Lighting,3.0,60.0,180.0,Bangalore,Karnataka,Credit Card
+1145,2026-03-15,Wall Mirror,Decor,3.0,55.0,165.0,Kolkata,West Bengal,Net Banking
+2404,2026-04-01,Curtain Panel,Textile,4.0,28.0,112.0,Lucknow,Uttar Pradesh,Cod
+2349,2026-02-27,Photo Frame,Decor,3.0,10.0,30.0,Ahmedabad,Gujarat,Net Banking
+1075,2026-02-28,Floor Rug,Textile,3.0,45.0,135.0,Chennai,Tamil Nadu,Cod
+2304,2026-01-19,Wall Mirror,Decor,2.0,55.0,110.0,Chennai,Tamil Nadu,Upi
+2521,2026-03-17,Table Lamp,Lighting,3.0,60.0,180.0,Delhi,Delhi,Cod
+1930,2026-06-27,Table Lamp,Lighting,2.0,60.0,120.0,Mumbai,Maharashtra,Net Banking
+2629,2026-04-17,Curtain Panel,Textile,3.0,28.0,84.0,Kolkata,West Bengal,Debit Card
+2440,2026-06-24,Led Strip Light,Lighting,2.0,35.0,70.0,Hyderabad,Telangana,Debit Card
+2485,2026-08-05,Photo Frame,Decor,4.0,10.0,40.0,Ahmedabad,Gujarat,Upi
+2735,2026-06-29,Cushion Cover,Textile,2.0,15.0,30.0,Delhi,Delhi,Cod
+1799,2026-06-28,Wall Mirror,Decor,3.0,55.0,165.0,Pune,Maharashtra,Cod
+2189,2026-01-26,Ceramic Vase,Decor,4.0,25.0,100.0,Delhi,Delhi,Cod
+2579,2026-06-25,Led Strip Light,Lighting,4.0,35.0,140.0,Delhi,Delhi,Upi
+1400,2026-03-01,Led Strip Light,Lighting,2.0,35.0,70.0,Hyderabad,Telangana,Upi
+1944,2026-01-16,Floor Rug,Textile,1.0,45.0,45.0,Delhi,Delhi,Net Banking
+1517,2026-06-22,Wall Mirror,Decor,4.0,55.0,220.0,Bangalore,Karnataka,Net Banking
+1669,2026-03-30,Ceramic Vase,Decor,5.0,25.0,125.0,Lucknow,Uttar Pradesh,Net Banking
+2741,2026-04-26,Wall Mirror,Decor,1.0,55.0,55.0,Ahmedabad,Gujarat,Upi
+1751,2026-03-22,Led Strip Light,Lighting,5.0,35.0,175.0,Mumbai,Maharashtra,Debit Card
+1710,2026-02-18,Wall Clock,Decor,3.0,40.0,120.0,Mumbai,Maharashtra,Upi
+2487,2026-02-28,Floor Rug,Textile,4.0,45.0,180.0,Jaipur,Rajasthan,Cod
+2071,2026-03-02,Photo Frame,Decor,3.0,10.0,30.0,Bangalore,Karnataka,Debit Card
+1144,2026-05-03,Photo Frame,Decor,2.0,10.0,20.0,Hyderabad,Telangana,Cod
+2577,2026-01-02,Ceramic Vase,Decor,4.0,25.0,100.0,Hyderabad,Telangana,Cod
+2738,2026-04-02,Wooden Coaster Set,Decor,2.0,12.0,24.0,Delhi,Delhi,Debit Card
+2409,2026-01-05,Cushion Cover,Textile,2.0,15.0,30.0,Hyderabad,Telangana,Debit Card
+1900,2026-02-05,Table Lamp,Lighting,3.0,60.0,180.0,Hyderabad,Telangana,Credit Card
+1124,2026-02-21,Floor Rug,Textile,4.0,45.0,180.0,Ahmedabad,Gujarat,Upi
+1119,2026-04-23,Led Strip Light,Lighting,4.0,35.0,140.0,Kolkata,West Bengal,Cod
+1774,2026-09-05,Wooden Coaster Set,Decor,3.0,12.0,36.0,Chennai,Tamil Nadu,Debit Card
+2601,2026-04-24,Table Lamp,Lighting,1.0,60.0,60.0,Lucknow,Uttar Pradesh,Upi
+1765,2026-06-19,Led Strip Light,Lighting,3.0,35.0,105.0,Chennai,Tamil Nadu,Cod
+2754,2026-08-05,Floor Rug,Textile,2.0,45.0,90.0,Bangalore,Karnataka,Debit Card
+1467,2026-05-17,Led Strip Light,Lighting,2.0,35.0,70.0,Mumbai,Maharashtra,Credit Card
+1481,2026-04-19,Table Lamp,Lighting,1.0,60.0,60.0,Pune,Maharashtra,Net Banking
+1487,2026-06-22,Led Strip Light,Lighting,4.0,35.0,140.0,Jaipur,Rajasthan,Credit Card
+1813,2026-11-06,Cushion Cover,Textile,5.0,15.0,75.0,Kolkata,West Bengal,Upi
+2165,2026-03-16,Wooden Coaster Set,Decor,3.0,12.0,36.0,Mumbai,Maharashtra,Cod
+2438,2026-02-19,Photo Frame,Decor,4.0,10.0,40.0,Mumbai,Maharashtra,Credit Card
+2083,2026-06-23,Photo Frame,Decor,4.0,10.0,40.0,Jaipur,Rajasthan,Upi
+2774,2026-06-14,Curtain Panel,Textile,4.0,28.0,112.0,Mumbai,Maharashtra,Upi
+1886,2026-04-14,Table Lamp,Lighting,3.0,60.0,180.0,Ahmedabad,Gujarat,Credit Card
+2700,2026-05-25,Ceramic Vase,Decor,1.0,25.0,25.0,Lucknow,Uttar Pradesh,Credit Card
+1230,2026-04-21,Ceramic Vase,Decor,5.0,25.0,125.0,Kolkata,West Bengal,Debit Card
+2442,2026-08-01,Table Lamp,Lighting,2.0,60.0,120.0,Lucknow,Uttar Pradesh,Upi
+2635,2026-09-05,Wall Mirror,Decor,2.0,55.0,110.0,Lucknow,Uttar Pradesh,Credit Card
+1468,2026-02-05,Wall Mirror,Decor,3.0,55.0,165.0,Lucknow,Uttar Pradesh,Cod
+2146,2026-07-01,Curtain Panel,Textile,2.0,28.0,56.0,Unknown,Uttar Pradesh,Credit Card
+2151,2026-07-04,Ceramic Vase,Decor,3.0,25.0,75.0,Ahmedabad,Gujarat,Upi
+1863,2026-10-01,Wall Mirror,Decor,2.0,55.0,110.0,Lucknow,Uttar Pradesh,Credit Card
+1740,2026-01-02,Table Lamp,Lighting,3.0,60.0,180.0,Unknown,Rajasthan,Credit Card
+1908,2026-05-31,Curtain Panel,Textile,2.0,28.0,56.0,Lucknow,Uttar Pradesh,Cod
+2500,2026-03-24,Ceramic Vase,Decor,5.0,25.0,125.0,Kolkata,West Bengal,Cod
+1967,2026-01-25,Table Lamp,Lighting,2.0,60.0,120.0,Delhi,Delhi,Debit Card
+2613,2026-02-13,Led Strip Light,Lighting,4.0,35.0,140.0,Delhi,Delhi,Net Banking
+1391,2026-01-02,Wall Clock,Decor,2.0,40.0,80.0,Chennai,Tamil Nadu,Cod
+1957,2026-03-09,Floor Rug,Textile,4.0,45.0,180.0,Jaipur,Rajasthan,Debit Card
+2733,2026-05-06,Wall Mirror,Decor,2.0,55.0,110.0,Jaipur,Rajasthan,Net Banking
+1489,2026-04-14,Wooden Coaster Set,Decor,5.0,12.0,60.0,Jaipur,Rajasthan,Upi
+2114,2026-06-25,Wall Mirror,Decor,1.0,55.0,55.0,Chennai,Tamil Nadu,Upi
+2812,2026-10-05,Wooden Coaster Set,Decor,3.0,12.0,36.0,Delhi,Delhi,Cod
+1615,2026-02-15,Photo Frame,Decor,3.0,10.0,30.0,Jaipur,Rajasthan,Net Banking
+2039,2026-02-21,Photo Frame,Decor,4.0,10.0,40.0,Mumbai,Maharashtra,Credit Card
+1258,2026-12-05,Cushion Cover,Textile,4.0,15.0,60.0,Ahmedabad,Gujarat,Upi
+1656,2026-05-16,Ceramic Vase,Decor,5.0,25.0,125.0,Jaipur,Rajasthan,Net Banking
+2691,2026-02-05,Photo Frame,Decor,5.0,10.0,50.0,Jaipur,Rajasthan,Cod
+2425,2026-04-13,Ceramic Vase,Decor,3.0,25.0,75.0,Pune,Maharashtra,Credit Card
+1760,2026-05-06,Table Lamp,Lighting,5.0,60.0,300.0,Kolkata,West Bengal,Upi
+1143,2026-06-19,Wall Mirror,Decor,3.0,55.0,165.0,Kolkata,West Bengal,Upi
+2678,2026-08-02,Cushion Cover,Textile,5.0,15.0,75.0,Bangalore,Karnataka,Credit Card
+2171,2026-04-29,Led Strip Light,Lighting,1.0,35.0,35.0,Kolkata,West Bengal,Upi
+1455,2026-05-23,Curtain Panel,Textile,1.0,28.0,28.0,Kolkata,West Bengal,Cod
+2708,2026-04-02,Table Lamp,Lighting,3.0,60.0,180.0,Pune,Maharashtra,Cod
+2405,2026-06-13,Ceramic Vase,Decor,5.0,25.0,125.0,Bangalore,Karnataka,Upi
+1367,2026-04-25,Photo Frame,Decor,4.0,10.0,40.0,Mumbai,Maharashtra,Upi
+1947,2026-03-29,Floor Rug,Textile,1.0,45.0,45.0,Mumbai,Maharashtra,Upi
+1323,2026-03-05,Wall Clock,Decor,3.0,40.0,120.0,Pune,Maharashtra,Debit Card
+2119,2026-12-02,Wooden Coaster Set,Decor,2.0,12.0,24.0,Lucknow,Uttar Pradesh,Credit Card
+2392,2026-01-23,Table Lamp,Lighting,4.0,60.0,240.0,Mumbai,Maharashtra,Upi
+2239,2026-05-27,Photo Frame,Decor,1.0,10.0,10.0,Hyderabad,Telangana,Debit Card
+1014,2026-06-18,Wooden Coaster Set,Decor,1.0,12.0,12.0,Kolkata,West Bengal,Upi
+1415,2026-03-25,Curtain Panel,Textile,4.0,28.0,112.0,Ahmedabad,Gujarat,Upi
+2243,2026-06-13,Wall Mirror,Decor,2.0,55.0,110.0,Mumbai,Maharashtra,Net Banking
+1427,2026-03-13,Photo Frame,Decor,5.0,10.0,50.0,Unknown,Telangana,Credit Card
+1994,2026-06-24,Floor Rug,Textile,3.0,45.0,135.0,Delhi,Delhi,Net Banking
+2379,2026-02-02,Wooden Coaster Set,Decor,3.0,12.0,36.0,Hyderabad,Telangana,Upi
+1872,2026-02-03,Floor Rug,Textile,2.0,45.0,90.0,Chennai,Tamil Nadu,Debit Card
+1549,2026-04-22,Led Strip Light,Lighting,2.0,35.0,70.0,Delhi,Delhi,Cod
+2156,2026-06-15,Wall Clock,Decor,5.0,40.0,200.0,Unknown,Uttar Pradesh,Cod
+2806,2026-03-02,Wall Clock,Decor,1.0,40.0,40.0,Ahmedabad,Gujarat,Credit Card
+2792,2026-05-18,Ceramic Vase,Decor,3.0,25.0,75.0,Ahmedabad,Gujarat,Upi
+2463,2026-08-06,Photo Frame,Decor,5.0,10.0,50.0,Mumbai,Maharashtra,Upi
+1988,2026-05-25,Floor Rug,Textile,1.0,45.0,45.0,Mumbai,Maharashtra,Upi
+1959,2026-02-07,Curtain Panel,Textile,2.0,28.0,56.0,Mumbai,Maharashtra,Debit Card
+1291,2026-06-16,Photo Frame,Decor,2.0,10.0,20.0,Delhi,Delhi,Cod
+2254,2026-04-16,Wooden Coaster Set,Decor,1.0,12.0,12.0,Hyderabad,Telangana,Upi
+2231,2026-01-02,Photo Frame,Decor,2.0,10.0,20.0,Chennai,Tamil Nadu,Upi
+1327,2026-04-22,Table Lamp,Lighting,5.0,60.0,300.0,Bangalore,Karnataka,Cod
+1579,2026-07-01,Cushion Cover,Textile,5.0,15.0,75.0,Bangalore,Karnataka,Upi
+1335,2026-11-01,Curtain Panel,Textile,5.0,28.0,140.0,Chennai,Tamil Nadu,Upi
+2160,2026-05-28,Led Strip Light,Lighting,2.0,35.0,70.0,Mumbai,Maharashtra,Debit Card
+1507,2026-10-04,Led Strip Light,Lighting,5.0,35.0,175.0,Bangalore,Karnataka,Upi
+2602,2026-04-28,Wooden Coaster Set,Decor,4.0,12.0,48.0,Chennai,Tamil Nadu,Credit Card
+1747,2026-03-13,Wall Mirror,Decor,5.0,55.0,275.0,Pune,Maharashtra,Cod
+2720,2026-03-13,Curtain Panel,Textile,4.0,28.0,112.0,Jaipur,Rajasthan,Net Banking
+2195,2026-04-14,Table Lamp,Lighting,2.0,60.0,120.0,Kolkata,West Bengal,Cod
+1901,2026-05-30,Cushion Cover,Textile,2.0,15.0,30.0,Jaipur,Rajasthan,Debit Card
+2716,2026-06-02,Wall Mirror,Decor,5.0,55.0,275.0,Delhi,Delhi,Upi
+1865,2026-06-04,Curtain Panel,Textile,3.0,28.0,84.0,Lucknow,Uttar Pradesh,Upi
+1713,2026-09-05,Table Lamp,Lighting,2.0,60.0,120.0,Lucknow,Uttar Pradesh,Cod
+2241,2026-04-03,Led Strip Light,Lighting,5.0,35.0,175.0,Pune,Maharashtra,Cod
+1524,2026-05-05,Curtain Panel,Textile,5.0,28.0,140.0,Pune,Maharashtra,Upi
+1389,2026-12-04,Ceramic Vase,Decor,4.0,25.0,100.0,Hyderabad,Telangana,Upi
+1768,2026-03-26,Photo Frame,Decor,3.0,10.0,30.0,Kolkata,West Bengal,Credit Card
+2419,2026-08-03,Led Strip Light,Lighting,2.0,35.0,70.0,Kolkata,West Bengal,Credit Card
+1682,2026-01-29,Curtain Panel,Textile,3.0,28.0,84.0,Jaipur,Rajasthan,Cod
+1058,2026-03-06,Wall Mirror,Decor,1.0,55.0,55.0,Chennai,Tamil Nadu,Cod
+2492,2026-04-19,Photo Frame,Decor,2.0,10.0,20.0,Delhi,Delhi,Upi
+1086,2026-06-05,Curtain Panel,Textile,3.0,28.0,84.0,Hyderabad,Telangana,Cod
+1976,2026-05-16,Photo Frame,Decor,1.0,10.0,10.0,Bangalore,Karnataka,Upi
+1135,2026-04-04,Photo Frame,Decor,4.0,10.0,40.0,Lucknow,Uttar Pradesh,Cod
+1848,2026-06-10,Wall Mirror,Decor,3.0,55.0,165.0,Hyderabad,Telangana,Debit Card
+2347,2026-03-29,Cushion Cover,Textile,5.0,15.0,75.0,Kolkata,West Bengal,Upi
+1408,2026-08-02,Curtain Panel,Textile,3.0,28.0,84.0,Mumbai,Maharashtra,Upi
+2398,2026-06-17,Wall Mirror,Decor,1.0,55.0,55.0,Unknown,Delhi,Credit Card
+2068,2026-07-05,Wooden Coaster Set,Decor,3.0,12.0,36.0,Jaipur,Rajasthan,Upi
+1730,2026-04-18,Floor Rug,Textile,3.0,45.0,135.0,Jaipur,Rajasthan,Debit Card
+1790,2026-01-26,Floor Rug,Textile,3.0,45.0,135.0,Mumbai,Maharashtra,Credit Card
+1963,2026-03-05,Wall Mirror,Decor,3.0,55.0,165.0,Delhi,Delhi,Cod
+1175,2026-02-08,Table Lamp,Lighting,5.0,60.0,300.0,Chennai,Tamil Nadu,Cod
+1866,2026-03-20,Wall Clock,Decor,3.0,40.0,120.0,Mumbai,Maharashtra,Upi
+2060,2026-01-16,Cushion Cover,Textile,4.0,15.0,60.0,Mumbai,Maharashtra,Upi
+1869,2026-06-02,Ceramic Vase,Decor,3.0,25.0,75.0,Ahmedabad,Gujarat,Cod
+1798,2026-06-30,Wall Clock,Decor,4.0,40.0,160.0,Chennai,Tamil Nadu,Debit Card
+2057,2026-03-18,Wall Mirror,Decor,2.0,55.0,110.0,Mumbai,Maharashtra,Upi
+1750,2026-10-01,Curtain Panel,Textile,4.0,28.0,112.0,Unknown,Rajasthan,Upi
+1219,2026-02-28,Wall Clock,Decor,1.0,40.0,40.0,Unknown,Maharashtra,Credit Card
+2194,2026-06-14,Cushion Cover,Textile,4.0,15.0,60.0,Delhi,Delhi,Cod
+1893,2026-03-24,Cushion Cover,Textile,2.0,15.0,30.0,Mumbai,Maharashtra,Credit Card
+2559,2026-01-06,Cushion Cover,Textile,5.0,15.0,75.0,Mumbai,Maharashtra,Upi
+1991,2026-04-28,Wooden Coaster Set,Decor,4.0,12.0,48.0,Ahmedabad,Gujarat,Cod
+2464,2026-01-20,Floor Rug,Textile,3.0,45.0,135.0,Bangalore,Karnataka,Net Banking
+2080,2026-01-20,Cushion Cover,Textile,5.0,15.0,75.0,Hyderabad,Telangana,Upi
+1830,2026-03-25,Photo Frame,Decor,4.0,10.0,40.0,Pune,Maharashtra,Cod
+1211,2026-01-02,Cushion Cover,Textile,2.0,15.0,30.0,Kolkata,West Bengal,Net Banking
+1948,2026-05-14,Curtain Panel,Textile,2.0,28.0,56.0,Bangalore,Karnataka,Net Banking
+1317,2026-06-19,Led Strip Light,Lighting,1.0,35.0,35.0,Pune,Maharashtra,Credit Card
+1077,2026-07-03,Wall Mirror,Decor,2.0,55.0,110.0,Ahmedabad,Gujarat,Net Banking
+1187,2026-04-15,Photo Frame,Decor,1.0,10.0,10.0,Delhi,Delhi,Cod
+2173,2026-01-01,Wall Clock,Decor,4.0,40.0,160.0,Bangalore,Karnataka,Cod
+1538,2026-11-04,Cushion Cover,Textile,5.0,15.0,75.0,Pune,Maharashtra,Debit Card
+2125,2026-03-23,Led Strip Light,Lighting,3.0,35.0,105.0,Delhi,Delhi,Upi
+1924,2026-02-09,Led Strip Light,Lighting,5.0,35.0,175.0,Bangalore,Karnataka,Upi
+2593,2026-02-02,Cushion Cover,Textile,2.0,15.0,30.0,Delhi,Delhi,Upi
+2772,2026-01-14,Wall Mirror,Decor,5.0,55.0,275.0,Bangalore,Karnataka,Upi
+2319,2026-06-30,Photo Frame,Decor,1.0,10.0,10.0,Bangalore,Karnataka,Cod
+2394,2026-06-30,Wall Mirror,Decor,2.0,55.0,110.0,Kolkata,West Bengal,Upi
+1782,2026-03-12,Table Lamp,Lighting,4.0,60.0,240.0,Chennai,Tamil Nadu,Credit Card
+1651,2026-04-28,Ceramic Vase,Decor,3.0,25.0,75.0,Lucknow,Uttar Pradesh,Cod
+2058,2026-03-05,Table Lamp,Lighting,2.0,60.0,120.0,Bangalore,Karnataka,Credit Card
+1826,2026-06-22,Led Strip Light,Lighting,5.0,35.0,175.0,Chennai,Tamil Nadu,Cod
+2153,2026-01-22,Wall Clock,Decor,5.0,40.0,200.0,Jaipur,Rajasthan,Upi
+2273,2026-02-04,Wall Mirror,Decor,4.0,55.0,220.0,Bangalore,Karnataka,Upi
+1087,2026-06-17,Wall Clock,Decor,1.0,40.0,40.0,Jaipur,Rajasthan,Debit Card
+2250,2026-08-02,Floor Rug,Textile,2.0,45.0,90.0,Kolkata,West Bengal,Upi
+2036,2026-01-20,Cushion Cover,Textile,3.0,15.0,45.0,Mumbai,Maharashtra,Credit Card
+1722,2026-01-22,Wooden Coaster Set,Decor,2.0,12.0,24.0,Kolkata,West Bengal,Debit Card
+2313,2026-02-23,Table Lamp,Lighting,5.0,60.0,300.0,Jaipur,Rajasthan,Cod
+1939,2026-01-17,Led Strip Light,Lighting,3.0,35.0,105.0,Kolkata,West Bengal,Credit Card
+1636,2026-01-17,Wall Clock,Decor,3.0,40.0,120.0,Lucknow,Uttar Pradesh,Net Banking
+1978,2026-04-28,Ceramic Vase,Decor,1.0,25.0,25.0,Bangalore,Karnataka,Credit Card
+2796,2026-04-16,Wooden Coaster Set,Decor,1.0,12.0,12.0,Jaipur,Rajasthan,Upi
+2055,2026-06-29,Curtain Panel,Textile,5.0,28.0,140.0,Pune,Maharashtra,Cod
+2385,2026-01-13,Photo Frame,Decor,4.0,10.0,40.0,Delhi,Delhi,Cod
+2640,2026-06-06,Ceramic Vase,Decor,3.0,25.0,75.0,Kolkata,West Bengal,Credit Card
+2070,2026-02-22,Wall Clock,Decor,4.0,40.0,160.0,Mumbai,Maharashtra,Cod
+1392,2026-06-18,Table Lamp,Lighting,5.0,60.0,300.0,Delhi,Delhi,Cod
+1677,2026-01-14,Led Strip Light,Lighting,2.0,35.0,70.0,Chennai,Tamil Nadu,Upi
+1438,2026-05-19,Curtain Panel,Textile,1.0,28.0,28.0,Ahmedabad,Gujarat,Cod
+1156,2026-06-30,Wall Clock,Decor,5.0,40.0,200.0,Lucknow,Uttar Pradesh,Upi
+2043,2026-11-06,Table Lamp,Lighting,5.0,60.0,300.0,Delhi,Delhi,Net Banking
+2217,2026-06-24,Table Lamp,Lighting,2.0,60.0,120.0,Lucknow,Uttar Pradesh,Net Banking
+1714,2026-03-03,Ceramic Vase,Decor,4.0,25.0,100.0,Delhi,Delhi,Upi
+1496,2026-04-16,Wall Clock,Decor,3.0,40.0,120.0,Bangalore,Karnataka,Upi
+1557,2026-05-16,Table Lamp,Lighting,5.0,60.0,300.0,Ahmedabad,Gujarat,Upi
+2169,2026-01-24,Cushion Cover,Textile,1.0,15.0,15.0,Jaipur,Rajasthan,Upi
+2711,2026-02-25,Floor Rug,Textile,5.0,45.0,225.0,Lucknow,Uttar Pradesh,Net Banking
+2696,2026-04-03,Photo Frame,Decor,2.0,10.0,20.0,Hyderabad,Telangana,Cod
+1523,2026-05-23,Curtain Panel,Textile,2.0,28.0,56.0,Ahmedabad,Gujarat,Credit Card
+2209,2026-03-26,Table Lamp,Lighting,1.0,60.0,60.0,Lucknow,Uttar Pradesh,Net Banking
+1074,2026-05-28,Cushion Cover,Textile,3.0,15.0,45.0,Unknown,Telangana,Debit Card
+2220,2026-05-24,Wall Mirror,Decor,4.0,55.0,220.0,Lucknow,Uttar Pradesh,Cod
+2390,2026-05-03,Floor Rug,Textile,4.0,45.0,180.0,Chennai,Tamil Nadu,Net Banking
+1444,2026-05-20,Wooden Coaster Set,Decor,5.0,12.0,60.0,Mumbai,Maharashtra,Upi
+2108,2026-10-01,Cushion Cover,Textile,4.0,15.0,60.0,Chennai,Tamil Nadu,Cod
+2483,2026-05-20,Led Strip Light,Lighting,4.0,35.0,140.0,Mumbai,Maharashtra,Credit Card
+2087,2026-03-17,Table Lamp,Lighting,1.0,60.0,60.0,Chennai,Tamil Nadu,Cod
+2287,2026-02-27,Photo Frame,Decor,1.0,10.0,10.0,Lucknow,Uttar Pradesh,Debit Card
+1974,2026-01-26,Curtain Panel,Textile,5.0,28.0,140.0,Pune,Maharashtra,Upi
+2587,2026-03-01,Wall Mirror,Decor,5.0,55.0,275.0,Pune,Maharashtra,Upi
+1802,2026-05-06,Photo Frame,Decor,1.0,10.0,10.0,Chennai,Tamil Nadu,Net Banking
+1598,2026-06-22,Wall Mirror,Decor,2.0,55.0,110.0,Hyderabad,Telangana,Net Banking
+2717,2026-06-28,Wooden Coaster Set,Decor,4.0,12.0,48.0,Hyderabad,Telangana,Cod
+1103,2026-04-06,Floor Rug,Textile,3.0,45.0,135.0,Delhi,Delhi,Net Banking
+1767,2026-02-19,Wooden Coaster Set,Decor,1.0,12.0,12.0,Kolkata,West Bengal,Cod
+1441,2026-10-01,Curtain Panel,Textile,1.0,28.0,28.0,Chennai,Tamil Nadu,Net Banking
+2155,2026-06-20,Ceramic Vase,Decor,1.0,25.0,25.0,Mumbai,Maharashtra,Cod
+2270,2026-02-13,Curtain Panel,Textile,5.0,28.0,140.0,Mumbai,Maharashtra,Cod
+1757,2026-04-04,Wall Mirror,Decor,2.0,55.0,110.0,Ahmedabad,Gujarat,Net Banking
+1536,2026-03-19,Floor Rug,Textile,4.0,45.0,180.0,Mumbai,Maharashtra,Cod
+1299,2026-01-30,Curtain Panel,Textile,1.0,28.0,28.0,Ahmedabad,Gujarat,Upi
+1385,2026-06-25,Cushion Cover,Textile,2.0,15.0,30.0,Ahmedabad,Gujarat,Debit Card
+1233,2026-01-05,Cushion Cover,Textile,1.0,15.0,15.0,Lucknow,Uttar Pradesh,Upi
+2278,2026-05-05,Wall Mirror,Decor,2.0,55.0,110.0,Jaipur,Rajasthan,Debit Card
+2164,2026-05-04,Wooden Coaster Set,Decor,2.0,12.0,24.0,Jaipur,Rajasthan,Net Banking
+1574,2026-03-13,Curtain Panel,Textile,1.0,28.0,28.0,Lucknow,Uttar Pradesh,Net Banking
+2823,2026-01-30,Cushion Cover,Textile,5.0,15.0,75.0,Pune,Maharashtra,Cod
+1759,2026-08-02,Wall Mirror,Decor,2.0,55.0,110.0,Kolkata,West Bengal,Upi
+2152,2026-06-16,Wall Clock,Decor,4.0,40.0,160.0,Delhi,Delhi,Credit Card
+2276,2026-11-03,Wall Mirror,Decor,5.0,55.0,275.0,Lucknow,Uttar Pradesh,Upi
+1273,2026-06-19,Ceramic Vase,Decor,1.0,25.0,25.0,Mumbai,Maharashtra,Debit Card
+1891,2026-02-18,Wooden Coaster Set,Decor,4.0,12.0,48.0,Lucknow,Uttar Pradesh,Upi
+2653,2026-04-02,Photo Frame,Decor,3.0,10.0,30.0,Unknown,Telangana,Cod
+1688,2026-11-01,Cushion Cover,Textile,3.0,15.0,45.0,Hyderabad,Telangana,Net Banking
+1018,2026-10-02,Wall Mirror,Decor,5.0,55.0,275.0,Delhi,Delhi,Debit Card
+2222,2026-03-17,Wooden Coaster Set,Decor,3.0,12.0,36.0,Chennai,Tamil Nadu,Credit Card
+1424,2026-03-01,Ceramic Vase,Decor,5.0,25.0,125.0,Jaipur,Rajasthan,Cod
+1176,2026-01-24,Wall Clock,Decor,1.0,40.0,40.0,Kolkata,West Bengal,Credit Card
+2514,2026-04-30,Table Lamp,Lighting,5.0,60.0,300.0,Delhi,Delhi,Net Banking
+1831,2026-08-01,Curtain Panel,Textile,2.0,28.0,56.0,Jaipur,Rajasthan,Debit Card
+2107,2026-06-29,Led Strip Light,Lighting,5.0,35.0,175.0,Hyderabad,Telangana,Cod
+1341,2026-03-30,Wall Mirror,Decor,3.0,55.0,165.0,Chennai,Tamil Nadu,Credit Card
+2044,2026-01-27,Wall Mirror,Decor,5.0,55.0,275.0,Hyderabad,Telangana,Credit Card
+1781,2026-08-01,Wooden Coaster Set,Decor,2.0,12.0,24.0,Pune,Maharashtra,Cod
+2603,2026-05-31,Led Strip Light,Lighting,1.0,35.0,35.0,Ahmedabad,Gujarat,Debit Card
+2515,2026-03-16,Photo Frame,Decor,2.0,10.0,20.0,Delhi,Delhi,Net Banking
+1867,2026-06-23,Led Strip Light,Lighting,4.0,35.0,140.0,Mumbai,Maharashtra,Net Banking
+2736,2026-08-02,Wall Clock,Decor,5.0,40.0,200.0,Delhi,Delhi,Net Banking
+1420,2026-05-05,Wall Clock,Decor,2.0,40.0,80.0,Delhi,Delhi,Debit Card
+2275,2026-02-05,Wall Mirror,Decor,3.0,55.0,165.0,Delhi,Delhi,Upi
+2810,2026-05-02,Photo Frame,Decor,1.0,10.0,10.0,Hyderabad,Telangana,Cod
+1519,2026-06-27,Ceramic Vase,Decor,3.0,25.0,75.0,Bangalore,Karnataka,Cod
+2382,2026-04-17,Cushion Cover,Textile,2.0,15.0,30.0,Hyderabad,Telangana,Credit Card
+2406,2026-03-14,Photo Frame,Decor,4.0,10.0,40.0,Unknown,Maharashtra,Upi
+1550,2026-03-30,Wall Mirror,Decor,3.0,55.0,165.0,Jaipur,Rajasthan,Debit Card
+1599,2026-03-18,Wall Mirror,Decor,1.0,55.0,55.0,Chennai,Tamil Nadu,Debit Card
+2061,2026-03-05,Cushion Cover,Textile,2.0,15.0,30.0,Jaipur,Rajasthan,Net Banking
+2818,2026-02-07,Led Strip Light,Lighting,4.0,35.0,140.0,Mumbai,Maharashtra,Upi
+1056,2026-06-29,Ceramic Vase,Decor,3.0,25.0,75.0,Pune,Maharashtra,Net Banking
+1311,2026-05-18,Floor Rug,Textile,2.0,45.0,90.0,Pune,Maharashtra,Cod
+2305,2026-09-01,Photo Frame,Decor,2.0,10.0,20.0,Bangalore,Karnataka,Net Banking
+2501,2026-02-17,Cushion Cover,Textile,5.0,15.0,75.0,Pune,Maharashtra,Debit Card
+1232,2026-05-01,Cushion Cover,Textile,5.0,15.0,75.0,Chennai,Tamil Nadu,Cod
+2297,2026-05-17,Wall Mirror,Decor,3.0,55.0,165.0,Kolkata,West Bengal,Upi
+1411,2026-01-25,Wall Clock,Decor,4.0,40.0,160.0,Ahmedabad,Gujarat,Credit Card
+1874,2026-06-25,Curtain Panel,Textile,3.0,28.0,84.0,Kolkata,West Bengal,Upi
+2066,2026-05-19,Cushion Cover,Textile,3.0,15.0,45.0,Bangalore,Karnataka,Credit Card
+1288,2026-04-28,Wall Clock,Decor,4.0,40.0,160.0,Jaipur,Rajasthan,Upi
+1450,2026-02-03,Wall Clock,Decor,1.0,40.0,40.0,Bangalore,Karnataka,Debit Card
+2338,2026-04-24,Led Strip Light,Lighting,4.0,35.0,140.0,Mumbai,Maharashtra,Cod
+1404,2026-04-16,Led Strip Light,Lighting,3.0,35.0,105.0,Chennai,Tamil Nadu,Credit Card
+1810,2026-02-22,Curtain Panel,Textile,2.0,28.0,56.0,Chennai,Tamil Nadu,Upi
+2374,2026-05-24,Wooden Coaster Set,Decor,2.0,12.0,24.0,Bangalore,Karnataka,Cod
+1820,2026-11-05,Table Lamp,Lighting,5.0,60.0,300.0,Lucknow,Uttar Pradesh,Debit Card
+2369,2026-03-19,Wooden Coaster Set,Decor,1.0,12.0,12.0,Hyderabad,Telangana,Debit Card
+1809,2026-01-16,Ceramic Vase,Decor,2.0,25.0,50.0,Hyderabad,Telangana,Net Banking
+2567,2026-02-19,Photo Frame,Decor,3.0,10.0,30.0,Delhi,Delhi,Credit Card
+1649,2026-02-15,Cushion Cover,Textile,1.0,15.0,15.0,Kolkata,West Bengal,Net Banking
+1553,2026-08-03,Wall Clock,Decor,3.0,40.0,120.0,Chennai,Tamil Nadu,Upi
+2330,2026-05-04,Wooden Coaster Set,Decor,1.0,12.0,12.0,Jaipur,Rajasthan,Upi
+1115,2026-05-27,Ceramic Vase,Decor,2.0,25.0,50.0,Pune,Maharashtra,Upi
+2482,2026-06-14,Wall Clock,Decor,2.0,40.0,80.0,Lucknow,Uttar Pradesh,Upi
+1911,2026-02-24,Cushion Cover,Textile,2.0,15.0,30.0,Hyderabad,Telangana,Upi
+1396,2026-05-29,Wall Mirror,Decor,4.0,55.0,220.0,Mumbai,Maharashtra,Cod
+1498,2026-06-26,Floor Rug,Textile,1.0,45.0,45.0,Chennai,Tamil Nadu,Cod
+2788,2026-10-04,Cushion Cover,Textile,2.0,15.0,30.0,Lucknow,Uttar Pradesh,Debit Card
+2138,2026-07-03,Photo Frame,Decor,5.0,10.0,50.0,Hyderabad,Telangana,Cod
+1928,2026-02-01,Wall Clock,Decor,1.0,40.0,40.0,Kolkata,West Bengal,Cod
+2293,2026-06-05,Photo Frame,Decor,3.0,10.0,30.0,Chennai,Tamil Nadu,Cod
+1192,2026-06-23,Wall Clock,Decor,1.0,40.0,40.0,Bangalore,Karnataka,Cod
+1275,2026-09-03,Curtain Panel,Textile,2.0,28.0,56.0,Bangalore,Karnataka,Credit Card
+2085,2026-05-05,Photo Frame,Decor,3.0,10.0,30.0,Bangalore,Karnataka,Credit Card
+2252,2026-02-04,Table Lamp,Lighting,4.0,60.0,240.0,Jaipur,Rajasthan,Credit Card
+1472,2026-05-02,Wooden Coaster Set,Decor,4.0,12.0,48.0,Lucknow,Uttar Pradesh,Debit Card
+1417,2026-04-22,Floor Rug,Textile,3.0,45.0,135.0,Chennai,Tamil Nadu,Upi
+2470,2026-05-23,Led Strip Light,Lighting,1.0,35.0,35.0,Lucknow,Uttar Pradesh,Upi
+2712,2026-08-06,Wall Mirror,Decor,5.0,55.0,275.0,Unknown,Tamil Nadu,Cod
+1107,2026-03-21,Wall Mirror,Decor,3.0,55.0,165.0,Chennai,Tamil Nadu,Credit Card
+2684,2026-03-06,Table Lamp,Lighting,2.0,60.0,120.0,Mumbai,Maharashtra,Cod
+2813,2026-08-04,Wooden Coaster Set,Decor,3.0,12.0,36.0,Unknown,Gujarat,Cod
+1239,2026-06-20,Floor Rug,Textile,2.0,45.0,90.0,Delhi,Delhi,Cod
+2615,2026-03-01,Photo Frame,Decor,5.0,10.0,50.0,Lucknow,Uttar Pradesh,Credit Card
+1281,2026-04-01,Curtain Panel,Textile,3.0,28.0,84.0,Jaipur,Rajasthan,Upi
+1950,2026-05-06,Photo Frame,Decor,5.0,10.0,50.0,Kolkata,West Bengal,Cod
+2162,2026-06-14,Ceramic Vase,Decor,3.0,25.0,75.0,Ahmedabad,Gujarat,Credit Card
+2010,2026-01-17,Photo Frame,Decor,2.0,10.0,20.0,Chennai,Tamil Nadu,Debit Card
+1707,2026-09-05,Ceramic Vase,Decor,2.0,25.0,50.0,Kolkata,West Bengal,Upi
+1588,2026-06-13,Ceramic Vase,Decor,1.0,25.0,25.0,Ahmedabad,Gujarat,Cod
+1013,2026-03-26,Ceramic Vase,Decor,1.0,25.0,25.0,Hyderabad,Telangana,Credit Card
+2127,2026-01-14,Wall Clock,Decor,3.0,40.0,120.0,Unknown,Uttar Pradesh,Upi
+1946,2026-03-01,Curtain Panel,Textile,3.0,28.0,84.0,Jaipur,Rajasthan,Cod
+2011,2026-06-28,Wall Clock,Decor,3.0,40.0,120.0,Pune,Maharashtra,Cod
+2377,2026-10-04,Photo Frame,Decor,4.0,10.0,40.0,Lucknow,Uttar Pradesh,Net Banking
+2547,2026-06-17,Ceramic Vase,Decor,3.0,25.0,75.0,Ahmedabad,Gujarat,Cod
+1302,2026-07-01,Wall Clock,Decor,2.0,40.0,80.0,Unknown,Tamil Nadu,Cod
+1382,2026-04-25,Photo Frame,Decor,3.0,10.0,30.0,Bangalore,Karnataka,Cod
+1009,2026-04-27,Led Strip Light,Lighting,2.0,35.0,70.0,Jaipur,Rajasthan,Upi
+2794,2026-03-30,Table Lamp,Lighting,3.0,60.0,180.0,Bangalore,Karnataka,Upi
+2416,2026-05-04,Cushion Cover,Textile,4.0,15.0,60.0,Lucknow,Uttar Pradesh,Upi
+1617,2026-06-20,Wall Clock,Decor,1.0,40.0,40.0,Mumbai,Maharashtra,Cod
+1226,2026-04-26,Floor Rug,Textile,2.0,45.0,90.0,Kolkata,West Bengal,Net Banking
+2498,2026-01-26,Wall Mirror,Decor,5.0,55.0,275.0,Unknown,Maharashtra,Credit Card
+2651,2026-02-15,Curtain Panel,Textile,1.0,28.0,28.0,Delhi,Delhi,Cod
+2420,2026-06-21,Cushion Cover,Textile,2.0,15.0,30.0,Mumbai,Maharashtra,Debit Card
+1284,2026-03-22,Wall Clock,Decor,4.0,40.0,160.0,Mumbai,Maharashtra,Upi
+2756,2026-01-24,Cushion Cover,Textile,3.0,15.0,45.0,Chennai,Tamil Nadu,Cod
+1528,2026-01-19,Photo Frame,Decor,1.0,10.0,10.0,Lucknow,Uttar Pradesh,Credit Card
+2624,2026-04-24,Table Lamp,Lighting,2.0,60.0,120.0,Hyderabad,Telangana,Credit Card
+2197,2026-03-02,Cushion Cover,Textile,1.0,15.0,15.0,Chennai,Tamil Nadu,Credit Card
+1903,2026-03-13,Photo Frame,Decor,2.0,10.0,20.0,Pune,Maharashtra,Debit Card
+2340,2026-10-05,Wall Clock,Decor,4.0,40.0,160.0,Pune,Maharashtra,Credit Card
+1655,2026-01-06,Floor Rug,Textile,1.0,45.0,45.0,Kolkata,West Bengal,Cod
+1474,2026-04-29,Floor Rug,Textile,5.0,45.0,225.0,Delhi,Delhi,Net Banking
+2224,2026-06-28,Wooden Coaster Set,Decor,1.0,12.0,12.0,Ahmedabad,Gujarat,Net Banking
+1368,2026-06-26,Cushion Cover,Textile,1.0,15.0,15.0,Jaipur,Rajasthan,Upi
+2568,2026-05-22,Floor Rug,Textile,4.0,45.0,180.0,Ahmedabad,Gujarat,Upi
+1856,2026-05-06,Ceramic Vase,Decor,4.0,25.0,100.0,Ahmedabad,Gujarat,Cod
+1917,2026-03-25,Photo Frame,Decor,1.0,10.0,10.0,Kolkata,West Bengal,Upi
+2688,2026-05-04,Wooden Coaster Set,Decor,1.0,12.0,12.0,Kolkata,West Bengal,Upi
+1864,2026-05-22,Led Strip Light,Lighting,5.0,35.0,175.0,Hyderabad,Telangana,Cod
+1112,2026-09-05,Ceramic Vase,Decor,4.0,25.0,100.0,Kolkata,West Bengal,Upi
+1225,2026-02-03,Wooden Coaster Set,Decor,2.0,12.0,24.0,Chennai,Tamil Nadu,Net Banking
+1684,2026-02-05,Wall Clock,Decor,3.0,40.0,120.0,Bangalore,Karnataka,Credit Card
+2094,2026-07-06,Wall Clock,Decor,3.0,40.0,120.0,Chennai,Tamil Nadu,Cod
+1785,2026-08-05,Table Lamp,Lighting,1.0,60.0,60.0,Ahmedabad,Gujarat,Net Banking
+1670,2026-02-13,Ceramic Vase,Decor,4.0,25.0,100.0,Pune,Maharashtra,Net Banking
+1858,2026-02-13,Ceramic Vase,Decor,3.0,25.0,75.0,Lucknow,Uttar Pradesh,Upi
+2163,2026-06-28,Table Lamp,Lighting,2.0,60.0,120.0,Hyderabad,Telangana,Cod
+1266,2026-01-21,Table Lamp,Lighting,2.0,60.0,120.0,Delhi,Delhi,Credit Card
+2185,2026-04-21,Cushion Cover,Textile,2.0,15.0,30.0,Jaipur,Rajasthan,Upi
+1847,2026-02-01,Table Lamp,Lighting,1.0,60.0,60.0,Bangalore,Karnataka,Debit Card
+1012,2026-04-23,Photo Frame,Decor,3.0,10.0,30.0,Ahmedabad,Gujarat,Cod
+1645,2026-01-23,Cushion Cover,Textile,3.0,15.0,45.0,Lucknow,Uttar Pradesh,Upi
+2450,2026-12-01,Table Lamp,Lighting,1.0,60.0,60.0,Lucknow,Uttar Pradesh,Upi
+2281,2026-02-26,Ceramic Vase,Decor,5.0,25.0,125.0,Kolkata,West Bengal,Upi
+2488,2026-02-13,Wall Mirror,Decor,3.0,55.0,165.0,Kolkata,West Bengal,Net Banking
+1629,2026-06-04,Wooden Coaster Set,Decor,4.0,12.0,48.0,Hyderabad,Telangana,Debit Card
+2432,2026-04-26,Cushion Cover,Textile,2.0,15.0,30.0,Pune,Maharashtra,Upi
+1247,2026-03-09,Ceramic Vase,Decor,4.0,25.0,100.0,Lucknow,Uttar Pradesh,Cod
+2443,2026-03-22,Cushion Cover,Textile,3.0,15.0,45.0,Lucknow,Uttar Pradesh,Debit Card
+2531,2026-05-26,Ceramic Vase,Decor,5.0,25.0,125.0,Pune,Maharashtra,Upi
+2184,2026-06-01,Led Strip Light,Lighting,3.0,35.0,105.0,Hyderabad,Telangana,Net Banking
+1571,2026-06-15,Floor Rug,Textile,2.0,45.0,90.0,Lucknow,Uttar Pradesh,Cod
+1338,2026-04-19,Led Strip Light,Lighting,4.0,35.0,140.0,Chennai,Tamil Nadu,Credit Card
+2497,2026-01-21,Wall Clock,Decor,5.0,40.0,200.0,Lucknow,Uttar Pradesh,Cod
+1873,2026-04-19,Wooden Coaster Set,Decor,2.0,12.0,24.0,Kolkata,West Bengal,Cod
+2206,2026-01-22,Ceramic Vase,Decor,2.0,25.0,50.0,Delhi,Delhi,Cod
+1602,2026-06-25,Led Strip Light,Lighting,4.0,35.0,140.0,Jaipur,Rajasthan,Upi
+2048,2026-08-06,Led Strip Light,Lighting,4.0,35.0,140.0,Ahmedabad,Gujarat,Cod
+2084,2026-04-15,Wooden Coaster Set,Decor,5.0,12.0,60.0,Delhi,Delhi,Upi
+1533,2026-01-21,Photo Frame,Decor,5.0,10.0,50.0,Mumbai,Maharashtra,Credit Card
+1962,2026-02-27,Led Strip Light,Lighting,5.0,35.0,175.0,Lucknow,Uttar Pradesh,Debit Card
+2257,2026-12-01,Curtain Panel,Textile,1.0,28.0,28.0,Pune,Maharashtra,Upi
+1791,2026-05-17,Table Lamp,Lighting,1.0,60.0,60.0,Jaipur,Rajasthan,Debit Card
+1644,2026-06-03,Led Strip Light,Lighting,5.0,35.0,175.0,Kolkata,West Bengal,Cod
+2665,2026-03-28,Table Lamp,Lighting,2.0,60.0,120.0,Mumbai,Maharashtra,Debit Card
+2002,2026-05-22,Curtain Panel,Textile,3.0,28.0,84.0,Unknown,Uttar Pradesh,Debit Card
+1510,2026-06-26,Floor Rug,Textile,1.0,45.0,45.0,Bangalore,Karnataka,Cod
+2527,2026-01-22,Floor Rug,Textile,2.0,45.0,90.0,Mumbai,Maharashtra,Cod
+1708,2026-05-14,Table Lamp,Lighting,1.0,60.0,60.0,Delhi,Delhi,Upi
+1648,2026-03-05,Wall Clock,Decor,5.0,40.0,200.0,Bangalore,Karnataka,Debit Card
+2670,2026-06-14,Curtain Panel,Textile,2.0,28.0,56.0,Chennai,Tamil Nadu,Net Banking
+1375,2026-09-06,Led Strip Light,Lighting,4.0,35.0,140.0,Bangalore,Karnataka,Net Banking
+2000,2026-12-06,Table Lamp,Lighting,2.0,60.0,120.0,Pune,Maharashtra,Debit Card
+2690,2026-11-04,Floor Rug,Textile,2.0,45.0,90.0,Mumbai,Maharashtra,Cod
+1131,2026-03-18,Photo Frame,Decor,4.0,10.0,40.0,Mumbai,Maharashtra,Debit Card
+2698,2026-05-29,Photo Frame,Decor,4.0,10.0,40.0,Kolkata,West Bengal,Credit Card
+2441,2026-04-26,Wooden Coaster Set,Decor,2.0,12.0,24.0,Ahmedabad,Gujarat,Cod
+1912,2026-10-02,Cushion Cover,Textile,2.0,15.0,30.0,Delhi,Delhi,Debit Card
+1883,2026-12-03,Curtain Panel,Textile,4.0,28.0,112.0,Delhi,Delhi,Upi
+2753,2026-07-01,Curtain Panel,Textile,3.0,28.0,84.0,Bangalore,Karnataka,Net Banking
+1600,2026-02-28,Table Lamp,Lighting,2.0,60.0,120.0,Bangalore,Karnataka,Net Banking
+1805,2026-03-02,Curtain Panel,Textile,2.0,28.0,56.0,Hyderabad,Telangana,Upi
+2510,2026-02-24,Wall Mirror,Decor,2.0,55.0,110.0,Ahmedabad,Gujarat,Upi
+1336,2026-01-14,Cushion Cover,Textile,2.0,15.0,30.0,Kolkata,West Bengal,Upi
+1724,2026-05-24,Floor Rug,Textile,1.0,45.0,45.0,Lucknow,Uttar Pradesh,Upi
+1795,2026-05-22,Wooden Coaster Set,Decor,1.0,12.0,12.0,Kolkata,West Bengal,Debit Card
+1063,2026-06-15,Wall Clock,Decor,1.0,40.0,40.0,Ahmedabad,Gujarat,Cod
+2367,2026-12-03,Ceramic Vase,Decor,5.0,25.0,125.0,Kolkata,West Bengal,Net Banking
+1563,2026-05-06,Floor Rug,Textile,5.0,45.0,225.0,Unknown,Uttar Pradesh,Upi
+1202,2026-06-29,Photo Frame,Decor,2.0,10.0,20.0,Bangalore,Karnataka,Credit Card
+1194,2026-02-20,Wall Mirror,Decor,3.0,55.0,165.0,Hyderabad,Telangana,Cod
+1085,2026-09-05,Wall Mirror,Decor,4.0,55.0,220.0,Jaipur,Rajasthan,Upi
+2073,2026-02-24,Floor Rug,Textile,4.0,45.0,180.0,Kolkata,West Bengal,Cod
+1431,2026-06-06,Wall Mirror,Decor,4.0,55.0,220.0,Hyderabad,Telangana,Upi
+1699,2026-09-06,Wooden Coaster Set,Decor,3.0,12.0,36.0,Chennai,Tamil Nadu,Debit Card
+2451,2026-04-15,Wall Clock,Decor,2.0,40.0,80.0,Lucknow,Uttar Pradesh,Cod
+2168,2026-03-03,Ceramic Vase,Decor,3.0,25.0,75.0,Bangalore,Karnataka,Credit Card
+1702,2026-05-18,Wooden Coaster Set,Decor,4.0,12.0,48.0,Jaipur,Rajasthan,Upi
+1846,2026-01-05,Led Strip Light,Lighting,3.0,35.0,105.0,Chennai,Tamil Nadu,Net Banking
+2018,2026-03-13,Led Strip Light,Lighting,4.0,35.0,140.0,Lucknow,Uttar Pradesh,Credit Card
+1414,2026-04-21,Wall Clock,Decor,5.0,40.0,200.0,Kolkata,West Bengal,Cod
+2496,2026-04-06,Wooden Coaster Set,Decor,2.0,12.0,24.0,Jaipur,Rajasthan,Cod
+2817,2026-05-22,Ceramic Vase,Decor,1.0,25.0,25.0,Lucknow,Uttar Pradesh,Net Banking
+2006,2026-08-06,Ceramic Vase,Decor,3.0,25.0,75.0,Chennai,Tamil Nadu,Upi
+1212,2026-06-18,Floor Rug,Textile,1.0,45.0,45.0,Bangalore,Karnataka,Cod
+1529,2026-06-15,Wooden Coaster Set,Decor,3.0,12.0,36.0,Delhi,Delhi,Debit Card
+2097,2026-03-18,Wooden Coaster Set,Decor,3.0,12.0,36.0,Lucknow,Uttar Pradesh,Upi
+2767,2026-02-25,Curtain Panel,Textile,4.0,28.0,112.0,Kolkata,West Bengal,Cod
+1260,2026-05-06,Led Strip Light,Lighting,5.0,35.0,175.0,Pune,Maharashtra,Cod
+1428,2026-09-01,Cushion Cover,Textile,5.0,15.0,75.0,Pune,Maharashtra,Net Banking
+2255,2026-09-01,Ceramic Vase,Decor,3.0,25.0,75.0,Mumbai,Maharashtra,Debit Card
+2410,2026-01-13,Wooden Coaster Set,Decor,2.0,12.0,24.0,Lucknow,Uttar Pradesh,Upi
+1779,2026-05-20,Curtain Panel,Textile,2.0,28.0,56.0,Lucknow,Uttar Pradesh,Upi
+2029,2026-06-05,Ceramic Vase,Decor,5.0,25.0,125.0,Lucknow,Uttar Pradesh,Net Banking
+2474,2026-02-17,Led Strip Light,Lighting,2.0,35.0,70.0,Delhi,Delhi,Cod
+2505,2026-04-19,Photo Frame,Decor,2.0,10.0,20.0,Hyderabad,Telangana,Debit Card
+2228,2026-09-02,Ceramic Vase,Decor,1.0,25.0,25.0,Chennai,Tamil Nadu,Credit Card
+2507,2026-07-06,Wall Mirror,Decor,3.0,55.0,165.0,Hyderabad,Telangana,Cod
+1896,2026-11-06,Ceramic Vase,Decor,5.0,25.0,125.0,Kolkata,West Bengal,Net Banking
+1532,2026-05-03,Table Lamp,Lighting,3.0,60.0,180.0,Hyderabad,Telangana,Upi
+1294,2026-06-28,Wall Mirror,Decor,5.0,55.0,275.0,Mumbai,Maharashtra,Net Banking
+1150,2026-03-14,Wall Clock,Decor,3.0,40.0,120.0,Jaipur,Rajasthan,Credit Card
+2600,2026-04-20,Wooden Coaster Set,Decor,5.0,12.0,60.0,Chennai,Tamil Nadu,Cod
+1305,2026-03-18,Photo Frame,Decor,2.0,10.0,20.0,Chennai,Tamil Nadu,Credit Card
+2157,2026-05-20,Photo Frame,Decor,1.0,10.0,10.0,Lucknow,Uttar Pradesh,Cod
+2677,2026-01-13,Curtain Panel,Textile,1.0,28.0,28.0,Lucknow,Uttar Pradesh,Upi
+2167,2026-05-13,Cushion Cover,Textile,5.0,15.0,75.0,Chennai,Tamil Nadu,Upi
+2462,2026-04-24,Photo Frame,Decor,1.0,10.0,10.0,Delhi,Delhi,Debit Card
+1690,2026-05-18,Photo Frame,Decor,1.0,10.0,10.0,Lucknow,Uttar Pradesh,Debit Card
+1929,2026-06-16,Cushion Cover,Textile,1.0,15.0,15.0,Kolkata,West Bengal,Cod
+2530,2026-01-01,Led Strip Light,Lighting,2.0,35.0,70.0,Jaipur,Rajasthan,Cod
+1060,2026-03-26,Led Strip Light,Lighting,2.0,35.0,70.0,Ahmedabad,Gujarat,Net Banking
+1083,2026-02-23,Floor Rug,Textile,5.0,45.0,225.0,Bangalore,Karnataka,Upi
+2586,2026-04-20,Led Strip Light,Lighting,4.0,35.0,140.0,Ahmedabad,Gujarat,Net Banking
+1395,2026-04-06,Led Strip Light,Lighting,5.0,35.0,175.0,Unknown,Maharashtra,Credit Card
+1639,2026-06-29,Floor Rug,Textile,3.0,45.0,135.0,Bangalore,Karnataka,Cod
+2242,2026-05-06,Photo Frame,Decor,4.0,10.0,40.0,Ahmedabad,Gujarat,Upi
+1312,2026-01-05,Wall Mirror,Decor,5.0,55.0,275.0,Delhi,Delhi,Net Banking
+2552,2026-02-23,Table Lamp,Lighting,3.0,60.0,180.0,Hyderabad,Telangana,Net Banking
+1171,2026-08-04,Table Lamp,Lighting,2.0,60.0,120.0,Bangalore,Karnataka,Cod
+1172,2026-02-13,Curtain Panel,Textile,3.0,28.0,84.0,Delhi,Delhi,Cod
+2020,2026-12-03,Photo Frame,Decor,2.0,10.0,20.0,Chennai,Tamil Nadu,Cod
+1452,2026-02-26,Wooden Coaster Set,Decor,3.0,12.0,36.0,Lucknow,Uttar Pradesh,Upi
+2786,2026-02-05,Wooden Coaster Set,Decor,3.0,12.0,36.0,Chennai,Tamil Nadu,Upi
+1753,2026-01-29,Ceramic Vase,Decor,1.0,25.0,25.0,Pune,Maharashtra,Net Banking
+2734,2026-08-01,Table Lamp,Lighting,4.0,60.0,240.0,Chennai,Tamil Nadu,Upi
+2326,2026-01-20,Curtain Panel,Textile,5.0,28.0,140.0,Hyderabad,Telangana,Credit Card
+1583,2026-03-01,Floor Rug,Textile,5.0,45.0,225.0,Ahmedabad,Gujarat,Upi
+2059,2026-07-02,Table Lamp,Lighting,5.0,60.0,300.0,Pune,Maharashtra,Upi
+2303,2026-04-26,Floor Rug,Textile,1.0,45.0,45.0,Kolkata,West Bengal,Cod
+2703,2026-05-28,Cushion Cover,Textile,1.0,15.0,15.0,Pune,Maharashtra,Net Banking
+1283,2026-03-03,Table Lamp,Lighting,3.0,60.0,180.0,Hyderabad,Telangana,Cod
+1147,2026-01-26,Cushion Cover,Textile,1.0,15.0,15.0,Ahmedabad,Gujarat,Upi
+1319,2026-04-25,Photo Frame,Decor,2.0,10.0,20.0,Ahmedabad,Gujarat,Net Banking
+2200,2026-11-05,Table Lamp,Lighting,3.0,60.0,180.0,Kolkata,West Bengal,Credit Card
+1729,2026-01-23,Photo Frame,Decor,1.0,10.0,10.0,Pune,Maharashtra,Upi
+2105,2026-04-22,Led Strip Light,Lighting,4.0,35.0,140.0,Jaipur,Rajasthan,Cod
+1253,2026-01-13,Wooden Coaster Set,Decor,2.0,12.0,24.0,Hyderabad,Telangana,Cod
+1996,2026-02-24,Led Strip Light,Lighting,2.0,35.0,70.0,Pune,Maharashtra,Upi
+2401,2026-01-16,Curtain Panel,Textile,2.0,28.0,56.0,Mumbai,Maharashtra,Credit Card
+1407,2026-05-14,Curtain Panel,Textile,1.0,28.0,28.0,Unknown,Telangana,Cod
+2611,2026-03-27,Wooden Coaster Set,Decor,5.0,12.0,60.0,Chennai,Tamil Nadu,Net Banking
+1278,2026-03-26,Table Lamp,Lighting,2.0,60.0,120.0,Ahmedabad,Gujarat,Cod
+2480,2026-03-18,Cushion Cover,Textile,2.0,15.0,30.0,Jaipur,Rajasthan,Cod
+1687,2026-05-27,Cushion Cover,Textile,2.0,15.0,30.0,Jaipur,Rajasthan,Upi
+1419,2026-06-19,Wooden Coaster Set,Decor,2.0,12.0,24.0,Bangalore,Karnataka,Cod
+1876,2026-05-17,Wall Clock,Decor,4.0,40.0,160.0,Pune,Maharashtra,Cod
+2296,2026-03-21,Curtain Panel,Textile,4.0,28.0,112.0,Chennai,Tamil Nadu,Upi
+1979,2026-03-03,Wall Clock,Decor,1.0,40.0,40.0,Chennai,Tamil Nadu,Net Banking
+2289,2026-01-29,Led Strip Light,Lighting,1.0,35.0,35.0,Lucknow,Uttar Pradesh,Debit Card
+1792,2026-03-28,Photo Frame,Decor,1.0,10.0,10.0,Bangalore,Karnataka,Credit Card
+1050,2026-03-26,Led Strip Light,Lighting,5.0,35.0,175.0,Ahmedabad,Gujarat,Upi
+1905,2026-03-05,Ceramic Vase,Decor,5.0,25.0,125.0,Bangalore,Karnataka,Credit Card
+2393,2026-02-21,Wall Clock,Decor,2.0,40.0,80.0,Unknown,Maharashtra,Debit Card
+2121,2026-05-14,Wall Clock,Decor,5.0,40.0,200.0,Pune,Maharashtra,Upi
+2283,2026-06-13,Led Strip Light,Lighting,5.0,35.0,175.0,Bangalore,Karnataka,Credit Card
+1980,2026-06-24,Floor Rug,Textile,4.0,45.0,180.0,Hyderabad,Telangana,Cod
+1801,2026-01-16,Floor Rug,Textile,1.0,45.0,45.0,Lucknow,Uttar Pradesh,Debit Card
+1234,2026-01-04,Cushion Cover,Textile,4.0,15.0,60.0,Delhi,Delhi,Net Banking
+2383,2026-08-01,Cushion Cover,Textile,1.0,15.0,15.0,Pune,Maharashtra,Cod
+2780,2026-02-23,Cushion Cover,Textile,3.0,15.0,45.0,Bangalore,Karnataka,Credit Card
+1504,2026-04-19,Curtain Panel,Textile,4.0,28.0,112.0,Mumbai,Maharashtra,Upi
+1320,2026-04-27,Wall Mirror,Decor,3.0,55.0,165.0,Pune,Maharashtra,Upi
+1123,2026-05-03,Wooden Coaster Set,Decor,3.0,12.0,36.0,Mumbai,Maharashtra,Debit Card
+2280,2026-01-03,Photo Frame,Decor,4.0,10.0,40.0,Pune,Maharashtra,Cod
+2478,2026-02-16,Led Strip Light,Lighting,2.0,35.0,70.0,Hyderabad,Telangana,Credit Card
+2357,2026-01-26,Cushion Cover,Textile,2.0,15.0,30.0,Lucknow,Uttar Pradesh,Cod
+1834,2026-02-23,Wall Mirror,Decor,5.0,55.0,275.0,Bangalore,Karnataka,Debit Card
+1113,2026-06-28,Ceramic Vase,Decor,4.0,25.0,100.0,Ahmedabad,Gujarat,Cod
+1977,2026-02-18,Ceramic Vase,Decor,4.0,25.0,100.0,Jaipur,Rajasthan,Net Banking
+1658,2026-05-20,Wall Clock,Decor,3.0,40.0,120.0,Bangalore,Karnataka,Upi
+2503,2026-01-18,Wooden Coaster Set,Decor,3.0,12.0,36.0,Kolkata,West Bengal,Upi
+2435,2026-01-27,Cushion Cover,Textile,3.0,15.0,45.0,Lucknow,Uttar Pradesh,Credit Card
+1178,2026-01-20,Floor Rug,Textile,4.0,45.0,180.0,Lucknow,Uttar Pradesh,Debit Card
+2135,2026-04-22,Cushion Cover,Textile,3.0,15.0,45.0,Kolkata,West Bengal,Upi
+1328,2026-04-23,Floor Rug,Textile,4.0,45.0,180.0,Unknown,Karnataka,Upi
+2179,2026-06-14,Curtain Panel,Textile,5.0,28.0,140.0,Lucknow,Uttar Pradesh,Cod
+2650,2026-02-19,Table Lamp,Lighting,4.0,60.0,240.0,Hyderabad,Telangana,Net Banking
+1257,2026-03-30,Curtain Panel,Textile,3.0,28.0,84.0,Pune,Maharashtra,Credit Card
+2609,2026-02-16,Wall Mirror,Decor,5.0,55.0,275.0,Mumbai,Maharashtra,Debit Card
+2582,2026-02-15,Wooden Coaster Set,Decor,2.0,12.0,24.0,Chennai,Tamil Nadu,Cod
+1965,2026-06-06,Floor Rug,Textile,1.0,45.0,45.0,Lucknow,Uttar Pradesh,Upi
+2350,2026-03-22,Wall Clock,Decor,4.0,40.0,160.0,Kolkata,West Bengal,Upi
+2643,2026-04-30,Ceramic Vase,Decor,1.0,25.0,25.0,Pune,Maharashtra,Upi
+1706,2026-05-02,Wooden Coaster Set,Decor,4.0,12.0,48.0,Hyderabad,Telangana,Debit Card
+2588,2026-05-21,Wooden Coaster Set,Decor,5.0,12.0,60.0,Delhi,Delhi,Net Banking
+1697,2026-07-02,Cushion Cover,Textile,4.0,15.0,60.0,Hyderabad,Telangana,Debit Card
+2513,2026-11-03,Photo Frame,Decor,2.0,10.0,20.0,Bangalore,Karnataka,Upi
+2458,2026-07-05,Wooden Coaster Set,Decor,4.0,12.0,48.0,Mumbai,Maharashtra,Cod
+1862,2026-03-22,Table Lamp,Lighting,5.0,60.0,300.0,Bangalore,Karnataka,Cod
+2706,2026-04-21,Cushion Cover,Textile,2.0,15.0,30.0,Delhi,Delhi,Debit Card
+1925,2026-06-18,Led Strip Light,Lighting,2.0,35.0,70.0,Delhi,Delhi,Credit Card
+2373,2026-06-25,Curtain Panel,Textile,5.0,28.0,140.0,Lucknow,Uttar Pradesh,Credit Card
+1165,2026-02-14,Ceramic Vase,Decor,5.0,25.0,125.0,Kolkata,West Bengal,Cod
+1214,2026-05-01,Curtain Panel,Textile,1.0,28.0,28.0,Mumbai,Maharashtra,Net Banking
+2433,2026-04-17,Led Strip Light,Lighting,5.0,35.0,175.0,Unknown,Uttar Pradesh,Upi
+2259,2026-01-22,Led Strip Light,Lighting,4.0,35.0,140.0,Kolkata,West Bengal,Debit Card
+2388,2026-04-29,Wall Clock,Decor,3.0,40.0,120.0,Bangalore,Karnataka,Upi
+1402,2026-04-16,Wall Mirror,Decor,4.0,55.0,220.0,Mumbai,Maharashtra,Cod
+1723,2026-03-29,Wall Clock,Decor,4.0,40.0,160.0,Hyderabad,Telangana,Debit Card
+2655,2026-04-13,Cushion Cover,Textile,3.0,15.0,45.0,Bangalore,Karnataka,Upi
+2260,2026-03-18,Wall Mirror,Decor,4.0,55.0,220.0,Delhi,Delhi,Upi
+1243,2026-11-02,Wall Clock,Decor,4.0,40.0,160.0,Jaipur,Rajasthan,Cod
+1027,2026-02-27,Led Strip Light,Lighting,2.0,35.0,70.0,Kolkata,West Bengal,Net Banking
+2787,2026-06-20,Wooden Coaster Set,Decor,3.0,12.0,36.0,Jaipur,Rajasthan,Debit Card
+1502,2026-05-25,Floor Rug,Textile,4.0,45.0,180.0,Mumbai,Maharashtra,Credit Card
+1590,2026-03-28,Cushion Cover,Textile,2.0,15.0,30.0,Bangalore,Karnataka,Upi
+2504,2026-04-15,Wall Mirror,Decor,3.0,55.0,165.0,Mumbai,Maharashtra,Upi
+1904,2026-04-04,Wall Mirror,Decor,2.0,55.0,110.0,Kolkata,West Bengal,Upi
+1594,2026-04-29,Wall Mirror,Decor,5.0,55.0,275.0,Jaipur,Rajasthan,Debit Card
+2574,2026-03-23,Wooden Coaster Set,Decor,1.0,12.0,12.0,Jaipur,Rajasthan,Net Banking
+1679,2026-01-06,Wall Mirror,Decor,2.0,55.0,110.0,Delhi,Delhi,Upi
+1584,2026-04-01,Floor Rug,Textile,1.0,45.0,45.0,Pune,Maharashtra,Upi
+1155,2026-05-03,Cushion Cover,Textile,2.0,15.0,30.0,Kolkata,West Bengal,Net Banking
+2752,2026-01-14,Curtain Panel,Textile,5.0,28.0,140.0,Delhi,Delhi,Net Banking
+1954,2026-03-31,Wall Mirror,Decor,4.0,55.0,220.0,Delhi,Delhi,Cod
+1960,2026-10-04,Floor Rug,Textile,5.0,45.0,225.0,Chennai,Tamil Nadu,Cod
+2286,2026-05-20,Photo Frame,Decor,5.0,10.0,50.0,Jaipur,Rajasthan,Upi
+2334,2026-09-06,Wall Clock,Decor,1.0,40.0,40.0,Jaipur,Rajasthan,Credit Card
+1789,2026-05-27,Wall Mirror,Decor,2.0,55.0,110.0,Jaipur,Rajasthan,Upi
+2680,2026-06-03,Wooden Coaster Set,Decor,4.0,12.0,48.0,Bangalore,Karnataka,Credit Card
+1480,2026-05-14,Curtain Panel,Textile,5.0,28.0,140.0,Chennai,Tamil Nadu,Cod
+2522,2026-11-03,Wall Clock,Decor,5.0,40.0,200.0,Ahmedabad,Gujarat,Credit Card
+1280,2026-06-06,Floor Rug,Textile,2.0,45.0,90.0,Chennai,Tamil Nadu,Net Banking
+1445,2026-04-02,Cushion Cover,Textile,1.0,15.0,15.0,Unknown,Delhi,Upi
+2489,2026-02-13,Curtain Panel,Textile,4.0,28.0,112.0,Chennai,Tamil Nadu,Cod
+1705,2026-06-19,Wooden Coaster Set,Decor,1.0,12.0,12.0,Ahmedabad,Gujarat,Upi
+1586,2026-05-13,Photo Frame,Decor,1.0,10.0,10.0,Delhi,Delhi,Net Banking
+1001,2026-02-27,Wall Clock,Decor,2.0,40.0,80.0,Jaipur,Rajasthan,Upi
+1465,2026-04-05,Table Lamp,Lighting,2.0,60.0,120.0,Hyderabad,Telangana,Debit Card
+1293,2026-01-16,Photo Frame,Decor,2.0,10.0,20.0,Hyderabad,Telangana,Cod
+2187,2026-01-01,Wall Mirror,Decor,3.0,55.0,165.0,Kolkata,West Bengal,Credit Card
+1921,2026-10-02,Wall Mirror,Decor,5.0,55.0,275.0,Pune,Maharashtra,Cod
+2490,2026-02-15,Wall Clock,Decor,1.0,40.0,40.0,Lucknow,Uttar Pradesh,Cod
+1006,2026-03-22,Ceramic Vase,Decor,1.0,25.0,25.0,Pune,Maharashtra,Cod
+1634,2026-04-17,Ceramic Vase,Decor,5.0,25.0,125.0,Kolkata,West Bengal,Cod
+2661,2026-01-25,Photo Frame,Decor,2.0,10.0,20.0,Lucknow,Uttar Pradesh,Net Banking
+1725,2026-08-05,Led Strip Light,Lighting,2.0,35.0,70.0,Pune,Maharashtra,Cod
+1755,2026-03-17,Curtain Panel,Textile,3.0,28.0,84.0,Chennai,Tamil Nadu,Cod
+2516,2026-04-01,Wooden Coaster Set,Decor,4.0,12.0,48.0,Ahmedabad,Gujarat,Credit Card
+2053,2026-03-05,Wall Clock,Decor,4.0,40.0,160.0,Unknown,West Bengal,Cod
+1132,2026-05-04,Led Strip Light,Lighting,2.0,35.0,70.0,Pune,Maharashtra,Cod
+2009,2026-02-28,Cushion Cover,Textile,3.0,15.0,45.0,Lucknow,Uttar Pradesh,Credit Card
+1576,2026-06-27,Photo Frame,Decor,1.0,10.0,10.0,Lucknow,Uttar Pradesh,Debit Card
+2387,2026-05-18,Led Strip Light,Lighting,4.0,35.0,140.0,Chennai,Tamil Nadu,Upi
+2471,2026-06-17,Curtain Panel,Textile,1.0,28.0,28.0,Delhi,Delhi,Upi
+2466,2026-03-25,Wall Mirror,Decor,1.0,55.0,55.0,Pune,Maharashtra,Credit Card
+2578,2026-05-01,Photo Frame,Decor,5.0,10.0,50.0,Ahmedabad,Gujarat,Net Banking
+1698,2026-01-20,Cushion Cover,Textile,3.0,15.0,45.0,Pune,Maharashtra,Upi
+2742,2026-12-02,Floor Rug,Textile,4.0,45.0,180.0,Jaipur,Rajasthan,Upi
+1300,2026-03-14,Wall Clock,Decor,5.0,40.0,200.0,Jaipur,Rajasthan,Upi
+1772,2026-05-03,Ceramic Vase,Decor,3.0,25.0,75.0,Kolkata,West Bengal,Upi
+2704,2026-08-02,Wall Clock,Decor,5.0,40.0,200.0,Mumbai,Maharashtra,Net Banking
+1882,2026-04-21,Photo Frame,Decor,1.0,10.0,10.0,Bangalore,Karnataka,Upi
+1700,2026-06-17,Ceramic Vase,Decor,2.0,25.0,50.0,Kolkata,West Bengal,Debit Card
+2328,2026-04-15,Cushion Cover,Textile,3.0,15.0,45.0,Mumbai,Maharashtra,Credit Card
+2192,2026-10-04,Wall Mirror,Decor,4.0,55.0,220.0,Pune,Maharashtra,Upi
+2452,2026-04-15,Ceramic Vase,Decor,4.0,25.0,100.0,Mumbai,Maharashtra,Credit Card
+2664,2026-06-14,Floor Rug,Textile,4.0,45.0,180.0,Kolkata,West Bengal,Cod
+1045,2026-04-21,Wooden Coaster Set,Decor,1.0,12.0,12.0,Ahmedabad,Gujarat,Cod
+2324,2026-03-04,Table Lamp,Lighting,4.0,60.0,240.0,Chennai,Tamil Nadu,Debit Card
+2776,2026-02-13,Led Strip Light,Lighting,2.0,35.0,70.0,Pune,Maharashtra,Upi
+1005,2026-05-06,Photo Frame,Decor,1.0,10.0,10.0,Jaipur,Rajasthan,Debit Card
+1127,2026-04-30,Led Strip Light,Lighting,4.0,35.0,140.0,Chennai,Tamil Nadu,Upi
+2237,2026-04-20,Wooden Coaster Set,Decor,1.0,12.0,12.0,Lucknow,Uttar Pradesh,Upi
+1174,2026-02-01,Curtain Panel,Textile,1.0,28.0,28.0,Unknown,West Bengal,Cod
+1998,2026-04-24,Wall Clock,Decor,2.0,40.0,80.0,Delhi,Delhi,Debit Card
+2634,2026-02-16,Wall Clock,Decor,2.0,40.0,80.0,Kolkata,West Bengal,Upi
+2003,2026-04-15,Wall Mirror,Decor,4.0,55.0,220.0,Delhi,Delhi,Upi
+1463,2026-03-02,Photo Frame,Decor,5.0,10.0,50.0,Kolkata,West Bengal,Cod
+1766,2026-06-25,Floor Rug,Textile,3.0,45.0,135.0,Mumbai,Maharashtra,Credit Card
+1434,2026-02-17,Floor Rug,Textile,5.0,45.0,225.0,Delhi,Delhi,Upi
+1499,2026-02-24,Wall Clock,Decor,5.0,40.0,200.0,Mumbai,Maharashtra,Net Banking
+2317,2026-09-01,Floor Rug,Textile,1.0,45.0,45.0,Ahmedabad,Gujarat,Credit Card
+1491,2026-06-23,Ceramic Vase,Decor,4.0,25.0,100.0,Kolkata,West Bengal,Cod
+2181,2026-06-26,Wall Clock,Decor,4.0,40.0,160.0,Lucknow,Uttar Pradesh,Upi
+1218,2026-09-03,Wooden Coaster Set,Decor,1.0,12.0,12.0,Lucknow,Uttar Pradesh,Upi
+2804,2026-05-05,Floor Rug,Textile,1.0,45.0,45.0,Lucknow,Uttar Pradesh,Debit Card
+2199,2026-01-02,Floor Rug,Textile,4.0,45.0,180.0,Pune,Maharashtra,Cod
+1196,2026-12-06,Wooden Coaster Set,Decor,4.0,12.0,48.0,Delhi,Delhi,Credit Card
+2783,2026-04-20,Photo Frame,Decor,4.0,10.0,40.0,Mumbai,Maharashtra,Cod
+2618,2026-05-16,Ceramic Vase,Decor,1.0,25.0,25.0,Mumbai,Maharashtra,Upi
+1310,2026-12-03,Cushion Cover,Textile,4.0,15.0,60.0,Delhi,Delhi,Debit Card
+1379,2026-03-22,Wooden Coaster Set,Decor,1.0,12.0,12.0,Lucknow,Uttar Pradesh,Upi
+1016,2026-02-03,Wall Mirror,Decor,1.0,55.0,55.0,Ahmedabad,Gujarat,Upi
+1734,2026-02-14,Floor Rug,Textile,4.0,45.0,180.0,Chennai,Tamil Nadu,Upi
+2598,2026-06-16,Led Strip Light,Lighting,3.0,35.0,105.0,Chennai,Tamil Nadu,Cod
+2745,2026-11-05,Wall Mirror,Decor,1.0,55.0,55.0,Mumbai,Maharashtra,Debit Card
+2649,2026-01-29,Wall Clock,Decor,4.0,40.0,160.0,Kolkata,West Bengal,Credit Card
+1093,2026-04-27,Wall Mirror,Decor,4.0,55.0,220.0,Chennai,Tamil Nadu,Upi
+2025,2026-05-25,Ceramic Vase,Decor,3.0,25.0,75.0,Mumbai,Maharashtra,Credit Card
+2654,2026-06-23,Led Strip Light,Lighting,3.0,35.0,105.0,Kolkata,West Bengal,Upi
+2201,2026-06-20,Table Lamp,Lighting,4.0,60.0,240.0,Delhi,Delhi,Cod
+1473,2026-04-17,Wooden Coaster Set,Decor,3.0,12.0,36.0,Lucknow,Uttar Pradesh,Credit Card
+1249,2026-05-27,Wall Mirror,Decor,5.0,55.0,275.0,Lucknow,Uttar Pradesh,Debit Card
+1442,2026-10-01,Floor Rug,Textile,1.0,45.0,45.0,Ahmedabad,Gujarat,Upi
+1068,2026-01-26,Led Strip Light,Lighting,4.0,35.0,140.0,Unknown,Gujarat,Net Banking
+1727,2026-05-01,Ceramic Vase,Decor,3.0,25.0,75.0,Hyderabad,Telangana,Cod
+2726,2026-01-18,Floor Rug,Textile,3.0,45.0,135.0,Lucknow,Uttar Pradesh,Net Banking
+2692,2026-10-04,Wall Clock,Decor,5.0,40.0,200.0,Chennai,Tamil Nadu,Net Banking
+1812,2026-05-29,Led Strip Light,Lighting,5.0,35.0,175.0,Bangalore,Karnataka,Cod
+1011,2026-02-02,Curtain Panel,Textile,5.0,28.0,140.0,Jaipur,Rajasthan,Upi
+1973,2026-01-30,Wall Mirror,Decor,4.0,55.0,220.0,Pune,Maharashtra,Credit Card
+1430,2026-02-05,Wall Mirror,Decor,4.0,55.0,220.0,Jaipur,Rajasthan,Debit Card
+2238,2026-02-22,Cushion Cover,Textile,5.0,15.0,75.0,Hyderabad,Telangana,Cod
+1784,2026-10-05,Floor Rug,Textile,5.0,45.0,225.0,Jaipur,Rajasthan,Upi
+1832,2026-01-14,Curtain Panel,Textile,3.0,28.0,84.0,Bangalore,Karnataka,Cod
+1361,2026-01-25,Wooden Coaster Set,Decor,1.0,12.0,12.0,Unknown,Maharashtra,Credit Card
+2210,2026-05-06,Photo Frame,Decor,3.0,10.0,30.0,Lucknow,Uttar Pradesh,Cod
+1494,2026-06-22,Curtain Panel,Textile,5.0,28.0,140.0,Jaipur,Rajasthan,Debit Card
+2402,2026-05-27,Wall Clock,Decor,2.0,40.0,80.0,Lucknow,Uttar Pradesh,Cod
+2815,2026-05-05,Photo Frame,Decor,1.0,10.0,10.0,Mumbai,Maharashtra,Upi
+1245,2026-05-06,Ceramic Vase,Decor,5.0,25.0,125.0,Mumbai,Maharashtra,Cod
+1363,2026-03-04,Wall Clock,Decor,1.0,40.0,40.0,Kolkata,West Bengal,Upi
+2576,2026-04-22,Wooden Coaster Set,Decor,3.0,12.0,36.0,Chennai,Tamil Nadu,Debit Card
+2110,2026-04-27,Floor Rug,Textile,5.0,45.0,225.0,Mumbai,Maharashtra,Net Banking
+1951,2026-05-29,Floor Rug,Textile,3.0,45.0,135.0,Lucknow,Uttar Pradesh,Cod
+1835,2026-04-01,Cushion Cover,Textile,2.0,15.0,30.0,Jaipur,Rajasthan,Debit Card
+1179,2026-01-14,Wall Clock,Decor,3.0,40.0,120.0,Pune,Maharashtra,Upi
+1619,2026-03-19,Ceramic Vase,Decor,4.0,25.0,100.0,Ahmedabad,Gujarat,Upi
+1055,2026-02-23,Ceramic Vase,Decor,1.0,25.0,25.0,Hyderabad,Telangana,Credit Card
+1269,2026-02-27,Ceramic Vase,Decor,2.0,25.0,50.0,Chennai,Tamil Nadu,Upi
+1285,2026-03-29,Wall Mirror,Decor,4.0,55.0,220.0,Mumbai,Maharashtra,Cod
+2718,2026-04-20,Wooden Coaster Set,Decor,5.0,12.0,60.0,Lucknow,Uttar Pradesh,Debit Card
+1322,2026-06-28,Wooden Coaster Set,Decor,1.0,12.0,12.0,Bangalore,Karnataka,Net Banking
+2757,2026-01-05,Cushion Cover,Textile,4.0,15.0,60.0,Kolkata,West Bengal,Cod
+1995,2026-05-16,Curtain Panel,Textile,5.0,28.0,140.0,Mumbai,Maharashtra,Upi
+1324,2026-04-15,Wall Mirror,Decor,3.0,55.0,165.0,Delhi,Delhi,Cod
+1907,2026-04-24,Wall Clock,Decor,1.0,40.0,40.0,Pune,Maharashtra,Debit Card
+1186,2026-04-04,Photo Frame,Decor,4.0,10.0,40.0,Lucknow,Uttar Pradesh,Net Banking
+2685,2026-06-13,Wall Mirror,Decor,2.0,55.0,110.0,Pune,Maharashtra,Upi
+2265,2026-07-03,Led Strip Light,Lighting,1.0,35.0,35.0,Unknown,Rajasthan,Cod
+2414,2026-03-26,Table Lamp,Lighting,5.0,60.0,300.0,Delhi,Delhi,Credit Card
+1377,2026-06-27,Curtain Panel,Textile,2.0,28.0,56.0,Mumbai,Maharashtra,Upi
+1892,2026-06-25,Cushion Cover,Textile,4.0,15.0,60.0,Mumbai,Maharashtra,Cod
+2240,2026-05-27,Floor Rug,Textile,2.0,45.0,90.0,Delhi,Delhi,Upi
+2775,2026-04-01,Table Lamp,Lighting,2.0,60.0,120.0,Mumbai,Maharashtra,Debit Card
+2771,2026-01-17,Floor Rug,Textile,2.0,45.0,90.0,Unknown,Telangana,Credit Card
+1573,2026-04-24,Wall Clock,Decor,2.0,40.0,80.0,Hyderabad,Telangana,Credit Card
+1095,2026-01-15,Photo Frame,Decor,5.0,10.0,50.0,Bangalore,Karnataka,Cod
+1464,2026-06-17,Led Strip Light,Lighting,3.0,35.0,105.0,Chennai,Tamil Nadu,Upi
+1793,2026-05-25,Ceramic Vase,Decor,1.0,25.0,25.0,Mumbai,Maharashtra,Cod
+2076,2026-10-04,Wall Clock,Decor,1.0,40.0,40.0,Chennai,Tamil Nadu,Cod
+1286,2026-03-29,Wall Clock,Decor,1.0,40.0,40.0,Hyderabad,Telangana,Upi
+2102,2026-06-06,Floor Rug,Textile,1.0,45.0,45.0,Pune,Maharashtra,Credit Card
+2311,2026-01-06,Cushion Cover,Textile,2.0,15.0,30.0,Jaipur,Rajasthan,Upi
+1660,2026-02-04,Floor Rug,Textile,5.0,45.0,225.0,Lucknow,Uttar Pradesh,Cod
+2791,2026-01-22,Cushion Cover,Textile,5.0,15.0,75.0,Ahmedabad,Gujarat,Debit Card
+1456,2026-07-01,Curtain Panel,Textile,5.0,28.0,140.0,Ahmedabad,Gujarat,Debit Card
+1372,2026-05-28,Wooden Coaster Set,Decor,5.0,12.0,60.0,Bangalore,Karnataka,Credit Card
+1735,2026-03-24,Photo Frame,Decor,2.0,10.0,20.0,Mumbai,Maharashtra,Upi
+1597,2026-06-15,Table Lamp,Lighting,3.0,60.0,180.0,Hyderabad,Telangana,Cod
+2229,2026-01-18,Wall Clock,Decor,3.0,40.0,120.0,Chennai,Tamil Nadu,Cod
+2714,2026-05-24,Wall Clock,Decor,3.0,40.0,120.0,Bangalore,Karnataka,Cod
+2628,2026-01-25,Curtain Panel,Textile,4.0,28.0,112.0,Ahmedabad,Gujarat,Cod
+2271,2026-02-03,Wall Mirror,Decor,1.0,55.0,55.0,Lucknow,Uttar Pradesh,Net Banking
+1296,2026-12-05,Wall Clock,Decor,2.0,40.0,80.0,Kolkata,West Bengal,Credit Card
+2346,2026-01-17,Ceramic Vase,Decor,3.0,25.0,75.0,Lucknow,Uttar Pradesh,Cod
+1454,2026-04-17,Table Lamp,Lighting,1.0,60.0,60.0,Mumbai,Maharashtra,Upi
+1437,2026-06-17,Curtain Panel,Textile,2.0,28.0,56.0,Mumbai,Maharashtra,Cod
+2563,2026-02-28,Curtain Panel,Textile,1.0,28.0,28.0,Kolkata,West Bengal,Upi
+1126,2026-03-02,Floor Rug,Textile,5.0,45.0,225.0,Pune,Maharashtra,Cod
+2797,2026-05-26,Floor Rug,Textile,2.0,45.0,90.0,Unknown,Uttar Pradesh,Credit Card
+1756,2026-09-04,Cushion Cover,Textile,4.0,15.0,60.0,Chennai,Tamil Nadu,Upi
+1337,2026-04-01,Wall Mirror,Decor,1.0,55.0,55.0,Kolkata,West Bengal,Upi
+1569,2026-03-31,Floor Rug,Textile,4.0,45.0,180.0,Bangalore,Karnataka,Upi
+1333,2026-04-13,Photo Frame,Decor,1.0,10.0,10.0,Chennai,Tamil Nadu,Debit Card
+2808,2026-01-02,Floor Rug,Textile,4.0,45.0,180.0,Hyderabad,Telangana,Upi
+1776,2026-04-28,Ceramic Vase,Decor,5.0,25.0,125.0,Pune,Maharashtra,Cod
+2657,2026-12-02,Floor Rug,Textile,2.0,45.0,90.0,Lucknow,Uttar Pradesh,Upi
+2154,2026-05-13,Cushion Cover,Textile,1.0,15.0,15.0,Pune,Maharashtra,Upi
+2751,2026-01-13,Table Lamp,Lighting,3.0,60.0,180.0,Pune,Maharashtra,Net Banking
+1787,2026-05-23,Curtain Panel,Textile,5.0,28.0,140.0,Ahmedabad,Gujarat,Credit Card
+1059,2026-01-05,Photo Frame,Decor,2.0,10.0,20.0,Ahmedabad,Gujarat,Upi
+2198,2026-06-23,Ceramic Vase,Decor,2.0,25.0,50.0,Mumbai,Maharashtra,Debit Card
+2744,2026-02-03,Curtain Panel,Textile,2.0,28.0,56.0,Pune,Maharashtra,Net Banking
+1940,2026-04-26,Table Lamp,Lighting,3.0,60.0,180.0,Pune,Maharashtra,Credit Card
+1646,2026-04-19,Photo Frame,Decor,4.0,10.0,40.0,Chennai,Tamil Nadu,Credit Card
+1693,2026-04-06,Wooden Coaster Set,Decor,1.0,12.0,12.0,Mumbai,Maharashtra,Upi
+2095,2026-05-14,Led Strip Light,Lighting,5.0,35.0,175.0,Lucknow,Uttar Pradesh,Net Banking
+1671,2026-04-11,Cushion Cover,Textile,5.0,15.0,75.0,Jaipur,Rajasthan,Upi
+1222,2026-01-06,Floor Rug,Textile,3.0,45.0,135.0,Bangalore,Karnataka,Net Banking
+2230,2026-09-04,Wall Mirror,Decor,4.0,55.0,220.0,Ahmedabad,Gujarat,Cod
+1816,2026-08-03,Floor Rug,Textile,5.0,45.0,225.0,Chennai,Tamil Nadu,Debit Card
+1506,2026-09-05,Table Lamp,Lighting,5.0,60.0,300.0,Jaipur,Rajasthan,Net Banking
+1701,2026-09-04,Led Strip Light,Lighting,2.0,35.0,70.0,Ahmedabad,Gujarat,Debit Card
+1678,2026-05-03,Table Lamp,Lighting,2.0,60.0,120.0,Pune,Maharashtra,Credit Card
+2475,2026-06-25,Wooden Coaster Set,Decor,3.0,12.0,36.0,Chennai,Tamil Nadu,Cod
+1227,2026-01-11,Photo Frame,Decor,5.0,10.0,50.0,Delhi,Delhi,Cod
+1631,2026-08-03,Ceramic Vase,Decor,2.0,25.0,50.0,Delhi,Delhi,Cod
+1259,2026-03-31,Photo Frame,Decor,4.0,10.0,40.0,Bangalore,Karnataka,Net Banking
+2453,2026-03-25,Ceramic Vase,Decor,1.0,25.0,25.0,Hyderabad,Telangana,Credit Card
+1931,2026-06-21,Table Lamp,Lighting,2.0,60.0,120.0,Unknown,Delhi,Debit Card
+1164,2026-05-28,Ceramic Vase,Decor,2.0,25.0,50.0,Lucknow,Uttar Pradesh,Credit Card
+1561,2026-06-21,Wooden Coaster Set,Decor,1.0,12.0,12.0,Hyderabad,Telangana,Cod
+1066,2026-06-18,Photo Frame,Decor,5.0,10.0,50.0,Delhi,Delhi,Cod
+2571,2026-09-05,Table Lamp,Lighting,3.0,60.0,180.0,Mumbai,Maharashtra,Debit Card
+1010,2026-01-01,Table Lamp,Lighting,5.0,60.0,300.0,Unknown,Gujarat,Net Banking
+2050,2026-01-22,Curtain Panel,Textile,1.0,28.0,28.0,Ahmedabad,Gujarat,Upi
+2755,2026-11-04,Curtain Panel,Textile,5.0,28.0,140.0,Bangalore,Karnataka,Net Banking
+1436,2026-01-28,Floor Rug,Textile,4.0,45.0,180.0,Bangalore,Karnataka,Debit Card
+1357,2026-01-28,Ceramic Vase,Decor,5.0,25.0,125.0,Chennai,Tamil Nadu,Net Banking
+1514,2026-02-10,Led Strip Light,Lighting,1.0,35.0,35.0,Lucknow,Uttar Pradesh,Cod
+1289,2026-02-02,Table Lamp,Lighting,2.0,60.0,120.0,Jaipur,Rajasthan,Upi
+2524,2026-08-04,Floor Rug,Textile,1.0,45.0,45.0,Pune,Maharashtra,Upi
+2799,2026-01-19,Curtain Panel,Textile,1.0,28.0,28.0,Jaipur,Rajasthan,Cod
+1378,2026-01-18,Ceramic Vase,Decor,1.0,25.0,25.0,Hyderabad,Telangana,Cod
+2384,2026-03-13,Wall Clock,Decor,5.0,40.0,200.0,Bangalore,Karnataka,Cod
+1019,2026-05-14,Wooden Coaster Set,Decor,5.0,12.0,60.0,Hyderabad,Telangana,Credit Card
+2663,2026-05-25,Cushion Cover,Textile,3.0,15.0,45.0,Unknown,Maharashtra,Upi
+2644,2026-05-29,Led Strip Light,Lighting,5.0,35.0,175.0,Mumbai,Maharashtra,Cod
+1662,2026-05-03,Wooden Coaster Set,Decor,5.0,12.0,60.0,Jaipur,Rajasthan,Upi
+1370,2026-10-01,Wall Clock,Decor,3.0,40.0,120.0,Lucknow,Uttar Pradesh,Net Banking
+2022,2026-04-19,Wall Mirror,Decor,4.0,55.0,220.0,Mumbai,Maharashtra,Cod
+2715,2026-06-30,Cushion Cover,Textile,5.0,15.0,75.0,Ahmedabad,Gujarat,Cod
+2585,2026-03-02,Table Lamp,Lighting,4.0,60.0,240.0,Bangalore,Karnataka,Credit Card
+1618,2026-02-04,Wooden Coaster Set,Decor,1.0,12.0,12.0,Mumbai,Maharashtra,Debit Card
+1552,2026-03-29,Wall Mirror,Decor,5.0,55.0,275.0,Unknown,Delhi,Upi
+1815,2026-06-17,Wall Mirror,Decor,3.0,55.0,165.0,Bangalore,Karnataka,Upi
+2739,2026-01-15,Curtain Panel,Textile,5.0,28.0,140.0,Chennai,Tamil Nadu,Cod
+2256,2026-04-24,Photo Frame,Decor,3.0,10.0,30.0,Chennai,Tamil Nadu,Credit Card
+1330,2026-02-27,Floor Rug,Textile,3.0,45.0,135.0,Bangalore,Karnataka,Upi
+2258,2026-06-05,Curtain Panel,Textile,1.0,28.0,28.0,Unknown,Rajasthan,Cod
+2262,2026-11-04,Curtain Panel,Textile,4.0,28.0,112.0,Delhi,Delhi,Upi
+1817,2026-02-12,Table Lamp,Lighting,1.0,60.0,60.0,Jaipur,Rajasthan,Upi
+2481,2026-03-16,Floor Rug,Textile,3.0,45.0,135.0,Lucknow,Uttar Pradesh,Debit Card
+1981,2026-06-03,Cushion Cover,Textile,4.0,15.0,60.0,Unknown,West Bengal,Credit Card
+1399,2026-01-03,Curtain Panel,Textile,5.0,28.0,140.0,Unknown,Karnataka,Upi
+1575,2026-06-22,Cushion Cover,Textile,5.0,15.0,75.0,Lucknow,Uttar Pradesh,Cod
+2049,2026-04-19,Wooden Coaster Set,Decor,1.0,12.0,12.0,Lucknow,Uttar Pradesh,Cod
+1042,2026-06-09,Cushion Cover,Textile,1.0,15.0,15.0,Ahmedabad,Gujarat,Credit Card
+2301,2026-03-04,Cushion Cover,Textile,3.0,15.0,45.0,Unknown,Telangana,Debit Card
+1451,2026-04-28,Table Lamp,Lighting,2.0,60.0,120.0,Chennai,Tamil Nadu,Credit Card
+1733,2026-03-06,Led Strip Light,Lighting,5.0,35.0,175.0,Delhi,Delhi,Credit Card
+1287,2026-02-18,Wall Clock,Decor,2.0,40.0,80.0,Bangalore,Karnataka,Cod
+1120,2026-05-20,Wall Clock,Decor,2.0,40.0,80.0,Pune,Maharashtra,Cod
+1142,2026-03-22,Wall Clock,Decor,4.0,40.0,160.0,Kolkata,West Bengal,Net Banking
+2148,2026-02-05,Table Lamp,Lighting,2.0,60.0,120.0,Delhi,Delhi,Cod
+2360,2026-05-21,Floor Rug,Textile,1.0,45.0,45.0,Lucknow,Uttar Pradesh,Upi
+1857,2026-03-02,Table Lamp,Lighting,2.0,60.0,120.0,Mumbai,Maharashtra,Cod
+1191,2026-03-21,Wall Clock,Decor,3.0,40.0,120.0,Bangalore,Karnataka,Upi
+1849,2026-01-20,Wall Mirror,Decor,2.0,55.0,110.0,Pune,Maharashtra,Cod
+2793,2026-02-20,Wall Clock,Decor,4.0,40.0,160.0,Hyderabad,Telangana,Credit Card
+1295,2026-02-27,Floor Rug,Textile,4.0,45.0,180.0,Chennai,Tamil Nadu,Upi
+1652,2026-01-27,Led Strip Light,Lighting,5.0,35.0,175.0,Delhi,Delhi,Cod
+1818,2026-10-04,Table Lamp,Lighting,5.0,60.0,300.0,Chennai,Tamil Nadu,Credit Card
+1170,2026-03-23,Wall Clock,Decor,4.0,40.0,160.0,Chennai,Tamil Nadu,Cod
+1089,2026-04-16,Wall Mirror,Decor,1.0,55.0,55.0,Kolkata,West Bengal,Cod
+1910,2026-01-05,Led Strip Light,Lighting,5.0,35.0,175.0,Delhi,Delhi,Cod
+1761,2026-06-29,Wall Clock,Decor,5.0,40.0,200.0,Kolkata,West Bengal,Net Banking
+1560,2026-12-06,Floor Rug,Textile,5.0,45.0,225.0,Ahmedabad,Gujarat,Cod
+2549,2026-04-28,Wall Clock,Decor,2.0,40.0,80.0,Delhi,Delhi,Upi
+1927,2026-01-31,Wall Clock,Decor,2.0,40.0,80.0,Lucknow,Uttar Pradesh,Debit Card
+1479,2026-05-17,Floor Rug,Textile,5.0,45.0,225.0,Pune,Maharashtra,Upi
+1493,2026-04-24,Curtain Panel,Textile,4.0,28.0,112.0,Mumbai,Maharashtra,Net Banking
+1942,2026-12-06,Led Strip Light,Lighting,2.0,35.0,70.0,Lucknow,Uttar Pradesh,Cod
+1861,2026-04-28,Ceramic Vase,Decor,3.0,25.0,75.0,Hyderabad,Telangana,Net Banking
+1680,2026-03-20,Ceramic Vase,Decor,5.0,25.0,125.0,Bangalore,Karnataka,Upi
+1796,2026-04-22,Led Strip Light,Lighting,3.0,35.0,105.0,Bangalore,Karnataka,Credit Card
+1100,2026-08-02,Floor Rug,Textile,3.0,45.0,135.0,Ahmedabad,Gujarat,Cod
+2491,2026-04-26,Wall Mirror,Decor,5.0,55.0,275.0,Unknown,Gujarat,Upi
+1137,2026-04-27,Led Strip Light,Lighting,5.0,35.0,175.0,Chennai,Tamil Nadu,Debit Card
+1773,2026-06-24,Led Strip Light,Lighting,2.0,35.0,70.0,Hyderabad,Telangana,Cod
+1031,2026-04-30,Floor Rug,Textile,3.0,45.0,135.0,Bangalore,Karnataka,Net Banking
+1879,2026-04-17,Photo Frame,Decor,3.0,10.0,30.0,Hyderabad,Telangana,Cod
+2113,2026-08-05,Photo Frame,Decor,1.0,10.0,10.0,Bangalore,Karnataka,Net Banking
+2641,2026-03-25,Wall Clock,Decor,2.0,40.0,80.0,Lucknow,Uttar Pradesh,Cod
+2245,2026-05-31,Table Lamp,Lighting,2.0,60.0,120.0,Mumbai,Maharashtra,Cod
+2065,2026-05-13,Photo Frame,Decor,3.0,10.0,30.0,Hyderabad,Telangana,Cod
+1314,2026-01-17,Led Strip Light,Lighting,2.0,35.0,70.0,Unknown,Karnataka,Net Banking
+1736,2026-04-27,Ceramic Vase,Decor,2.0,25.0,50.0,Chennai,Tamil Nadu,Credit Card
+1611,2026-01-02,Wooden Coaster Set,Decor,5.0,12.0,60.0,Pune,Maharashtra,Net Banking
+2413,2026-12-03,Floor Rug,Textile,3.0,45.0,135.0,Hyderabad,Telangana,Debit Card
+2306,2026-01-18,Ceramic Vase,Decor,5.0,25.0,125.0,Kolkata,West Bengal,Upi
+2161,2026-02-17,Ceramic Vase,Decor,5.0,25.0,125.0,Hyderabad,Telangana,Net Banking
+1881,2026-07-02,Ceramic Vase,Decor,1.0,25.0,25.0,Pune,Maharashtra,Upi
+2235,2026-03-03,Curtain Panel,Textile,5.0,28.0,140.0,Kolkata,West Bengal,Cod
+1859,2026-02-14,Wall Mirror,Decor,1.0,55.0,55.0,Hyderabad,Telangana,Debit Card
+2709,2026-10-05,Wooden Coaster Set,Decor,3.0,12.0,36.0,Kolkata,West Bengal,Upi
+1002,2026-05-31,Wall Mirror,Decor,4.0,55.0,220.0,Mumbai,Maharashtra,Debit Card
+2509,2026-02-21,Photo Frame,Decor,1.0,10.0,10.0,Bangalore,Karnataka,Upi
+2180,2026-03-29,Wall Mirror,Decor,2.0,55.0,110.0,Ahmedabad,Gujarat,Cod
+1383,2026-06-17,Table Lamp,Lighting,2.0,60.0,120.0,Delhi,Delhi,Cod
+1570,2026-04-21,Table Lamp,Lighting,3.0,60.0,180.0,Chennai,Tamil Nadu,Cod
